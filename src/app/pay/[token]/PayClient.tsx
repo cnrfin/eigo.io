@@ -28,6 +28,8 @@ interface PayInfo {
   intervalUnit: IntervalUnit
   intervalCount: number
   minutes: number
+  /** standard plans: minutes a week (30 or 60); null for a custom plan */
+  weeklyMinutes: number | null
 }
 
 type LoadState = { kind: 'loading' } | { kind: 'missing' } | { kind: 'error' } | { kind: 'ready'; info: PayInfo }
@@ -206,7 +208,9 @@ function PlanCard({ info, ja, signedIn, paying, error, onPay, onSignIn, onSwitch
   const monthly = info.intervalUnit === 'month' && info.intervalCount === 1
 
   // Standard plans go by their name; a custom plan is "made for" the student.
-  const weekly = Math.round(info.minutes / months / 4)
+  const weekly = info.weeklyMinutes || null
+  // a yearly plan's minutes last this many weeks at that pace
+  const weeks = weekly && info.intervalUnit === 'year' ? Math.floor(info.minutes / weekly) : null
   const title = info.planName
     ? (ja && info.planName === 'Exam Pass' ? '模試パス' : info.planName)
     : info.name
@@ -226,7 +230,7 @@ function PlanCard({ info, ja, signedIn, paying, error, onPay, onSignIn, onSwitch
     : `Renews ${intervalLabel(info.intervalUnit, info.intervalCount, false)}`
 
   const rows: [string, string][] = [
-    ...(info.planName && info.minutes > 0 ? [[t('ペースの目安', 'Pace'), t(`週${weekly}分`, `${weekly} min a week`)] as [string, string]] : []),
+    ...(weekly ? [[t('ペースの目安', 'Pace'), t(`週${weekly}分${weeks ? `（${weeks}週分）` : ''}`, `${weekly} min a week${weeks ? ` (${weeks} weeks)` : ''}`)] as [string, string]] : []),
     [t('レッスン時間', 'Lessons'), minutesText],
     [t('お支払い', 'Billing'), renewText],
     ...(sale && info.saleForever ? [[t('割引', 'Discount'), t('ご継続中はずっとこの料金', 'Kept for as long as you stay')] as [string, string]] : []),

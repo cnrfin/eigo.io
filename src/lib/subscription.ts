@@ -79,7 +79,7 @@ export interface MinuteBalance {
 /**
  * Calculate a user's remaining minutes for the current billing period.
  * minutes_per_month is the allowance for the whole billing period: a yearly plan gets the whole year's
- * minutes up front (12 × the monthly amount), a monthly plan one month's.
+ * minutes up front (PLAN_YEARLY_MINUTES in stripe.ts), a monthly plan one month's.
  */
 export async function getMinuteBalance(
   userId: string,

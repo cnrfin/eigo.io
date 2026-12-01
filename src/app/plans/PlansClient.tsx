@@ -32,6 +32,7 @@ const PLANS = [
     descEn: '30 min/week · ~2 hrs/month',
     descJa: '週30分 · 月約2時間',
     minutesPerMonth: 120,
+    minutesPerYear: 1500, // as PLAN_YEARLY_MINUTES in lib/stripe.ts
     prices: {
       monthly: { trial: 6000, full: 10000 },
       yearly: { trial: 66000, full: 100000 },
@@ -44,6 +45,7 @@ const PLANS = [
     descEn: '60 min/week · ~4 hrs/month',
     descJa: '週60分 · 月約4時間',
     minutesPerMonth: 240,
+    minutesPerYear: 3000,
     prices: {
       monthly: { trial: 12000, full: 20000 },
       yearly: { trial: 132000, full: 200000 },
@@ -188,7 +190,9 @@ export default function PlansPage() {
   const hasActiveCountdown = priceTier === 'trial' && trialHoursLeft > 0
 
   const features = (plan: typeof PLANS[number]) => [
-    locale === 'ja' ? `月${plan.minutesPerMonth}分のレッスン` : `${plan.minutesPerMonth} min/month`,
+    interval === 'yearly'
+      ? (locale === 'ja' ? `年間${plan.minutesPerYear.toLocaleString()}分のレッスン` : `${plan.minutesPerYear.toLocaleString()} min/year`)
+      : (locale === 'ja' ? `月${plan.minutesPerMonth}分のレッスン` : `${plan.minutesPerMonth} min/month`),
     locale === 'ja' ? '録画・文字起こし付き' : 'Recordings & transcripts',
     locale === 'ja' ? 'AI サマリー & フレーズ学習' : 'AI summaries & phrases',
     locale === 'ja' ? '模試も受け放題（模試パスの全機能）' : 'All mock exams included (full Exam Pass)',

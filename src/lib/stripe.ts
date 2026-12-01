@@ -68,12 +68,19 @@ export const PLAN_MINUTES: Record<PlanName, number> = {
   test: 0,       // Exam Pass: tests only, no lesson minutes
 }
 
+/** A year's minutes: 50 weeks at 30 or 60 min (a little more than 12 × monthly, which is 48 weeks). */
+export const PLAN_YEARLY_MINUTES: Record<PlanName, number> = {
+  light: 1500,
+  standard: 3000,
+  test: 0,
+}
+
 /**
  * Minutes for one billing period (subscriptions.minutes_per_month holds this: minutes are counted per billing
- * period). Monthly plans get one month's minutes; yearly plans get the whole year's up front (12 × monthly).
+ * period). Monthly plans get one month's minutes; yearly plans get the whole year's up front.
  */
 export function planAllowance(plan: PlanName, interval: BillingInterval): number {
-  return PLAN_MINUTES[plan] * (interval === 'yearly' ? 12 : 1)
+  return interval === 'yearly' ? PLAN_YEARLY_MINUTES[plan] : PLAN_MINUTES[plan]
 }
 
 // ---------- Display prices (JPY) ----------

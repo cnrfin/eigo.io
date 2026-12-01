@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
-import { getStripe, planForPriceId } from '@/lib/stripe'
+import { getStripe, PLAN_MINUTES, planForPriceId } from '@/lib/stripe'
 import { getSupabaseAdmin } from '@/lib/supabase-admin'
 import { getActiveSale, getStandardTrial, getTrialCoupon, offerPlanName, type OfferRow } from '@/lib/custom-plans-server'
 import { offerExpired, salePrice } from '@/lib/custom-plans'
@@ -89,6 +89,8 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     name = profile?.display_name ?? null
   }
 
+  const std = planForPriceId(offer.stripe_price_id)
+
   return NextResponse.json({
     status,
     forYou,
@@ -104,6 +106,8 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     intervalUnit: offer.interval_unit,
     intervalCount: offer.interval_count,
     minutes: offer.minutes_per_period,
+    // the standard plans' pace: a month's minutes over 4 weeks (30 or 60 a week)
+    weeklyMinutes: std ? PLAN_MINUTES[std.plan] / 4 : null,
   })
 }
 
