@@ -5,6 +5,7 @@ import { createWherebyRoom, deleteWherebyRoom } from '@/lib/whereby'
 import { sendAdminRescheduleNotification } from '@/lib/email'
 import { notifyReschedule } from '@/lib/notify'
 import { createStudentCalendarEvent, deleteStudentCalendarEvent } from '@/lib/student-calendar'
+import { pickName, roomUrlWithName } from '@/lib/student-name'
 
 // POST /api/calendar/reschedule
 // Body: { oldBookingId, oldGoogleEventId, date, time, duration, timezone }
@@ -53,6 +54,10 @@ export async function POST(request: NextRequest) {
     // Convert new time to JST
     const { jstDate, jstTime } = timezoneToJst(date, time, timezone)
 
+    // The name in the room, calendar and emails: their eigo display name first
+    const { data: nameRow } = await supabase.from('profiles').select('display_name').eq('id', user.id).maybeSingle()
+    const studentName = pickName({ profileName: nameRow?.display_name, meta: user.user_metadata, email: user.email })
+
     // Create new Whereby room
     const lessonEndJST = new Date(`${jstDate}T${jstTime}+09:00`)
     lessonEndJST.setMinutes(lessonEndJST.getMinutes() + duration + 60)
@@ -68,10 +73,7 @@ export async function POST(request: NextRequest) {
         recording: true,
       })
       wherebyMeetingId = room.meetingId
-      const studentDisplayName = user.user_metadata?.full_name || (user.email && !user.email.endsWith('@line.eigo.io') ? user.email.split('@')[0] : '') || ''
-      wherebyRoomUrl = studentDisplayName
-        ? `${room.roomUrl}?displayName=${encodeURIComponent(studentDisplayName)}`
-        : room.roomUrl
+      wherebyRoomUrl = roomUrlWithName(room.roomUrl, studentName)
       wherebyHostUrl = room.hostRoomUrl
     } catch (wherebyError) {
       console.error('Failed to create Whereby room:', wherebyError)
@@ -83,7 +85,7 @@ export async function POST(request: NextRequest) {
       time,
       durationMinutes: duration,
       studentEmail: user.email || '',
-      studentName: user.user_metadata?.full_name || user.email,
+      studentName: studentName || user.email,
       timezone,
       location: wherebyRoomUrl || undefined,
     })
@@ -162,7 +164,6 @@ export async function POST(request: NextRequest) {
 
     // Send reschedule emails
     try {
-      const studentName = user.user_metadata?.full_name || user.email || ''
       const studentEmail = user.email || ''
       const classroomUrl = wherebyRoomUrl || 'https://eigo.io/dashboard'
 
@@ -213,7 +214,7 @@ export async function POST(request: NextRequest) {
 
       // Admin reschedule notification
       await sendAdminRescheduleNotification({
-        studentName,
+        studentName: studentName || studentEmail,
         studentEmail,
         oldLessonDate: oldEmailDate,
         oldLessonTime: oldEmailTime,

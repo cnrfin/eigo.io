@@ -436,13 +436,7 @@ export default function SettingsPage() {
                     <button
                       onClick={() => {
                         setEditingDisplayName(false)
-                        if (user?.user_metadata?.full_name) {
-                          setDisplayName(user.user_metadata.full_name)
-                        } else if (user?.user_metadata?.name) {
-                          setDisplayName(user.user_metadata.name)
-                        } else if (user?.email) {
-                          setDisplayName(user.email.split('@')[0])
-                        }
+                        setDisplayName(savedName) // back to the saved name, never the email
                       }}
                       disabled={savingDisplayName}
                       className={`px-4 py-2.5 ${btnBase}`}

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { verifySupabaseToken } from '@/lib/supabase-jwt'
 import { getSupabaseAdmin } from '@/lib/supabase-admin'
 import { isAdminEmail } from '@/lib/admin-redirect'
+import { pickName } from '@/lib/student-name'
 import { classroomAccess, type AccessResult } from './access'
 import { serializeWindow } from './booking-window'
 
@@ -166,8 +167,5 @@ export function wherebyParts(b: Pick<ClassroomBooking, 'whereby_room_url' | 'whe
 }
 
 export function personName(displayName: string | null | undefined, email: string | null | undefined, fallback: string) {
-  const n = (displayName || '').trim()
-  if (n) return n
-  if (email && !email.endsWith('@line.eigo.io')) return email.split('@')[0]
-  return fallback
+  return pickName({ profileName: displayName, email }) || fallback
 }

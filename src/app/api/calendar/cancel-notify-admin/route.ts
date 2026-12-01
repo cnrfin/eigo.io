@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
+import { pickName } from '@/lib/student-name'
 import { sendAdminBatchCancellationNotification } from '@/lib/email'
 
 // POST /api/calendar/cancel-notify-admin
@@ -31,7 +32,8 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'lessons array is required' }, { status: 400 })
     }
 
-    const studentName = user.user_metadata?.full_name || user.email || 'Unknown'
+    const { data: profile } = await supabase.from('profiles').select('display_name').eq('id', user.id).maybeSingle()
+    const studentName = pickName({ profileName: profile?.display_name, meta: user.user_metadata, email: user.email }) || user.email || 'Unknown'
     const studentEmail = user.email || ''
 
     await sendAdminBatchCancellationNotification({

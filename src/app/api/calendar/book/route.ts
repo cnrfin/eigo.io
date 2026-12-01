@@ -8,6 +8,7 @@ import { createStudentCalendarEvent } from '@/lib/student-calendar'
 import { getUserSubscription, hasEnoughMinutes, recordMinuteUsage } from '@/lib/subscription'
 import { getUserPermissions } from '@/lib/user-permissions'
 import { isAdminEmail } from '@/lib/admin-redirect'
+import { pickName, roomUrlWithName } from '@/lib/student-name'
 
 // POST /api/calendar/book
 // Body: { date: '2026-03-23', time: '17:00', duration: 30, timezone: 'Europe/London' }
@@ -96,6 +97,10 @@ export async function POST(request: NextRequest) {
     // Convert to JST first so we can calculate Whereby room expiry
     const { jstDate, jstTime } = timezoneToJst(date, time, timezone)
 
+    // The name in the room, calendar and emails: their eigo display name first
+    const { data: nameRow } = await supabase.from('profiles').select('display_name').eq('id', user.id).maybeSingle()
+    const studentName = pickName({ profileName: nameRow?.display_name, meta: user.user_metadata, email: user.email })
+
     // Create a unique Whereby room for this lesson
     // Room expires 1 hour after lesson end
     const lessonEndJST = new Date(`${jstDate}T${jstTime}+09:00`)
@@ -113,11 +118,8 @@ export async function POST(request: NextRequest) {
         recording: perms.recordings_enabled,
       })
       wherebyMeetingId = room.meetingId
-      // Append student display name so it shows in the Whereby room
-      const studentDisplayName = user.user_metadata?.full_name || (user.email && !user.email.endsWith('@line.eigo.io') ? user.email.split('@')[0] : '') || ''
-      wherebyRoomUrl = studentDisplayName
-        ? `${room.roomUrl}?displayName=${encodeURIComponent(studentDisplayName)}`
-        : room.roomUrl
+      // The student's name, so it shows in the Whereby room
+      wherebyRoomUrl = roomUrlWithName(room.roomUrl, studentName)
       wherebyHostUrl = room.hostRoomUrl
     } catch (wherebyError) {
       console.error('Failed to create Whereby room:', wherebyError)
@@ -130,7 +132,7 @@ export async function POST(request: NextRequest) {
       time,
       durationMinutes: duration,
       studentEmail: user.email || '',
-      studentName: user.user_metadata?.full_name || user.email,
+      studentName: studentName || user.email,
       timezone,
       location: wherebyRoomUrl || undefined,
     })
@@ -211,7 +213,6 @@ export async function POST(request: NextRequest) {
 
     // Send booking confirmation notifications (email or LINE)
     try {
-      const studentName = user.user_metadata?.full_name || user.email
       const studentEmail = user.email || ''
       const classroomUrl = wherebyRoomUrl || 'https://eigo.io/dashboard'
 
@@ -257,7 +258,7 @@ export async function POST(request: NextRequest) {
       // Send admin notification (skipped for multi-booking — batch email sent separately)
       if (!skipAdminEmail) {
         await sendAdminBookingNotification({
-          studentName,
+          studentName: studentName || studentEmail,
           studentEmail,
           lessonDate: emailDate,
           lessonTime: emailTime,

@@ -6,6 +6,7 @@ import { sendAdminCancellationNotification } from '@/lib/email'
 import { notifyCancellation } from '@/lib/notify'
 import { deleteStudentCalendarEvent } from '@/lib/student-calendar'
 import { refundBooking } from '@/lib/subscription'
+import { pickName } from '@/lib/student-name'
 
 // POST /api/calendar/cancel
 // Body: { bookingId: 'uuid', googleEventId: 'string', skipEmail?: boolean }
@@ -124,7 +125,6 @@ export async function POST(request: NextRequest) {
     // Send cancellation notification (skip if this is part of a reschedule — the reschedule notification handles it)
     if (!skipEmail && booking) {
       try {
-        const studentName = user.user_metadata?.full_name || user.email || ''
         const lessonStartJST = new Date(`${booking.date}T${booking.start_time}+09:00`)
         const emailDate = lessonStartJST.toLocaleDateString('ja-JP', {
           year: 'numeric', month: 'long', day: 'numeric', weekday: 'short',
@@ -133,12 +133,13 @@ export async function POST(request: NextRequest) {
           hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Tokyo',
         })
 
-        // Fetch contact_email from profile
+        // Fetch name, contact_email and language from profile
         const { data: profile } = await supabase
           .from('profiles')
-          .select('contact_email, preferred_language')
+          .select('display_name, contact_email, preferred_language')
           .eq('id', user.id)
           .single()
+        const studentName = pickName({ profileName: profile?.display_name, meta: user.user_metadata, email: user.email })
 
         await notifyCancellation({
           user: {
@@ -156,7 +157,7 @@ export async function POST(request: NextRequest) {
 
         if (!skipAdminEmail) {
           await sendAdminCancellationNotification({
-            studentName,
+            studentName: studentName || user.email || '',
             studentEmail: user.email || '',
             lessonDate: emailDate,
             lessonTime: emailTime,

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { getSupabaseAdmin } from '@/lib/supabase-admin'
 import { notifyReminder } from '@/lib/notify'
+import { currentRoomUrl, pickName } from '@/lib/student-name'
 
 // GET /api/cron/reminders
 // Called every ~15 minutes by an external cron service
@@ -70,7 +71,7 @@ export async function GET(request: NextRequest) {
 
       // Final fallback for non-LINE users
       if (!studentName) {
-        studentName = email?.split('@')[0] || 'Student'
+        studentName = pickName({ email }) || 'Student'
       }
 
       // Skip if we have no way to contact the student (email, LINE, or push)
@@ -91,7 +92,7 @@ export async function GET(request: NextRequest) {
       })
 
       try {
-        const classroomUrl = booking.whereby_room_url || 'https://eigo.io/dashboard'
+        const classroomUrl = currentRoomUrl(booking.whereby_room_url, booking.profiles?.display_name, email) || 'https://eigo.io/dashboard'
 
         // Send 30-minute reminder (between 15-45 minutes before)
         const minutesUntil = hoursUntil * 60

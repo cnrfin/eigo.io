@@ -4,6 +4,7 @@ import { createClient } from '@supabase/supabase-js'
 import { getSupabaseAdmin } from '@/lib/supabase-admin'
 import { getUserPermissions } from '@/lib/user-permissions'
 import { filterUpcoming } from '@/lib/classroom/upcoming'
+import { currentRoomUrl } from '@/lib/student-name'
 
 // GET /api/calendar/upcoming
 export async function GET(request: NextRequest) {
@@ -46,7 +47,10 @@ export async function GET(request: NextRequest) {
   // actually running over stays (so the student can rejoin) until the room
   // closes or their next lesson opens. See src/lib/classroom/upcoming.ts.
   const admin = getSupabaseAdmin()
-  const perms = await getUserPermissions(admin, verified.user.id)
+  const [perms, { data: profile }] = await Promise.all([
+    getUserPermissions(admin, verified.user.id),
+    supabase.from('profiles').select('display_name').eq('id', verified.user.id).maybeSingle(),
+  ])
   // AI tutor lessons (retired feature) stay in the database but aren't listed
   const upcoming = await filterUpcoming(admin, (bookings || []).filter((b) => b.lesson_kind !== 'ai'), () => perms.classroom_enabled)
 
@@ -57,7 +61,7 @@ export async function GET(request: NextRequest) {
     durationMinutes: b.duration_minutes,
     status: b.status,
     googleEventId: b.google_event_id,
-    wherebyRoomUrl: b.whereby_room_url,
+    wherebyRoomUrl: currentRoomUrl(b.whereby_room_url, profile?.display_name, verified.user.email),
     wherebyMeetingId: b.whereby_meeting_id,
   }))
 

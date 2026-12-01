@@ -3,6 +3,7 @@
 import { createContext, useContext, useState, useEffect, useCallback, ReactNode } from 'react'
 import { User, Session } from '@supabase/supabase-js'
 import { supabase } from '@/lib/supabase'
+import { pickName } from '@/lib/student-name'
 
 type AuthContextType = {
   user: User | null
@@ -36,20 +37,9 @@ type AuthContextType = {
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined)
 
-/** addresses that aren't the person's: Apple's Hide My Email relay and LINE's placeholder */
-const isPlaceholderEmail = (email?: string | null) =>
-  !email || /@privaterelay\.appleid\.com$/i.test(email) || email.endsWith('@line.eigo.io')
-
 function nameFor(user: User | null, profileName: string | null): string {
   if (!user) return ''
-  const meta = user.user_metadata ?? {}
-  return (
-    profileName ||
-    (typeof meta.full_name === 'string' && meta.full_name.trim()) ||
-    (typeof meta.name === 'string' && meta.name.trim()) ||
-    (!isPlaceholderEmail(user.email) ? user.email!.split('@')[0] : '') ||
-    ''
-  )
+  return pickName({ profileName, meta: user.user_metadata, email: user.email })
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
