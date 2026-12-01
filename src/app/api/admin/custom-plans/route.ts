@@ -1,19 +1,24 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { verifyAdmin, getAdminSupabase } from '@/lib/admin'
-import { getStripe } from '@/lib/stripe'
-import { getActiveSale, getCustomPrice, getTrialCoupon, listCustomPrices, newOfferToken, toOffer, type OfferRow } from '@/lib/custom-plans-server'
-import { TRIAL_LINK_HOURS } from '@/lib/custom-plans'
+import { getStripe, planForPriceId } from '@/lib/stripe'
+import {
+  getActiveSale, getCustomPrice, getStandardPrice, getTrialCoupon, listCustomPrices, listStandardPrices,
+  newOfferToken, toOffer, type OfferRow,
+} from '@/lib/custom-plans-server'
+import { saleAllowed, TRIAL_LINK_HOURS } from '@/lib/custom-plans'
 
 /**
- * Admin: custom plans for one student.
+ * Admin: payment links for one student (a standard plan or a custom plan).
  *
  * GET    /api/admin/custom-plans?userId=…
- *   The custom prices in Stripe, the running sale (if any), the student's
- *   payment links, and whether they already have an active subscription.
+ *   The standard plans and custom prices, the running sale (if any), the
+ *   student's payment links, whether they already have an active
+ *   subscription, and whether they're new (never subscribed).
  * POST   /api/admin/custom-plans   { userId, priceId, minutes, applySale, applyTrial }
  *   Create a payment link (an open offer) for the student. applyTrial gives
- *   the 48-hour trial price (the trial coupon for the price's length) and
- *   makes the link expire after 48 hours; it never stacks with the sale.
+ *   the 48-hour trial price (a standard plan's own trial price, or the trial
+ *   coupon on a custom price) and makes the link expire after 48 hours; it
+ *   never stacks with the sale. Standard plans ignore `minutes`: theirs are fixed.
  * DELETE /api/admin/custom-plans?offerId=…
  *   Turn off an unpaid link.
  */
@@ -27,17 +32,20 @@ export async function GET(request: NextRequest) {
   const supabase = getAdminSupabase()
   const stripe = getStripe()
   try {
-    const [prices, sale, offersRes, subRes] = await Promise.all([
+    const [standard, custom, sale, offersRes, subRes] = await Promise.all([
+      listStandardPrices(stripe),
       listCustomPrices(stripe),
       getActiveSale(stripe),
       supabase.from('custom_plan_offers').select('*').eq('user_id', userId).order('created_at', { ascending: false }),
       supabase.from('subscriptions').select('plan, status, payment_source').eq('user_id', userId).maybeSingle(),
     ])
     if (offersRes.error) throw offersRes.error
+    if (subRes.error) throw subRes.error
     const sub = subRes.data
     const active = sub && ['active', 'trialing', 'past_due'].includes(sub.status) ? sub : null
     return NextResponse.json({
-      prices,
+      prices: [...standard, ...custom],
+      newStudent: !sub,
       sale: sale ? { percentOff: sale.percentOff, endsAt: sale.endsAt, name: sale.name, forever: sale.forever } : null,
       offers: (offersRes.data as OfferRow[]).map(toOffer),
       activeSubscription: active ? { plan: active.plan, status: active.status, paymentSource: active.payment_source || 'stripe' } : null,
@@ -60,20 +68,31 @@ export async function POST(request: NextRequest) {
   }
   const { userId, priceId, applyTrial } = body
   const applySale = body.applySale && !applyTrial // the trial and the sale never stack
-  const minutes = Math.round(Number(body.minutes))
-  if (!userId || !priceId || !Number.isFinite(minutes) || minutes <= 0) {
-    return NextResponse.json({ error: 'userId, priceId and a positive number of minutes are required' }, { status: 400 })
-  }
+  if (!userId || !priceId) return NextResponse.json({ error: 'userId and priceId are required' }, { status: 400 })
 
   const stripe = getStripe()
-  const price = await getCustomPrice(stripe, priceId)
-  if (!price) return NextResponse.json({ error: 'That price isn’t an active custom price in Stripe' }, { status: 400 })
-  const sale = applySale ? await getActiveSale(stripe) : null
-  if (applySale && !sale) return NextResponse.json({ error: 'There’s no sale running right now' }, { status: 400 })
-  const trial = applyTrial ? await getTrialCoupon(stripe, price.intervalUnit, price.intervalCount) : null
-  if (applyTrial && !trial) return NextResponse.json({ error: 'There’s no trial coupon for this plan length in Stripe' }, { status: 400 })
+  const std = planForPriceId(priceId)
+  const price = std ? await getStandardPrice(stripe, std.plan, std.interval) : await getCustomPrice(stripe, priceId)
+  // a standard plan is only ever picked by its full price; the trial is the switch
+  if (!price || price.id !== priceId) return NextResponse.json({ error: 'That price isn’t an active plan in Stripe' }, { status: 400 })
+  const minutes = std ? price.minutes ?? 0 : Math.round(Number(body.minutes))
+  if (!std && !(minutes > 0)) return NextResponse.json({ error: 'A positive number of minutes is required' }, { status: 400 })
 
   const supabase = getAdminSupabase()
+  if (applySale && std) {
+    const { data: sub, error: subError } = await supabase.from('subscriptions').select('id').eq('user_id', userId).maybeSingle()
+    if (subError) return NextResponse.json({ error: 'Could not check the student’s past plans' }, { status: 500 })
+    if (!saleAllowed(std.plan, !sub)) {
+      return NextResponse.json({ error: std.plan === 'test' ? 'The sale doesn’t apply to Exam Pass' : 'On standard plans, the sale is for new students only' }, { status: 400 })
+    }
+  }
+  const sale = applySale ? await getActiveSale(stripe) : null
+  if (applySale && !sale) return NextResponse.json({ error: 'There’s no sale running right now' }, { status: 400 })
+  const trialPercent = !applyTrial ? null
+    : std ? price.trialPercent
+    : (await getTrialCoupon(stripe, price.intervalUnit, price.intervalCount))?.percentOff ?? null
+  if (applyTrial && trialPercent == null) return NextResponse.json({ error: 'There’s no trial price for this plan' }, { status: 400 })
+
   // One open link per student: creating a new one turns off the old.
   await supabase.from('custom_plan_offers').update({ status: 'cancelled' }).eq('user_id', userId).eq('status', 'open')
 
@@ -88,9 +107,9 @@ export async function POST(request: NextRequest) {
       interval_count: price.intervalCount,
       minutes_per_period: minutes,
       apply_sale: !!sale,
-      apply_trial: !!trial,
-      trial_percent: trial?.percentOff ?? null,
-      expires_at: trial ? new Date(Date.now() + TRIAL_LINK_HOURS * 3600_000).toISOString() : null,
+      apply_trial: trialPercent != null,
+      trial_percent: trialPercent,
+      expires_at: trialPercent != null ? new Date(Date.now() + TRIAL_LINK_HOURS * 3600_000).toISOString() : null,
     })
     .select('*')
     .single()

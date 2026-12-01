@@ -14,6 +14,8 @@ interface PayInfo {
   status: 'open' | 'paid' | 'cancelled' | 'expired'
   forYou: boolean | null
   name: string | null
+  /** e.g. "Student Standard"; null for a custom plan */
+  planName: string | null
   priceJpy: number
   payJpy: number
   salePercent: number | null
@@ -203,19 +205,28 @@ function PlanCard({ info, ja, signedIn, paying, error, onPay, onSignIn, onSwitch
   const months = periodMonths(info.intervalUnit, info.intervalCount)
   const monthly = info.intervalUnit === 'month' && info.intervalCount === 1
 
-  const title = info.name
+  // Standard plans go by their name; a custom plan is "made for" the student.
+  const weekly = Math.round(info.minutes / months / 4)
+  const title = info.planName
+    ? (ja && info.planName === 'Exam Pass' ? '模試パス' : info.planName)
+    : info.name
     ? (ja ? `${info.name}さん専用のプラン` : `A plan made for ${info.name}`)
     : t('あなた専用のプラン', 'A plan made for you')
-  const minutesText = monthly
+  // Standard plans show their weekly pace on its own row, so no monthly figure here.
+  const showMonthly = months >= 2 && !info.planName
+  const minutesText = info.minutes === 0
+    ? t('模試のみ（レッスンなし）', 'Mock tests only, no lessons')
+    : monthly
     ? t(`毎月${info.minutes}分`, `${info.minutes} min a month`)
     : ja
-      ? `${info.intervalCount}${{ day: '日', week: '週間', month: 'ヶ月', year: '年' }[info.intervalUnit]}で${info.minutes}分${months >= 2 ? `（月${Math.round(info.minutes / months)}分）` : ''}`
-      : `${info.minutes} min ${intervalLabel(info.intervalUnit, info.intervalCount, false)}${months >= 2 ? ` (${Math.round(info.minutes / months)} a month)` : ''}`
+      ? `${info.intervalCount}${{ day: '日', week: '週間', month: 'ヶ月', year: '年' }[info.intervalUnit]}で${info.minutes}分${showMonthly ? `（月${Math.round(info.minutes / months)}分）` : ''}`
+      : `${info.minutes} min ${intervalLabel(info.intervalUnit, info.intervalCount, false)}${showMonthly ? ` (${Math.round(info.minutes / months)} a month)` : ''}`
   const renewText = ja
-    ? `${intervalLabel(info.intervalUnit, info.intervalCount, true)}${monthly ? '' : 'に'}自動更新`
+    ? `${intervalLabel(info.intervalUnit, info.intervalCount, true)}${info.intervalCount === 1 ? '' : 'に'}自動更新`
     : `Renews ${intervalLabel(info.intervalUnit, info.intervalCount, false)}`
 
   const rows: [string, string][] = [
+    ...(info.planName && info.minutes > 0 ? [[t('ペースの目安', 'Pace'), t(`週${weekly}分`, `${weekly} min a week`)] as [string, string]] : []),
     [t('レッスン時間', 'Lessons'), minutesText],
     [t('お支払い', 'Billing'), renewText],
     ...(sale && info.saleForever ? [[t('割引', 'Discount'), t('ご継続中はずっとこの料金', 'Kept for as long as you stay')] as [string, string]] : []),
@@ -248,7 +259,7 @@ function PlanCard({ info, ja, signedIn, paying, error, onPay, onSignIn, onSwitch
       <div className="mt-5">
         {rows.map(([k, v]) => (
           <div key={k} className="flex justify-between gap-4 py-2.5 text-sm" style={{ borderTop: '1px solid var(--divider)', lineHeight: ja ? 1.85 : 1.7 }}>
-            <span style={{ color: 'var(--text-muted)' }}>{k}</span>
+            <span className="shrink-0 whitespace-nowrap" style={{ color: 'var(--text-muted)' }}>{k}</span>
             <span className="text-right" style={{ color: 'var(--text)' }}>{v}</span>
           </div>
         ))}

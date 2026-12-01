@@ -1,12 +1,18 @@
 /**
- * Custom plans: a plan made for one student, paid through eigo.io/pay/<token>.
+ * Payment links: a plan for one student, paid through eigo.io/pay/<token>. Either
+ * a custom plan made for them, or one of the standard plans (Lite, Standard, Exam Pass).
  * Shared, client-safe helpers (labels and take-home maths). The Stripe and
  * database side lives in custom-plans-server.ts.
  */
 
+import type { PlanName } from './stripe'
+
 export type IntervalUnit = 'day' | 'week' | 'month' | 'year'
 
-/** A Stripe price the admin can offer (a recurring JPY price on a product tagged eigo_custom=true). */
+/**
+ * A Stripe price the admin can offer: a standard plan's full price, or a custom
+ * price (recurring JPY, on a product tagged eigo_custom=true).
+ */
 export interface CustomPrice {
   id: string
   label: string // the price's nickname in Stripe, else the product name
@@ -15,14 +21,28 @@ export interface CustomPrice {
   intervalCount: number
   /** Suggested minutes per payment (from eigo_minutes metadata, or "週N分" in the product name); null if unknown */
   minutes: number | null
-  /** The 48-hour trial discount for this length (3-month plans only), or null if there's no trial coupon for it */
+  /** The standard plan this price is for, or null for a custom price. Standard plans have fixed minutes. */
+  plan: PlanName | null
+  /** The 48-hour trial price and its % off: a standard plan's own trial price, or the coupon on 3-month custom plans. null = no trial */
+  trialJpy: number | null
   trialPercent: number | null
+}
+
+/**
+ * Whether the sale can go on a link. Custom plans: always. Lite and Standard:
+ * new students only. Exam Pass: never.
+ */
+export function saleAllowed(plan: PlanName | null, newStudent: boolean): boolean {
+  if (plan === null) return true
+  return plan !== 'test' && newStudent
 }
 
 export interface CustomOffer {
   id: string
   token: string
   stripePriceId: string
+  /** e.g. "Student Standard"; null for a custom plan */
+  planName: string | null
   priceJpy: number
   intervalUnit: IntervalUnit
   intervalCount: number

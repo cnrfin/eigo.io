@@ -1,12 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
-import { getStripe } from '@/lib/stripe'
+import { getStripe, planForPriceId } from '@/lib/stripe'
 import { getSupabaseAdmin } from '@/lib/supabase-admin'
-import { getActiveSale, getTrialCoupon, type OfferRow } from '@/lib/custom-plans-server'
+import { getActiveSale, getStandardTrial, getTrialCoupon, offerPlanName, type OfferRow } from '@/lib/custom-plans-server'
 import { offerExpired, salePrice } from '@/lib/custom-plans'
 
 /**
- * A custom-plan payment link (eigo.io/pay/<token>).
+ * A payment link (eigo.io/pay/<token>) for a custom plan or a standard one.
  *
  * GET  → the plan, for the pay page. Works signed out (no name shown) so the
  *        student sees what it is before signing in. Signed in, `forYou` says
@@ -16,16 +16,36 @@ import { offerExpired, salePrice } from '@/lib/custom-plans'
  *        except trial-price links, which stop working 48 hours after they're made.
  */
 
-/** What the student is offered: the trial coupon on a trial link, else the sale if it's on and still running. */
-async function discountFor(offer: OfferRow) {
+interface Discount {
+  kind: 'trial' | 'sale'
+  payJpy: number
+  percentOff: number
+  name: string | null
+  forever: boolean
+  /** How checkout applies it: a coupon on the full price, or (standard plans' trial) a different price */
+  couponId?: string
+  priceId?: string
+}
+
+/** What the student is offered: the trial price on a trial link, else the sale if it's on and still running. */
+async function discountFor(offer: OfferRow): Promise<Discount | null> {
   const stripe = getStripe()
   if (offer.apply_trial) {
+    const std = planForPriceId(offer.stripe_price_id)
+    if (std) {
+      const trial = await getStandardTrial(stripe, std.plan, std.interval)
+      if (!trial || trial.priceJpy >= offer.price_jpy) return null
+      return {
+        kind: 'trial', payJpy: trial.priceJpy, priceId: trial.priceId, name: null, forever: true,
+        percentOff: Math.round(((offer.price_jpy - trial.priceJpy) * 100) / offer.price_jpy),
+      }
+    }
     const trial = await getTrialCoupon(stripe, offer.interval_unit, offer.interval_count)
-    return trial ? { kind: 'trial' as const, couponId: trial.couponId, percentOff: trial.percentOff, name: null, forever: true } : null
+    return trial ? { kind: 'trial', payJpy: salePrice(offer.price_jpy, trial.percentOff), couponId: trial.couponId, percentOff: trial.percentOff, name: null, forever: true } : null
   }
   if (offer.apply_sale) {
     const sale = await getActiveSale(stripe)
-    return sale ? { kind: 'sale' as const, couponId: sale.couponId, percentOff: sale.percentOff, name: sale.name, forever: sale.forever } : null
+    return sale ? { kind: 'sale', payJpy: salePrice(offer.price_jpy, sale.percentOff), couponId: sale.couponId, percentOff: sale.percentOff, name: sale.name, forever: sale.forever } : null
   }
   return null
 }
@@ -74,7 +94,8 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     forYou,
     name,
     priceJpy: offer.price_jpy,
-    payJpy: discount ? salePrice(offer.price_jpy, discount.percentOff) : offer.price_jpy,
+    planName: offerPlanName(offer.stripe_price_id),
+    payJpy: discount?.payJpy ?? offer.price_jpy,
     salePercent: discount?.percentOff ?? null,
     saleName: discount?.name ?? null,
     saleForever: discount?.forever ?? false,
@@ -120,11 +141,14 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
       customerId = customer.id
     }
 
+    // A standard plan gets the same metadata as the plans page's checkout, so the
+    // webhook sets up the real plan (a custom one otherwise).
+    const std = planForPriceId(offer.stripe_price_id)
     const meta = {
       supabase_user_id: user.id,
-      plan: 'custom',
-      interval: 'custom',
-      tier: 'full',
+      plan: std?.plan ?? 'custom',
+      interval: std?.interval ?? 'custom',
+      tier: std && discount?.kind === 'trial' ? 'trial' : 'full',
       minutes_per_month: String(offer.minutes_per_period),
       custom_offer_id: offer.id,
     }
@@ -133,8 +157,8 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
       customer: customerId,
       mode: 'subscription',
       currency: 'jpy',
-      line_items: [{ price: offer.stripe_price_id, quantity: 1 }],
-      ...(discount ? { discounts: [{ coupon: discount.couponId }] } : {}),
+      line_items: [{ price: discount?.priceId ?? offer.stripe_price_id, quantity: 1 }],
+      ...(discount?.couponId ? { discounts: [{ coupon: discount.couponId }] } : {}),
       // a trial checkout can't outlive the link (Stripe needs 30 minutes to 24 hours from now)
       ...(offer.expires_at ? { expires_at: Math.floor(Math.min(Math.max(new Date(offer.expires_at).getTime(), Date.now() + 31 * 60_000), Date.now() + 23.5 * 3600_000) / 1000) } : {}),
       success_url: `${baseUrl}/dashboard?subscribed=true`,

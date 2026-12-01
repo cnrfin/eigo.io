@@ -4,13 +4,15 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Squircle } from '@squircle-js/react'
 import SquircleBox from '@/components/ui/SquircleBox'
 import {
-  HOURLY_FLOOR_GBP, intervalLabel, offerExpired, periodMonths, salePrice, takeHomePerHour,
+  HOURLY_FLOOR_GBP, intervalLabel, offerExpired, periodMonths, saleAllowed, salePrice, takeHomePerHour,
   type CustomOffer, type CustomPrice, type SaleInfo,
 } from '@/lib/custom-plans'
 
 interface PanelData {
   prices: CustomPrice[]
   sale: SaleInfo | null
+  /** never subscribed before: on standard plans, the sale is for new students only */
+  newStudent: boolean
   offers: CustomOffer[]
   activeSubscription: { plan: string; status: string; paymentSource: string } | null
 }
@@ -23,8 +25,14 @@ function offerCharge(o: CustomOffer, sale: SaleInfo | null): number {
   return o.priceJpy
 }
 
+/** "Student Standard · ¥200,000 every year" / "¥27,500 every 3 months · カスタムプラン（…）" */
+function priceLabel(p: CustomPrice): string {
+  const amount = `${yen(p.priceJpy)} ${intervalLabel(p.intervalUnit, p.intervalCount, false)}`
+  return p.plan ? `${p.label} · ${amount}` : `${amount}${p.label ? ` · ${p.label}` : ''}`
+}
+
 function offerExtra(o: CustomOffer): string {
-  return o.applyTrial ? `, trial price ${o.trialPercent}% off` : o.applySale ? ', with the sale' : ''
+  return o.applyTrial ? `, trial price ${Math.round(o.trialPercent ?? 0)}% off` : o.applySale ? ', with the sale' : ''
 }
 
 function Toggle({ on, label, onClick }: { on: boolean; label: string; onClick: () => void }) {
@@ -43,8 +51,8 @@ function Toggle({ on, label, onClick }: { on: boolean; label: string; onClick: (
 const PLAN_NAMES: Record<string, string> = { light: 'Student Lite', standard: 'Student Standard', test: 'Exam Pass', custom: 'custom', ai: 'AI' }
 
 /**
- * Admin, Permissions tab: make a custom plan for the selected student and get
- * the eigo.io/pay link to send them.
+ * Admin, Permissions tab: pick a plan for the selected student (a standard plan
+ * or a custom one) and get the eigo.io/pay link to send them.
  */
 export default function CustomPlanPanel({ userId, userName, userEmail, accessToken }: {
   userId: string
@@ -77,7 +85,7 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
       setPriceId((cur) => {
         const chosen = prices.find((p) => p.id === cur) ?? prices[0]
         // Pre-fill the minutes for the first price shown, unless some are already typed.
-        if (chosen?.minutes) setMinutes((m) => m || String(chosen.minutes))
+        if (chosen?.minutes != null) setMinutes((m) => m || String(chosen.minutes))
         return chosen?.id ?? ''
       })
     } catch (e) {
@@ -94,10 +102,11 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
 
   const price = data?.prices.find((p) => p.id === priceId) ?? null
   const mins = Math.round(Number(minutes))
-  const trialOn = !!price?.trialPercent && applyTrial
-  const saleOn = !!data?.sale && applySale && !trialOn
+  const trialOn = price?.trialJpy != null && applyTrial
+  const canSale = !!data?.sale && !!price && saleAllowed(price.plan, data.newStudent)
+  const saleOn = canSale && applySale && !trialOn
   const charge = !price ? 0
-    : trialOn ? salePrice(price.priceJpy, price.trialPercent!)
+    : trialOn ? price.trialJpy!
     : saleOn && data?.sale ? salePrice(price.priceJpy, data.sale.percentOff)
     : price.priceJpy
   const hourly = price && mins > 0 ? takeHomePerHour(charge, mins) : null
@@ -110,12 +119,12 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
   const pickPrice = (id: string) => {
     setPriceId(id)
     const p = data?.prices.find((x) => x.id === id)
-    if (p?.minutes) setMinutes(String(p.minutes))
+    if (p?.minutes != null) setMinutes(String(p.minutes))
   }
 
   const create = async () => {
     if (!price) return setMsg('Pick a price first')
-    if (!(mins > 0)) return setMsg('Enter the minutes for each payment')
+    if (!price.plan && !(mins > 0)) return setMsg('Enter the minutes for each payment')
     setBusy(true)
     setMsg('')
     try {
@@ -161,7 +170,7 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
     <SquircleBox cornerRadius={14} className="p-6 space-y-5" style={{ background: 'var(--surface)' }}>
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="font-semibold" style={{ color: 'var(--text)' }}>Custom plan</p>
+          <p className="font-semibold" style={{ color: 'var(--text)' }}>Payment link</p>
           <p className="text-xs" style={{ color: 'var(--text-muted)' }}>Charges automatically on the Stripe price’s schedule.</p>
         </div>
         {openOffer && (
@@ -175,13 +184,13 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
       {data && data.activeSubscription && (
         <p className="text-sm px-4 py-3 rounded-lg" style={{ background: 'var(--amber-bg)', color: 'var(--text)' }}>
           {userName} has an active {PLAN_NAMES[data.activeSubscription.plan] ?? data.activeSubscription.plan} plan
-          {data.activeSubscription.paymentSource === 'apple' ? ' through Apple' : ''}. They can’t pay a custom plan link until it’s cancelled.
+          {data.activeSubscription.paymentSource === 'apple' ? ' through Apple' : ''}. They can’t pay a link until it’s cancelled.
         </p>
       )}
 
       {data && data.prices.length === 0 && (
         <p className="text-sm" style={{ color: 'var(--text-muted)' }}>
-          No custom prices in Stripe yet. Add a recurring JPY price to a product whose metadata has <code>eigo_custom</code> set to <code>true</code>.
+          No plans found in Stripe. Check the plan price settings, or add a recurring JPY price to a product whose metadata has <code>eigo_custom</code> set to <code>true</code>.
         </p>
       )}
 
@@ -189,13 +198,15 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
         <>
           <div className="grid gap-3 sm:grid-cols-[1.5fr_1fr]">
             <label className="block">
-              <span className="block text-xs mb-1.5" style={{ color: 'var(--text-muted)' }}>Stripe price</span>
+              <span className="block text-xs mb-1.5" style={{ color: 'var(--text-muted)' }}>Plan</span>
               <select value={priceId} onChange={(e) => pickPrice(e.target.value)} className="w-full text-sm px-3 py-2.5 rounded-lg border-none outline-none" style={fieldStyle}>
-                {data.prices.map((p) => (
-                  <option key={p.id} value={p.id}>
-                    {yen(p.priceJpy)} {intervalLabel(p.intervalUnit, p.intervalCount, false)}{p.label ? ` · ${p.label}` : ''}
-                  </option>
-                ))}
+                {([['Standard plans', data.prices.filter((p) => p.plan)], ['Custom plans', data.prices.filter((p) => !p.plan)]] as const)
+                  .filter(([, group]) => group.length > 0)
+                  .map(([heading, group]) => (
+                    <optgroup key={heading} label={heading}>
+                      {group.map((p) => <option key={p.id} value={p.id}>{priceLabel(p)}</option>)}
+                    </optgroup>
+                  ))}
               </select>
             </label>
             <label className="block">
@@ -203,7 +214,8 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
               <input
                 type="number" inputMode="numeric" min={15} step={15} value={minutes} placeholder="360"
                 onChange={(e) => setMinutes(e.target.value)}
-                className="w-full text-sm px-3 py-2.5 rounded-lg border-none outline-none" style={fieldStyle}
+                disabled={!!price?.plan} title={price?.plan ? 'Fixed for standard plans' : undefined}
+                className="w-full text-sm px-3 py-2.5 rounded-lg border-none outline-none disabled:opacity-60" style={fieldStyle}
               />
             </label>
           </div>
@@ -211,10 +223,10 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
             <p className="text-xs -mt-3" style={{ color: 'var(--text-muted)' }}>About {Math.round(mins / months)} minutes a month</p>
           )}
 
-          {price?.trialPercent != null && (
+          {price?.trialJpy != null && price.trialPercent != null && (
             <div className="flex items-center justify-between gap-4">
               <div>
-                <p className="text-sm font-medium" style={{ color: 'var(--text)' }}>Trial price, {price.trialPercent}% off</p>
+                <p className="text-sm font-medium" style={{ color: 'var(--text)' }}>Trial price, {Math.round(price.trialPercent)}% off</p>
                 <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
                   Kept for as long as they stay subscribed. The link stops working 48 hours after you make it{data.sale ? ', and the sale is off' : ''}.
                 </p>
@@ -223,7 +235,7 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
             </div>
           )}
 
-          {data.sale && !trialOn && (
+          {data.sale && canSale && !trialOn && (
             <div className="flex items-center justify-between gap-4">
               <div>
                 <p className="text-sm font-medium" style={{ color: 'var(--text)' }}>{data.sale.name || 'Sale'}, {data.sale.percentOff}% off</p>
@@ -272,7 +284,7 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
       {openOffer && (
         <div className="pt-5 space-y-3" style={{ borderTop: '1px solid var(--divider)' }}>
           <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
-            Send this to {userName} on LINE or by email: {yen(offerCharge(openOffer, data?.sale ?? null))}{' '}
+            Send this to {userName} on LINE or by email: {openOffer.planName ?? 'Custom plan'}, {yen(offerCharge(openOffer, data?.sale ?? null))}{' '}
             {intervalLabel(openOffer.intervalUnit, openOffer.intervalCount, false)}, {openOffer.minutesPerPeriod} minutes{offerExtra(openOffer)}
           </p>
           <div className="flex items-center gap-2 rounded-lg pl-3 pr-1.5 py-1.5" style={{ background: 'var(--surface-hover)' }}>
@@ -298,7 +310,7 @@ export default function CustomPlanPanel({ userId, userName, userEmail, accessTok
         <div className="pt-4 space-y-1" style={{ borderTop: '1px solid var(--divider)' }}>
           {paidOffers.map((o) => (
             <p key={o.id} className="text-xs" style={{ color: 'var(--text-muted)' }}>
-              Paid {o.paidAt ? new Date(o.paidAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : ''}: {yen(o.priceJpy)}{' '}
+              Paid {o.paidAt ? new Date(o.paidAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : ''}: {o.planName ?? 'Custom plan'}, {yen(o.priceJpy)}{' '}
               {intervalLabel(o.intervalUnit, o.intervalCount, false)}, {o.minutesPerPeriod} minutes{offerExtra(o)}
             </p>
           ))}

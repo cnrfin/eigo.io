@@ -1,9 +1,13 @@
 import { randomBytes } from 'node:crypto'
 import type Stripe from 'stripe'
-import { minutesFromWeekly, type CustomOffer, type CustomPrice, type IntervalUnit, type SaleInfo } from '@/lib/custom-plans'
+import { minutesFromWeekly, salePrice, type CustomOffer, type CustomPrice, type IntervalUnit, type SaleInfo } from '@/lib/custom-plans'
+import { getStripePriceId, PLAN_DISPLAY_NAMES, planAllowance, planForPriceId, type BillingInterval, type PlanName } from '@/lib/stripe'
 
 /**
- * Server side of custom plans.
+ * Server side of payment links (custom plans and the standard plans).
+ *
+ * A standard plan's link always stores the plan's FULL price ID; with the trial
+ * on, checkout swaps in that plan's own trial price (the one the plans page uses).
  *
  * Stripe setup (done by hand in the Stripe dashboard):
  * - Custom prices: recurring JPY prices on a product whose metadata has
@@ -28,7 +32,9 @@ export async function listCustomPrices(stripe: Stripe): Promise<CustomPrice[]> {
     const prod = product as Stripe.Product
     if (!prod.active || prod.metadata?.[CUSTOM_PRODUCT_FLAG] !== 'true') continue
     const parsed = toCustomPrice(p, prod)
-    if (parsed) prices.push({ ...parsed, trialPercent: trials.get(trialKey(parsed.intervalUnit, parsed.intervalCount))?.percentOff ?? null })
+    if (!parsed) continue
+    const trialPercent = trials.get(trialKey(parsed.intervalUnit, parsed.intervalCount))?.percentOff ?? null
+    prices.push({ ...parsed, trialPercent, trialJpy: trialPercent == null ? null : salePrice(parsed.priceJpy, trialPercent) })
   }
   return prices.sort((a, b) => a.priceJpy - b.priceJpy)
 }
@@ -56,8 +62,67 @@ function toCustomPrice(p: Stripe.Price, prod: Stripe.Product): CustomPrice | nul
     intervalUnit: unit,
     intervalCount: count,
     minutes: suggestedMinutes(p, prod, unit, count),
-    trialPercent: null, // filled in by listCustomPrices
+    plan: null,
+    trialJpy: null, // both filled in by listCustomPrices
+    trialPercent: null,
   }
+}
+
+const STANDARD_PLANS: [PlanName, BillingInterval][] = [
+  ['light', 'monthly'], ['light', 'yearly'],
+  ['standard', 'monthly'], ['standard', 'yearly'],
+  ['test', 'monthly'],
+]
+
+/** A usable recurring JPY price's amount, or null. */
+async function priceAmount(stripe: Stripe, priceId: string): Promise<number | null> {
+  const p = await stripe.prices.retrieve(priceId)
+  return p.active && p.currency === 'jpy' && p.recurring && p.unit_amount != null ? p.unit_amount : null
+}
+
+/** One standard plan at the amounts in Stripe, or null if its full price isn't set up. */
+export async function getStandardPrice(stripe: Stripe, plan: PlanName, interval: BillingInterval): Promise<CustomPrice | null> {
+  try {
+    const id = getStripePriceId(plan, interval, 'full')
+    const [full, trial] = await Promise.all([
+      priceAmount(stripe, id),
+      getStandardTrial(stripe, plan, interval),
+    ])
+    if (full == null) return null
+    const hasTrial = trial != null && trial.priceJpy < full
+    return {
+      id,
+      label: PLAN_DISPLAY_NAMES[plan],
+      priceJpy: full,
+      intervalUnit: interval === 'yearly' ? 'year' : 'month',
+      intervalCount: 1,
+      minutes: planAllowance(plan, interval),
+      plan,
+      trialJpy: hasTrial ? trial.priceJpy : null,
+      trialPercent: hasTrial ? ((full - trial.priceJpy) * 100) / full : null,
+    }
+  } catch (err) {
+    console.error(`Standard price ${plan} ${interval} unavailable:`, err)
+    return null
+  }
+}
+
+/** A standard plan's own trial price (Exam Pass has none), or null if it can't be used. */
+export async function getStandardTrial(stripe: Stripe, plan: PlanName, interval: BillingInterval): Promise<{ priceId: string; priceJpy: number } | null> {
+  if (plan === 'test') return null
+  try {
+    const priceId = getStripePriceId(plan, interval, 'trial')
+    const priceJpy = await priceAmount(stripe, priceId)
+    return priceJpy == null ? null : { priceId, priceJpy }
+  } catch {
+    return null
+  }
+}
+
+/** Every standard plan that can be offered, in plans-page order. */
+export async function listStandardPrices(stripe: Stripe): Promise<CustomPrice[]> {
+  const prices = await Promise.all(STANDARD_PLANS.map(([plan, interval]) => getStandardPrice(stripe, plan, interval)))
+  return prices.filter((p): p is CustomPrice => p !== null)
 }
 
 /**
@@ -152,11 +217,18 @@ export interface OfferRow {
   paid_at: string | null
 }
 
+/** The standard plan's name for a link, or null for a custom plan. */
+export function offerPlanName(stripePriceId: string): string | null {
+  const std = planForPriceId(stripePriceId)
+  return std ? PLAN_DISPLAY_NAMES[std.plan] : null
+}
+
 export function toOffer(r: OfferRow): CustomOffer {
   return {
     id: r.id,
     token: r.token,
     stripePriceId: r.stripe_price_id,
+    planName: offerPlanName(r.stripe_price_id),
     priceJpy: r.price_jpy,
     intervalUnit: r.interval_unit,
     intervalCount: r.interval_count,
