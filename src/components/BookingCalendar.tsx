@@ -15,7 +15,7 @@ export type BookingResultDetail = { date: string; time: string; success: boolean
 export type BookingResult = { success: boolean; message: string; details?: BookingResultDetail[] }
 
 
-export default function BookingCalendar({ selectedDuration, onBookingComplete, rescheduleLesson, hasSubscription = false, testMode = false, minutesRemaining = null }: { selectedDuration?: number; onBookingComplete?: (result?: BookingResult) => void; rescheduleLesson?: { id: string; googleEventId: string | null }; hasSubscription?: boolean; /** test account (user_permissions.booking_test_mode): every duration and every time of day */ testMode?: boolean; /** plan minutes left this month (usage bar); null hides it */ minutesRemaining?: number | null }) {
+export default function BookingCalendar({ selectedDuration, onBookingComplete, rescheduleLesson, hasSubscription = false, testMode = false, minutesRemaining = null, billingInterval = 'monthly' }: { selectedDuration?: number; onBookingComplete?: (result?: BookingResult) => void; rescheduleLesson?: { id: string; googleEventId: string | null }; hasSubscription?: boolean; /** test account (user_permissions.booking_test_mode): every duration and every time of day */ testMode?: boolean; /** plan minutes left this billing period (usage bar); null hides it */ minutesRemaining?: number | null; /** which period they're for: the label says this month, this year or until renewal */ billingInterval?: 'monthly' | 'yearly' | 'custom' }) {
   const { t, locale } = useLanguage()
   const { session } = useAuth()
   const [currentDate, setCurrentDate] = useState(new Date())
@@ -380,7 +380,11 @@ export default function BookingCalendar({ selectedDuration, onBookingComplete, r
       {minutesRemaining != null && (
         <div className="tp-meter">
           <div className="tp-lbl">
-            <span>{locale === 'ja' ? <>今月の残り <b>{minutesRemaining}分</b></> : <><b>{minutesRemaining} min</b> left this month</>}</span>
+            <span>
+              {locale === 'ja'
+                ? <>{{ monthly: '今月の残り', yearly: '年間の残り', custom: '更新までの残り' }[billingInterval]} <b>{minutesRemaining}分</b></>
+                : <><b>{minutesRemaining} min</b> {{ monthly: 'left this month', yearly: 'left this year', custom: 'left until renewal' }[billingInterval]}</>}
+            </span>
             <span>
               {locale === 'ja'
                 ? <>この予約で <b>{planMinutes}分</b> 使用 · 予約後 <b>{Math.max(0, minutesRemaining - planMinutes)}分</b></>

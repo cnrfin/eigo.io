@@ -878,6 +878,7 @@ function DashboardContent() {
   const [bookingTestMode, setBookingTestMode] = useState(false) // test accounts: any duration, any time
   const [classroomEnabled, setClassroomEnabled] = useState(false)
   const [minutesRemaining, setMinutesRemaining] = useState<number | null>(null)
+  const [billingInterval, setBillingInterval] = useState<'monthly' | 'yearly' | 'custom'>('monthly')
   const [trialCompleted, setTrialCompleted] = useState<boolean | null>(null) // null = loading
   const HISTORY_PER_PAGE = 10
 
@@ -1169,6 +1170,7 @@ function DashboardContent() {
           }
           if (data.balance) {
             setMinutesRemaining(data.balance.minutesRemaining)
+            setBillingInterval(data.subscription?.billingInterval ?? 'monthly')
           }
           setBookingTestMode(!!data.features?.bookingTestMode)
           setClassroomEnabled(!!data.features?.classroomEnabled)
@@ -1373,6 +1375,7 @@ function DashboardContent() {
                   hasSubscription={subStatus === 'active'}
                   testMode={bookingTestMode}
                   minutesRemaining={subStatus === 'active' ? minutesRemaining : null}
+                  billingInterval={billingInterval}
                 />
               </div>
               </motion.div>
