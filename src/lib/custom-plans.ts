@@ -102,11 +102,14 @@ export function periodMonths(unit: IntervalUnit, count: number): number {
 }
 
 /**
- * Minutes per payment for a "週N分" plan: N minutes a week, counted as 4 weeks a
- * month (as the standard plans are: 30 min a week = 120 a month).
+ * Minutes per payment for a "週N分" plan: N minutes a week. Whole years (1 year
+ * or 12 months) cover all 52 weeks, like the standard yearly plans. Anything
+ * shorter counts 4 weeks a month, like the monthly ones (30 min a week = 120 a month).
  */
 export function minutesFromWeekly(weeklyMinutes: number, unit: IntervalUnit, count: number): number {
-  return Math.round(weeklyMinutes * 4 * periodMonths(unit, count))
+  const years = unit === 'year' ? count : unit === 'month' ? count / 12 : 0
+  const weeks = years > 0 && Number.isInteger(years) ? years * 52 : 4 * periodMonths(unit, count)
+  return Math.round(weeklyMinutes * weeks)
 }
 
 /** The price after a percent-off coupon (the sale or the trial), to the yen (as Stripe rounds a percent-off coupon on JPY). */
