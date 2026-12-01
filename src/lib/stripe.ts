@@ -68,10 +68,10 @@ export const PLAN_MINUTES: Record<PlanName, number> = {
   test: 0,       // Exam Pass: tests only, no lesson minutes
 }
 
-/** A year's minutes: 50 weeks at 30 or 60 min (a little more than 12 × monthly, which is 48 weeks). */
+/** A year's minutes for new yearly plans: all 52 weeks at 30 or 60 min (12 × monthly would only be 48 weeks). */
 export const PLAN_YEARLY_MINUTES: Record<PlanName, number> = {
-  light: 1500,
-  standard: 3000,
+  light: 1560,
+  standard: 3120,
   test: 0,
 }
 

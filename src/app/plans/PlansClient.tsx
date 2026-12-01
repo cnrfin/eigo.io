@@ -32,7 +32,7 @@ const PLANS = [
     descEn: '30 min/week · ~2 hrs/month',
     descJa: '週30分 · 月約2時間',
     minutesPerMonth: 120,
-    minutesPerYear: 1500, // as PLAN_YEARLY_MINUTES in lib/stripe.ts
+    minutesPerYear: 1560, // as PLAN_YEARLY_MINUTES in lib/stripe.ts
     prices: {
       monthly: { trial: 6000, full: 10000 },
       yearly: { trial: 66000, full: 100000 },
@@ -45,7 +45,7 @@ const PLANS = [
     descEn: '60 min/week · ~4 hrs/month',
     descJa: '週60分 · 月約4時間',
     minutesPerMonth: 240,
-    minutesPerYear: 3000,
+    minutesPerYear: 3120,
     prices: {
       monthly: { trial: 12000, full: 20000 },
       yearly: { trial: 132000, full: 200000 },
