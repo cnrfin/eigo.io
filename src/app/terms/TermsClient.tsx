@@ -15,7 +15,7 @@ const content = {
       },
       {
         heading: '2. アカウント登録',
-        body: '当スクールのサービスを利用するには、アカウント登録が必要です。登録にはGoogle、Apple、LINE、またはメールアドレスを使用できます。利用者は、正確な情報を提供し、アカウントの安全管理に責任を負います。',
+        body: '当スクールのサービスを利用するには、アカウント登録が必要です。登録にはGoogle、Apple、LINE、またはメールアドレスを使用できます。利用者は、正確な情報を提供し、アカウントの安全管理に責任を負います。\n\nレッスンの対象は16歳以上の方です。16歳未満の方のためのアカウント登録やレッスンのご予約はお受けできません。16歳未満の方のためのご予約が確認された場合、当スクールがそのレッスンをキャンセルすることがあり、その際はレッスン分数を返還します。',
       },
       {
         heading: '3. レッスンの予約・キャンセル',
@@ -73,7 +73,7 @@ const content = {
       },
       {
         heading: '2. Account registration',
-        body: 'You must create an account to use our service. You can register using Google, Apple, LINE, or email. You are responsible for providing accurate information and keeping your account secure.',
+        body: 'You must create an account to use our service. You can register using Google, Apple, LINE, or email. You are responsible for providing accurate information and keeping your account secure.\n\nLessons are for students aged 16 and over. We can\'t accept accounts or bookings for anyone under 16. If a lesson is booked for someone under 16, we may cancel it and refund any lesson minutes.',
       },
       {
         heading: '3. Booking and cancellation',
