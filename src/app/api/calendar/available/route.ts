@@ -6,18 +6,19 @@ import { getSupabaseAdmin } from '@/lib/supabase-admin'
 import { getUserPermissions } from '@/lib/user-permissions'
 
 /**
- * Test accounts (user_permissions.booking_test_mode) get every 15-minute slot
- * of the day from 15 minutes ago onwards, ignoring opening hours, the booking
- * buffer and the teacher's calendar. Only checked when the request carries the
- * user's token; anonymous requests behave exactly as before.
+ * The signed-in user's permissions, when the request carries their token
+ * (anonymous requests get null and behave exactly as before):
+ *  - test accounts (booking_test_mode) get every 15-minute slot of the day from
+ *    15 minutes ago onwards, ignoring opening hours, the buffer and the calendar
+ *  - accounts with bookings switched off (bookings_enabled false) get no slots,
+ *    as if the day were fully booked (the book route refuses them too)
  */
-async function isBookingTester(request: NextRequest): Promise<boolean> {
+async function requestPermissions(request: NextRequest) {
   const auth = request.headers.get('Authorization')
-  if (!auth?.startsWith('Bearer ')) return false
+  if (!auth?.startsWith('Bearer ')) return null
   const verified = await verifySupabaseToken(auth.slice(7))
-  if (!verified.ok) return false
-  const perms = await getUserPermissions(getSupabaseAdmin(), verified.user.id)
-  return perms.booking_test_mode
+  if (!verified.ok) return null
+  return getUserPermissions(getSupabaseAdmin(), verified.user.id)
 }
 
 function allSlotsFromNow(date: string, timezone: string, leadMs = -15 * 60_000): string[] {
@@ -54,11 +55,15 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    if (await isBookingTester(request)) {
+    const perms = await requestPermissions(request)
+    if (perms && !perms.bookings_enabled) {
+      return NextResponse.json({ date, duration, timezone, slots: [] })
+    }
+    if (perms?.booking_test_mode) {
       return NextResponse.json({ date, duration, timezone, slots: allSlotsFromNow(date, timezone), testMode: true })
     }
   } catch (e) {
-    console.error('Booking test-mode check failed:', e)
+    console.error('Booking permissions check failed:', e)
   }
 
   // Fetch site settings for dynamic hours & booking buffer
