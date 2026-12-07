@@ -444,6 +444,66 @@ export async function sendAdminBatchBookingNotification({
   return data
 }
 
+// New sign-up alert for the admin (from /api/webhooks/new-signup)
+export async function sendAdminSignupNotification({
+  studentName,
+  studentEmail,
+  method,
+  language,
+  signedUpAt,
+}: {
+  studentName: string
+  studentEmail: string
+  /** google, apple, line, email… */
+  method: string
+  language: string | null
+  signedUpAt: Date
+}) {
+  const adminEmail = process.env.ADMIN_EMAIL || 'cnrfin93@gmail.com'
+  const esc = (v: string) => v.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!))
+  const name = studentName.trim() || 'No name yet'
+  const at = (tz: string) => signedUpAt.toLocaleString('en-GB', { timeZone: tz, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
+  const subject = `New sign-up: ${name}`
+
+  const content = `
+      <p class="greeting">
+        New student sign-up
+      </p>
+
+      <div class="student-info">
+        <div class="student-info-label">Student Information / 生徒情報</div>
+        <div class="student-info-row"><strong>Name:</strong> ${esc(name)}</div>
+        <div class="student-info-row"><strong>Email:</strong> ${esc(studentEmail)}</div>
+        <div class="student-info-row"><strong>Signed up with:</strong> ${esc(method)}</div>
+        ${language ? `<div class="student-info-row"><strong>App language:</strong> ${language === 'ja' ? 'Japanese' : language === 'en' ? 'English' : esc(language)}</div>` : ''}
+        <div class="student-info-row"><strong>When:</strong> ${at('Europe/London')} UK · ${at('Asia/Tokyo')} Japan</div>
+      </div>
+
+      <a href="https://eigo.io/admin" class="button">Open admin</a>
+
+      <p class="note">
+        Bookings can be switched off for any account in Admin → Permissions.
+      </p>
+  `
+
+  const html = emailLayout(content, 'eigo.io — Online English Lessons (Admin Notification)')
+
+  const fromEmail = process.env.RESEND_FROM_EMAIL || 'eigo.io <noreply@eigo.io>'
+  const { data, error } = await getResend().emails.send({
+    from: fromEmail,
+    to: adminEmail,
+    subject,
+    html,
+  })
+
+  if (error) {
+    console.error(`Failed to send admin sign-up notification:`, error)
+    throw error
+  }
+
+  return data
+}
+
 // Cancellation email sent to student
 export async function sendCancellationEmail({
   to,
