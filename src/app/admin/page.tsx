@@ -24,6 +24,7 @@ type FeaturePerms = {
   classroom_enabled: boolean
   booking_test_mode: boolean
   ai_enabled?: boolean
+  bookings_enabled?: boolean
 }
 type PermUser = {
   id: string
@@ -1573,6 +1574,7 @@ function AdminContent() {
                   {selectedPermUserId && permDraft && (() => {
                     const selUser = permUsers.find((u) => u.id === selectedPermUserId)
                     const toggles: { key: keyof FeaturePerms; label: string; desc: string }[] = [
+                      { key: 'bookings_enabled', label: 'Bookings', desc: 'Can book and reschedule lessons. Off stops new bookings without closing the account' },
                       { key: 'courses_enabled', label: 'Courses', desc: 'Pronunciation 101 and the course library' },
                       { key: 'tests_enabled', label: 'Tests & exams', desc: 'TOEIC / IELTS / Eiken / Versant / CEFR practice' },
                       { key: 'recordings_enabled', label: 'Lesson recordings', desc: 'New lessons are cloud-recorded and replayable' },

@@ -46,6 +46,14 @@ export async function POST(request: NextRequest) {
     // RLS-protected). Drives whether this lesson's Whereby room is cloud-recorded.
     const permsClient = createClient(supabaseUrl, process.env.SUPABASE_SERVICE_ROLE_KEY!)
     const perms = await getUserPermissions(permsClient, user.id)
+    // Admin can switch bookings off for one account (Admin → Permissions), before
+    // anything is created (calendar event, Whereby room)
+    if (!perms.bookings_enabled) {
+      return NextResponse.json(
+        { error: 'Bookings aren’t available for this account.', code: 'BOOKINGS_DISABLED' },
+        { status: 403 },
+      )
+    }
 
     // Check subscription & minute balance (skip for trial lessons — 15 min with no subscription)
     const subscription = await getUserSubscription(user.id)

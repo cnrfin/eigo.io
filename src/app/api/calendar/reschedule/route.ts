@@ -6,6 +6,7 @@ import { sendAdminRescheduleNotification } from '@/lib/email'
 import { notifyReschedule } from '@/lib/notify'
 import { createStudentCalendarEvent, deleteStudentCalendarEvent } from '@/lib/student-calendar'
 import { pickName, roomUrlWithName } from '@/lib/student-name'
+import { getUserPermissions } from '@/lib/user-permissions'
 
 // POST /api/calendar/reschedule
 // Body: { oldBookingId, oldGoogleEventId, date, time, duration, timezone }
@@ -37,6 +38,15 @@ export async function POST(request: NextRequest) {
 
     if (authError || !user) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+    }
+
+    // Bookings switched off for this account (Admin → Permissions): no new times either
+    const perms = await getUserPermissions(createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!), user.id)
+    if (!perms.bookings_enabled) {
+      return NextResponse.json(
+        { error: 'Bookings aren’t available for this account.', code: 'BOOKINGS_DISABLED' },
+        { status: 403 },
+      )
     }
 
     // Fetch old booking details (for email and Whereby cleanup)

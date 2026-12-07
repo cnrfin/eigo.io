@@ -30,7 +30,7 @@ export async function GET(request: NextRequest) {
 
   const { data: perms } = await supabase
     .from('user_permissions')
-    .select('user_id, courses_enabled, tests_enabled, recordings_enabled, transcription_enabled, classroom_enabled, booking_test_mode, ai_enabled')
+    .select('user_id, courses_enabled, tests_enabled, recordings_enabled, transcription_enabled, classroom_enabled, booking_test_mode, ai_enabled, bookings_enabled')
   const permByUser = new Map((perms ?? []).map(p => [p.user_id, p]))
 
   const users = (profiles ?? []).map((p) => {
@@ -50,6 +50,7 @@ export async function GET(request: NextRequest) {
             classroom_enabled: row.classroom_enabled ?? false,
             booking_test_mode: row.booking_test_mode ?? false,
             ai_enabled: row.ai_enabled ?? false,
+            bookings_enabled: row.bookings_enabled ?? true,
           }
         : { ...DEFAULT_PERMISSIONS },
     }
@@ -83,13 +84,14 @@ export async function PUT(request: NextRequest) {
     classroom_enabled: permissions.classroom_enabled ?? false,
     booking_test_mode: permissions.booking_test_mode ?? false,
     ai_enabled: permissions.ai_enabled ?? false,
+    bookings_enabled: permissions.bookings_enabled ?? true,
     updated_at: new Date().toISOString(),
     updated_by: admin.email ?? null,
   }
   const { data, error } = await supabase
     .from('user_permissions')
     .upsert(row, { onConflict: 'user_id' })
-    .select('courses_enabled, tests_enabled, recordings_enabled, transcription_enabled, classroom_enabled, booking_test_mode, ai_enabled')
+    .select('courses_enabled, tests_enabled, recordings_enabled, transcription_enabled, classroom_enabled, booking_test_mode, ai_enabled, bookings_enabled')
     .single()
   if (error) {
     console.error('Permissions PUT error:', error)

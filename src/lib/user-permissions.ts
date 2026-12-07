@@ -11,6 +11,9 @@ import type { SupabaseClient } from '@supabase/supabase-js'
  * only when an explicit row sets it false, so existing users are unaffected and
  * a missing/failed lookup never accidentally locks anyone out.
  *
+ * bookings_enabled (default true): false stops the student booking or
+ * rescheduling lessons, without banning the account (supabase/add-bookings-enabled.sql).
+ *
  * EXCEPTIONS (OPT-IN, false unless a row sets them):
  *  - booking_test_mode: test accounts can book any duration at any time with
  *    no subscription or minutes (supabase/add-booking-test-mode.sql).
@@ -27,6 +30,8 @@ export type UserPermissions = {
   booking_test_mode: boolean
   /** AI tutor lessons (pilot, opt-in; supabase/add-ai-tutor.sql) */
   ai_enabled: boolean
+  /** can book and reschedule lessons (default true; supabase/add-bookings-enabled.sql) */
+  bookings_enabled: boolean
 }
 
 export const DEFAULT_PERMISSIONS: UserPermissions = {
@@ -37,6 +42,7 @@ export const DEFAULT_PERMISSIONS: UserPermissions = {
   classroom_enabled: false,
   booking_test_mode: false,
   ai_enabled: false,
+  bookings_enabled: true,
 }
 
 /** Effective permissions for a user (defaults merged with any stored overrides). */
@@ -45,9 +51,9 @@ export async function getUserPermissions(
   userId: string,
 ): Promise<UserPermissions> {
   const cols = 'courses_enabled, tests_enabled, recordings_enabled, transcription_enabled, classroom_enabled, booking_test_mode'
-  const first = await supabase.from('user_permissions').select(`${cols}, ai_enabled`).eq('user_id', userId).maybeSingle()
+  const first = await supabase.from('user_permissions').select(`${cols}, ai_enabled, bookings_enabled`).eq('user_id', userId).maybeSingle()
   let data = first.data as Partial<UserPermissions> | null
-  // Before add-ai-tutor.sql is applied the ai_enabled column doesn't exist: fall back so nothing else breaks.
+  // A column not added yet (ai_enabled, bookings_enabled): fall back so nothing else breaks.
   if (first.error) data = (await supabase.from('user_permissions').select(cols).eq('user_id', userId).maybeSingle()).data as Partial<UserPermissions> | null
   if (!data) return { ...DEFAULT_PERMISSIONS }
   return {
@@ -58,6 +64,7 @@ export async function getUserPermissions(
     classroom_enabled: data.classroom_enabled ?? false,
     booking_test_mode: data.booking_test_mode ?? false,
     ai_enabled: data.ai_enabled ?? false,
+    bookings_enabled: data.bookings_enabled ?? true,
   }
 }
 
