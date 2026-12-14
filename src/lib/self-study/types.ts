@@ -29,6 +29,19 @@ export type CourseInfo = {
 }
 export type StudyCourse = CourseInfo & { lessons: Lesson[] }
 
+/** One lesson's progress, from course_progress. */
+export type LessonProgress = {
+  /** the slide they stopped on; null when they haven't started, or finished */
+  slide: number | null
+  /** finished on their own, with the latest quiz score */
+  selfDone: boolean
+  score: number | null
+  total: number | null
+  /** marked as done by the teacher in a live lesson */
+  lessonDone: boolean
+}
+export const NOT_STARTED: LessonProgress = { slide: null, selfDone: false, score: null, total: null, lessonDone: false }
+
 export const wordKey = (lesson: number, word: string) => `${lesson}:${word.trim().toLowerCase()}`
 
 export const ASK_MODES = ['question', 'synonyms', 'translate'] as const

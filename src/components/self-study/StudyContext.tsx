@@ -2,9 +2,9 @@
 
 /**
  * Loads a self-study course for the signed-in student and shares it between the
- * lesson list and the lessons. Progress is kept in this browser.
+ * lesson list and the lessons. Progress is saved to their account.
  */
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useRouter } from 'next/navigation'
 import AuthModal from '@/components/AuthModal'
 import SquircleBox from '@/components/ui/SquircleBox'
@@ -12,27 +12,23 @@ import { useAuth } from '@/context/AuthContext'
 import { useLanguage } from '@/context/LanguageContext'
 import { savePayReturn } from '@/lib/pay-return'
 import { supabase } from '@/lib/supabase'
-import { wordKey, type StudyCourse, type Word } from '@/lib/self-study/types'
+import { NOT_STARTED, wordKey, type LessonProgress, type StudyCourse, type Word } from '@/lib/self-study/types'
 import { Button, JA_TEXT } from './ui'
 
-type Progress = {
-  /** finished lessons, with the latest quiz score (null when the quiz wasn't answered in that visit) */
-  done: Record<number, { score: number; total: number } | null>
-  /** the slide each unfinished lesson was left on */
-  at: Record<number, number>
-}
 type Study = {
   course: StudyCourse
   token: string
-  progress: Progress
-  setProgress: (change: (p: Progress) => Progress) => void
+  progressOf: (lesson: number) => LessonProgress
+  saveSlide: (lesson: number, slide: number) => void
+  /** score: null when the quiz wasn't answered this time, which keeps the one from before */
+  saveFinished: (lesson: number, score: number | null, total: number) => void
   isSaved: (lesson: number, word: string) => boolean
   saveWord: (lesson: number, word: Word) => Promise<boolean>
 }
 const Ctx = createContext<Study | null>(null)
 export const useStudy = () => useContext(Ctx)!
 
-const EMPTY: Progress = { done: {}, at: {} }
+type Change = { slide?: number; finished?: true; score?: number }
 
 export function StudyProvider({ slug, children }: { slug: string; children: ReactNode }) {
   const { user, session, loading } = useAuth()
@@ -42,7 +38,7 @@ export function StudyProvider({ slug, children }: { slug: string; children: Reac
   const userId = user && !user.is_anonymous ? user.id : null
   const [data, setData] = useState<{ course: StudyCourse; for: string } | null>(null)
   const [saved, setSaved] = useState<Set<string>>(new Set())
-  const [progress, setProgressState] = useState<Progress>(EMPTY)
+  const [progress, setProgress] = useState<Record<number, LessonProgress>>({})
   const [error, setError] = useState<'missing' | 'failed' | null>(null)
   const [attempt, setAttempt] = useState(0)
   const router = useRouter()
@@ -58,11 +54,9 @@ export function StudyProvider({ slug, children }: { slug: string; children: Reac
         if (!live) return
         if (r.status === 404 || r.status === 403) { setError('missing'); return }
         if (!r.ok) throw new Error(String(r.status))
-        const d = await r.json() as { course: StudyCourse; saved: string[] }
+        const d = await r.json() as { course: StudyCourse; saved: string[]; progress: Record<number, LessonProgress> }
         if (!live) return
-        let kept = EMPTY
-        try { kept = { ...EMPTY, ...JSON.parse(localStorage.getItem(key) ?? '{}') } } catch { /* start again */ }
-        setProgressState(kept)
+        setProgress(d.progress)
         setSaved(new Set(d.saved))
         setData({ course: d.course, for: key })
         setError(null)
@@ -72,13 +66,40 @@ export function StudyProvider({ slug, children }: { slug: string; children: Reac
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, hasToken, slug, attempt])
 
-  const setProgress = useCallback((change: (p: Progress) => Progress) => {
-    setProgressState((p) => {
-      const next = change(p)
-      if (key) try { localStorage.setItem(key, JSON.stringify(next)) } catch { /* private mode */ }
-      return next
-    })
-  }, [key])
+  // Saved one request at a time, newest state only: a quick run of Next can't end with an
+  // older slide stored. A change that fails waits for the next one.
+  const waiting = useRef(new Map<number, Change>())
+  const sending = useRef(false)
+  const latest = useRef({ token, slug })
+  useEffect(() => { latest.current = { token, slug } })
+  const send = useCallback(async () => {
+    if (sending.current) return
+    sending.current = true
+    for (let failed = 0; waiting.current.size && failed < 2;) {
+      const [lesson, change] = waiting.current.entries().next().value!
+      waiting.current.delete(lesson)
+      const ok = await fetch(`/api/self-study/${latest.current.slug}/progress`, {
+        method: 'PUT', keepalive: true,
+        headers: { Authorization: `Bearer ${latest.current.token}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ lesson, ...change }),
+      }).then((r) => r.ok, () => false)
+      if (ok) continue
+      failed++
+      waiting.current.set(lesson, { ...change, ...waiting.current.get(lesson) })
+    }
+    sending.current = false
+  }, [])
+  const progressOf = (lesson: number) => progress[lesson] ?? NOT_STARTED
+  const update = useCallback((lesson: number, shown: Partial<LessonProgress>, change: Change) => {
+    setProgress((p) => ({ ...p, [lesson]: { ...(p[lesson] ?? NOT_STARTED), ...shown } }))
+    waiting.current.set(lesson, change)
+    void send()
+  }, [send])
+  const saveSlide = useCallback((lesson: number, slide: number) =>
+    update(lesson, { slide }, { ...waiting.current.get(lesson), slide }), [update])
+  const saveFinished = useCallback((lesson: number, score: number | null, total: number) =>
+    update(lesson, { slide: null, selfDone: true, ...(score === null ? {} : { score, total }) },
+      { finished: true, ...(score === null ? {} : { score }) }), [update])
 
   const saveWord = async (lesson: number, word: Word) => {
     const k = wordKey(lesson, word.word)
@@ -125,7 +146,7 @@ export function StudyProvider({ slug, children }: { slug: string; children: Reac
     )
   }
   return (
-    <Ctx.Provider value={{ course: data.course, token, progress, setProgress, isSaved: (l, w) => saved.has(wordKey(l, w)), saveWord }}>
+    <Ctx.Provider value={{ course: data.course, token, progressOf, saveSlide, saveFinished, isSaved: (l, w) => saved.has(wordKey(l, w)), saveWord }}>
       {children}
     </Ctx.Provider>
   )

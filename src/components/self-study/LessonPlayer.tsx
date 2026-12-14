@@ -18,7 +18,7 @@ const stepsIn = (s: Slide) =>
   s.type === 'reveal' ? s.items.length : s.type === 'build' ? s.pairs.length * 2 : s.type === 'quiz' ? s.questions.length : 1
 
 export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
-  const { course, progress, setProgress } = useStudy()
+  const { course, progressOf, saveSlide, saveFinished } = useStudy()
   const { locale } = useLanguage()
   const ja = locale === 'ja'
   const router = useRouter()
@@ -33,7 +33,7 @@ export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
   }, [title, lesson.n, ja, home, router, setCrumbs])
 
   const { slides } = lesson
-  const [index, setIndex] = useState(() => Math.min(progress.at[lesson.n] ?? 0, slides.length - 1))
+  const [index, setIndex] = useState(() => Math.min(progressOf(lesson.n).slide ?? 0, slides.length - 1))
   const [steps, setSteps] = useState<Record<number, number>>({})
   const [answers, setAnswers] = useState<Answers>({})
   const [finished, setFinished] = useState(false)
@@ -50,9 +50,9 @@ export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
 
   const go = useCallback((to: number) => {
     setIndex(to)
-    setProgress((p) => ({ ...p, at: { ...p.at, [lesson.n]: to } }))
+    saveSlide(lesson.n, to)
     top.current?.scrollIntoView({ block: 'start' })
-  }, [lesson.n, setProgress])
+  }, [lesson.n, saveSlide])
 
   const next = () => {
     if (waiting) return
@@ -63,12 +63,7 @@ export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
     top.current?.scrollIntoView({ block: 'start' })
     // came back part-way through, after the quiz: keep the score from before, if there is one
     const answered = quizKeys.every((k) => answers[k] !== undefined)
-    setProgress((p) => {
-      const at = { ...p.at }
-      delete at[lesson.n]
-      const result = answered ? { score, total: quizKeys.length } : p.done[lesson.n] ?? null
-      return { done: { ...p.done, [lesson.n]: result }, at }
-    })
+    saveFinished(lesson.n, answered ? score : null, quizKeys.length)
   }
   const back = () => {
     if (slide.type === 'quiz' && step > 0) return setSteps((s) => ({ ...s, [index]: step - 1 }))
@@ -89,7 +84,7 @@ export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [finished])
 
-  const result = progress.done[lesson.n]
+  const result = progressOf(lesson.n)
   const following = course.lessons.find((l) => l.n === lesson.n + 1)
   const atEnd = index === slides.length - 1 && !more
   return (
@@ -99,7 +94,7 @@ export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
       {finished ? (
         <motion.section className="st-slide" initial={reduce ? false : { opacity: 0, scale: 0.98, filter: 'blur(6px)' }} animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }} transition={{ duration: 0.3, ease: 'easeOut' }}>
           <h1 className={ja ? 'jp-display' : ''}>{ja ? 'レッスンを完了しました' : 'Lesson complete'}</h1>
-          {result && (
+          {result.total !== null && (
             <p className={`say ${ja ? 'jp' : ''}`}>
               {ja ? `クイズは${result.total}問中${result.score}問正解でした。` : `You got ${result.score} of ${result.total} quiz questions right.`}
             </p>
@@ -136,7 +131,7 @@ export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
 
 /** The lesson's name, which opens the list of lessons. */
 function LessonMenu({ current, home, ja }: { current: number; home: string; ja: boolean }) {
-  const { course, progress } = useStudy()
+  const { course, progressOf } = useStudy()
   const { open, setOpen, box } = useMenu()
   return (
     <div ref={box} className="st-top">
@@ -151,7 +146,7 @@ function LessonMenu({ current, home, ja }: { current: number; home: string; ja: 
           {course.lessons.map((l) => (
             <Link key={l.n} role="menuitem" href={`${home}/${l.n}`} onClick={() => setOpen(false)} aria-current={l.n === current ? 'page' : undefined}>
               <span className="n">{l.n}</span><span lang="en" className="flex-1">{l.title}</span>
-              {l.n in progress.done && <span className="tick"><Tick size={16} /></span>}
+              {(progressOf(l.n).selfDone || progressOf(l.n).lessonDone) && <span className="tick"><Tick size={16} /></span>}
             </Link>
           ))}
         </div>

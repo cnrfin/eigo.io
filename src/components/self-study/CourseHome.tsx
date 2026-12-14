@@ -10,7 +10,7 @@ import { useStudy } from './StudyContext'
 import { EASE, Tick } from './ui'
 
 export default function CourseHome() {
-  const { course, progress } = useStudy()
+  const { course, progressOf } = useStudy()
   const { locale } = useLanguage()
   const ja = locale === 'ja'
   const title = ja ? course.title_ja : course.title
@@ -28,8 +28,7 @@ export default function CourseHome() {
       </header>
       <ol className="st-list">
         {course.lessons.map((l) => {
-          const finished = l.n in progress.done
-          const result = progress.done[l.n]
+          const p = progressOf(l.n)
           return (
             <li key={l.n}>
               <Link href={`/dashboard/courses/study/${course.slug}/${l.n}`}>
@@ -39,9 +38,9 @@ export default function CourseHome() {
                   <span className={`about ${ja ? 'jp' : ''}`}>{ja ? l.about_ja : l.about}</span>
                 </span>
                 <span className="state">
-                  {finished && result && <span aria-label={ja ? `クイズ ${result.total}問中${result.score}問正解` : `Quiz: ${result.score} of ${result.total}`}>{result.score}/{result.total}</span>}
-                  {finished && <><Tick /><span className="sr-only">{ja ? '完了' : 'Done'}</span></>}
-                  {!finished && !!progress.at[l.n] && (ja ? '学習中' : 'In progress')}
+                  {p.selfDone && p.total !== null && <span aria-label={ja ? `クイズ ${p.total}問中${p.score}問正解` : `Quiz: ${p.score} of ${p.total}`}>{p.score}/{p.total}</span>}
+                  {!p.selfDone && p.lessonDone && (ja ? '講師と学習済み' : 'Done in your lesson')}
+                  {(p.selfDone || p.lessonDone) ? <><Tick /><span className="sr-only">{ja ? '完了' : 'Done'}</span></> : p.slide !== null && p.slide > 0 && (ja ? '学習中' : 'In progress')}
                 </span>
               </Link>
             </li>
