@@ -1,0 +1,3177 @@
+[
+ {
+  "n": 1,
+  "title": "Reading legal English",
+  "about": "How legal sentences work, and words you will see often",
+  "about_ja": "法律の文章の読み方と、よく使われる言葉",
+  "slides": [
+   {
+    "type": "text",
+    "title": "About this course",
+    "say": "This course helps you read Chapter 8, The Law of Contract, published by the Singapore Academy of Law.",
+    "body": "The chapter has 13 sections, and each lesson covers one section. In each lesson you learn key legal words, read legal sentences with their meaning in plain English, and follow a short example. Keep the chapter open while you study.",
+    "note": "This course teaches the English in the chapter. It is not legal advice."
+   },
+   {
+    "type": "text",
+    "title": "Where contract law comes from",
+    "say": "Singapore contract law is based on English law. Many of its rules come from court decisions. Others come from Acts of Parliament.",
+    "body": "There is no single code that contains all the rules. The chapter explains the rules made by judges (common law and equity) and the rules in Acts of Parliament (statutes).",
+    "note": "Chapter 8, Section 1, Introduction."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "contract",
+      "ja": "契約",
+      "def": "An agreement that the law will enforce. Each side promises something.",
+      "example": "Mei Ling signed a **contract** to rent a flat for two years."
+     },
+     {
+      "word": "party",
+      "ja": "当事者",
+      "def": "A person or company that makes a contract. Two or more are called \"the parties\".",
+      "example": "The landlord and the tenant are the **parties** to a rental contract."
+     },
+     {
+      "word": "common law",
+      "ja": "コモンロー（判例法）",
+      "def": "Rules made by judges in past court cases, not by Parliament.",
+      "example": "Much of Singapore's contract law is **common law** from England."
+     },
+     {
+      "word": "equity",
+      "ja": "エクイティ（衡平法）",
+      "def": "Rules developed by judges to prevent results that would be very unfair.",
+      "example": "The seller had taken unfair advantage of an elderly buyer, so the court used **equity** to cancel the contract."
+     },
+     {
+      "word": "statute",
+      "ja": "制定法、法律",
+      "def": "A written law made by Parliament. Also called an Act.",
+      "example": "The Misrepresentation Act is a **statute**. It covers false statements that lead to a contract."
+     },
+     {
+      "word": "breach",
+      "ja": "契約違反、違反",
+      "def": "Breaking a promise in a contract.",
+      "example": "The shop took payment for a sofa but never delivered it. The shop was in **breach** of contract."
+     },
+     {
+      "word": "enforce",
+      "ja": "（契約の内容を）法的に強制する",
+      "def": "To use the courts to make someone keep a promise.",
+      "example": "The tenant stopped paying, so the landlord went to court to **enforce** the contract."
+     },
+     {
+      "word": "void",
+      "ja": "無効の（初めから効力がない）",
+      "def": "Having no legal effect. In law, the contract never existed.",
+      "example": "A contract to sell illegal drugs is **void**."
+     },
+     {
+      "word": "voidable",
+      "ja": "取り消すことができる",
+      "def": "Valid, but one side has the right to cancel it.",
+      "example": "A contract that someone signs because of threats is **voidable**."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal sentences in plain English",
+    "pairs": [
+     [
+      "The contract may be set aside.",
+      "The court can cancel the contract."
+     ],
+     [
+      "The party in breach is liable in damages.",
+      "The side that broke the contract must pay compensation for the loss."
+     ],
+     [
+      "A void contract and a voidable contract are different. The former has no legal effect, whereas the latter is valid until it is cancelled.",
+      "\"The former\" means the first thing mentioned: the void contract. \"The latter\" means the second: the voidable contract."
+     ],
+     [
+      "An exception clause may be subject to a test of reasonableness. Such a clause will not be enforced unless it is fair.",
+      "\"Such a clause\" means a clause of the kind just mentioned. The court will enforce it only if it is fair."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Common patterns in legal English",
+    "columns": [
+     {
+      "label": "Legal English",
+      "items": [
+       "may be set aside",
+       "is liable to",
+       "in so far as",
+       "notwithstanding"
+      ]
+     },
+     {
+      "label": "Plain English",
+      "items": [
+       "can be cancelled",
+       "is legally responsible for",
+       "as far as",
+       "even though, despite"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Short forms",
+    "pairs": [
+     [
+      "ie",
+      "that is, in other words"
+     ],
+     [
+      "eg",
+      "for example"
+     ],
+     [
+      "s 2(1)(a)",
+      "section 2, subsection 1, part a"
+     ],
+     [
+      "Cap 396",
+      "an Act's old chapter number"
+     ],
+     [
+      "1994 Rev Ed",
+      "the updated 1994 version"
+     ],
+     [
+      "A v B",
+      "a court case, A against B"
+     ]
+    ],
+    "note": "In a case name, \"v\" is read aloud as \"and\". For example, \"Chwee Kin Keong v Digilandmall\" is read as \"Chwee Kin Keong and Digilandmall\"."
+   },
+   {
+    "type": "text",
+    "title": "Latin terms",
+    "items": [
+     "**de minimis**: too small to matter (Lesson 8)",
+     "**contra proferentem**: unclear words are read against the side that wrote them (Lesson 5). The chapter spells it \"contra proferentum\"",
+     "**non est factum**: \"it is not my deed\", used when someone signs the wrong document (Lesson 9)",
+     "**uberrimae fidei**: \"utmost good faith\", for example in insurance contracts (Lesson 10)"
+    ],
+    "body": "Lawyers still use some Latin. You will meet these four terms in later lessons."
+   },
+   {
+    "type": "text",
+    "title": "What has changed since 2006",
+    "body": "The chapter was last updated in January 2006. The main ideas are the same today, but some details have changed. Where this matters, the lesson tells you.",
+    "items": [
+     "Acts are now named by year, not by \"Cap\" number. For example: \"Limitation Act 1959\".",
+     "The age for most contracts went down from 21 to 18 in 2009 (Lesson 6).",
+     "A new Electronic Transactions Act came in 2010 (Lesson 2).",
+     "The courts changed their test for illegal contracts in 2018 (Lesson 12)."
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "A contract that is **void** is:",
+      "options": [
+       "a contract with no legal effect",
+       "a contract that one side can cancel",
+       "a contract with a spelling mistake"
+      ],
+      "answer": 0,
+      "why": "A void contract has no legal effect. A contract that one side can cancel is voidable."
+     },
+     {
+      "kind": "choice",
+      "q": "Who makes **common law**?",
+      "options": [
+       "Parliament",
+       "Judges, when they decide cases",
+       "Lawyers, when they write contracts"
+      ],
+      "answer": 1,
+      "why": "Common law is made by judges when they decide cases."
+     },
+     {
+      "kind": "gap",
+      "text": "A shop took the customer's money but never sent the goods. The shop was in ___ of contract.",
+      "options": [
+       "breach",
+       "equity",
+       "statute"
+      ],
+      "answer": 0,
+      "why": "Breach means breaking a promise in a contract."
+     },
+     {
+      "kind": "choice",
+      "q": "\"The contract may be set aside\" means:",
+      "options": [
+       "The contract will be discussed later.",
+       "The court can cancel the contract.",
+       "The contract is very important."
+      ],
+      "answer": 1,
+      "why": "\"Set aside\" means cancelled by the court."
+     },
+     {
+      "kind": "choice",
+      "q": "What does \"eg\" mean?",
+      "options": [
+       "that is",
+       "for example",
+       "except"
+      ],
+      "answer": 1,
+      "why": "\"eg\" means \"for example\". \"ie\" means \"that is\"."
+     },
+     {
+      "kind": "order",
+      "answer": "A voidable contract can be cancelled."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What is a contract? Give an example from your own life.",
+     "What is the difference between common law and a statute?",
+     "What is the difference between a void contract and a voidable contract?",
+     "Legal English uses many passive verbs, such as \"may be set aside\". Why do you think this is?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Offer and acceptance",
+  "about": "How two sides reach an agreement",
+  "about_ja": "申込みと承諾によって合意が成立するまで",
+  "slides": [
+   {
+    "type": "text",
+    "title": "What is an agreement?",
+    "say": "An agreement has two parts: an offer and an acceptance. One side makes an offer, and the other side accepts all of its terms.",
+    "body": "The court looks at what each side said and did, not at what they were privately thinking. This is called the objective test.",
+    "note": "Chapter 8, Section 2, Offer and Acceptance."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "offer",
+      "ja": "申込み",
+      "def": "A clear promise to make a contract on certain terms, if the other side accepts.",
+      "example": "Raj said, \"I will sell you my car for S$40,000.\" This was an **offer**."
+     },
+     {
+      "word": "offeror / offeree",
+      "ja": "申込者／申込みの相手方",
+      "def": "The person who makes the offer / the person who receives it.",
+      "example": "Raj offers to sell his car to Wei Jie. Raj is the **offeror** and Wei Jie is the **offeree**."
+     },
+     {
+      "word": "acceptance",
+      "ja": "承諾",
+      "def": "Clear agreement to all the terms of the offer.",
+      "example": "Wei Jie replied, \"Yes, I will buy it for S$40,000.\" This was an **acceptance**."
+     },
+     {
+      "word": "invitation to treat",
+      "ja": "申込みの誘引",
+      "def": "An invitation for other people to make offers. It is not an offer.",
+      "example": "A price tag in a supermarket is an **invitation to treat**. The customer makes the offer at the till."
+     },
+     {
+      "word": "counter-offer",
+      "ja": "反対申込み",
+      "def": "A reply that changes the terms. It ends the original offer.",
+      "example": "Raj asked for S$40,000. Wei Jie replied, \"I will pay S$38,000.\" This was a **counter-offer**."
+     },
+     {
+      "word": "withdraw",
+      "ja": "撤回する",
+      "def": "To take back an offer before the other side accepts it.",
+      "example": "Raj can **withdraw** his offer at any time before Wei Jie accepts it."
+     },
+     {
+      "word": "lapse",
+      "ja": "失効する",
+      "def": "To end because the time has passed.",
+      "example": "An offer that is open for seven days will **lapse** on the eighth day."
+     },
+     {
+      "word": "certainty",
+      "ja": "（契約内容の）明確さ、確定性",
+      "def": "Being clear enough. The terms must show exactly what the two sides agreed.",
+      "example": "An agreement to buy \"some rice at a good price\" has no **certainty**, because the amount and the price are not clear."
+     },
+     {
+      "word": "subject to contract",
+      "ja": "正式な契約書を交わすことを条件として",
+      "def": "Words meaning that the agreement is not final until a formal contract is signed.",
+      "example": "The owner wrote, \"I agree to sell the flat, **subject to contract**.\" There is no binding contract until both sides sign one."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "An offer must be distinguished from a mere invitation to treat.",
+      "An offer is different from an invitation to make offers."
+     ],
+     [
+      "A counter-offer operates as a rejection of the original offer.",
+      "If you reply with different terms, the original offer ends."
+     ],
+     [
+      "Silence does not ordinarily amount to acceptance.",
+      "Saying nothing is not usually acceptance."
+     ],
+     [
+      "Where acceptance by post is reasonable, it takes effect upon posting.",
+      "If it is reasonable to reply by letter, the acceptance is effective when the letter is posted, not when it arrives."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Offer or invitation?",
+    "columns": [
+     {
+      "label": "Usually an offer",
+      "items": [
+       "A notice: \"S$500 reward for finding my cat\"",
+       "A message: \"I will sell you my bike for S$200.\"",
+       "A ticket machine at a car park entrance"
+      ]
+     },
+     {
+      "label": "Usually an invitation to treat",
+      "items": [
+       "A price tag in a shop",
+       "An advert in a newspaper or online",
+       "A company asking suppliers to send their prices"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "How an offer ends",
+    "items": [
+     "**Withdrawal**: the offeror takes the offer back and tells the offeree before it is accepted.",
+     "**Rejection**: the offeree says no.",
+     "**Counter-offer**: the offeree replies with different terms.",
+     "**Lapse**: the time limit passes. If there is no time limit, the offer ends after a reasonable time.",
+     "**Death**: in some cases, an offer ends if one of the parties dies."
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Renting a flat",
+    "items": [
+     "An owner advertises a flat for S$3,000 a month. This is an **invitation to treat**.",
+     "Ahmad emails the owner: \"I will pay S$2,800 a month.\" This is an **offer**.",
+     "The owner replies, \"No, thank you.\" This is a **rejection**, so Ahmad's offer has ended.",
+     "Ahmad emails again: \"Then I will pay S$3,000.\" This is a **new offer**.",
+     "There is still no contract. The owner must accept the new offer first."
+    ]
+   },
+   {
+    "type": "text",
+    "title": "What has changed since 2006",
+    "body": "The chapter refers to the Electronic Transactions Act of 1998, which covers contracts made by email and online. A new Act replaced it in 2010.",
+    "items": [
+     "Contracts can still be made by email, with online forms and by clicking a button.",
+     "The basic rules of offer and acceptance have not changed."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "offer",
+      "a promise to make a contract on certain terms"
+     ],
+     [
+      "acceptance",
+      "agreement to all the terms"
+     ],
+     [
+      "counter-offer",
+      "a reply that changes the terms"
+     ],
+     [
+      "lapse",
+      "end because the time has passed"
+     ],
+     [
+      "invitation to treat",
+      "asking other people to make offers"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "A dress in a shop window has a price tag of S$80. This is:",
+      "options": [
+       "an offer",
+       "an invitation to treat",
+       "an acceptance"
+      ],
+      "answer": 1,
+      "why": "A price tag invites customers to make an offer."
+     },
+     {
+      "kind": "choice",
+      "q": "A friend offers to sell you a chair for S$80. You reply, \"I will buy it for S$70.\" Your reply is:",
+      "options": [
+       "an acceptance",
+       "a counter-offer",
+       "silence"
+      ],
+      "answer": 1,
+      "why": "You changed the price, so your reply is a counter-offer."
+     },
+     {
+      "kind": "gap",
+      "text": "Someone makes you an offer and you do not reply. Your silence is usually ___ acceptance.",
+      "options": [
+       "not",
+       "always",
+       "a strong"
+      ],
+      "answer": 0,
+      "why": "Silence is not usually acceptance."
+     },
+     {
+      "kind": "choice",
+      "q": "The **objective test** asks:",
+      "options": [
+       "what the person was privately thinking",
+       "what a reasonable person would understand",
+       "what the person's lawyer thinks"
+      ],
+      "answer": 1,
+      "why": "The court looks at what people said and did, not at their private thoughts."
+     },
+     {
+      "kind": "choice",
+      "q": "A letter marked \"subject to contract\" usually means:",
+      "options": [
+       "the contract is final",
+       "there is no binding contract yet",
+       "the contract is illegal"
+      ],
+      "answer": 1,
+      "why": "The parties plan to sign a formal contract later."
+     },
+     {
+      "kind": "order",
+      "answer": "A counter-offer ends the original offer."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What is the difference between an offer and an invitation to treat? Use a shop as an example.",
+     "Think of something you bought online. When was the offer made, and when was it accepted?",
+     "Why do you think the law says that silence is not acceptance?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Consideration",
+  "about": "What each side gives in return for a promise",
+  "about_ja": "約束と引き換えに、お互いが差し出すもの（約因）",
+  "slides": [
+   {
+    "type": "text",
+    "title": "What is consideration?",
+    "say": "Consideration is what each side gives in return for the other side's promise. It can be money, an action or another promise.",
+    "body": "Without consideration, a promise usually cannot be enforced. For example, a court will not usually enforce the promise of a gift. The main exception is a promise made in a deed, which is a formal written document.",
+    "note": "Chapter 8, Section 3, Consideration."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "consideration",
+      "ja": "約因、対価",
+      "def": "What each side gives, or promises to give, in return for the other side's promise.",
+      "example": "Siti pays S$1,200 a month to rent a room. The rent is her **consideration** for the use of the room."
+     },
+     {
+      "word": "promisor / promisee",
+      "ja": "約束する人／約束を受ける人",
+      "def": "The person who makes a promise / the person the promise is made to.",
+      "example": "Mr Tan promises to pay his nephew S$500 for painting a wall. Mr Tan is the **promisor** and his nephew is the **promisee**."
+     },
+     {
+      "word": "benefit / detriment",
+      "ja": "利益／不利益",
+      "def": "Something useful that you receive / something that you give up or lose.",
+      "example": "When you buy a phone, the money you pay is a **detriment** to you and a **benefit** to the shop."
+     },
+     {
+      "word": "past consideration",
+      "ja": "過去の約因",
+      "def": "Something done before the promise was made. It is not usually valid consideration.",
+      "example": "Kumar repaired his friend's air conditioner last year. This year, the friend promised to pay him for it. The repair is **past consideration**."
+     },
+     {
+      "word": "sufficient",
+      "ja": "（約因として）十分な",
+      "def": "Having some value in law, even if it is not a fair price.",
+      "example": "If someone sells a car for S$1, the S$1 can be **sufficient** consideration."
+     },
+     {
+      "word": "existing duty",
+      "ja": "既存の義務",
+      "def": "Something you are already legally required to do.",
+      "example": "A police officer must protect the public. This is an **existing duty**, so it is not usually consideration for a new promise of payment."
+     },
+     {
+      "word": "practical benefit",
+      "ja": "実際上の利益",
+      "def": "A real advantage, such as having the work finished on time.",
+      "example": "A shop owner promised a builder extra money to finish on time. Opening the shop on time was a **practical benefit** to the owner."
+     },
+     {
+      "word": "promissory estoppel",
+      "ja": "約束的禁反言",
+      "def": "A rule that can stop someone from breaking a promise after the other side has relied on it.",
+      "example": "A landlord promised to accept half the rent for six months. Because of **promissory estoppel**, he could not later demand the full rent for those months."
+     },
+     {
+      "word": "rely on",
+      "ja": "〜を信頼して行動する",
+      "def": "To act in a certain way because you trust a promise.",
+      "example": "The landlord promised to lower the rent. The tenant **relied on** this promise and spent the money on new stock for her shop."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "Consideration must move from the promisee.",
+      "The person who wants to enforce the promise must be the one who gave something for it."
+     ],
+     [
+      "Past consideration is no consideration.",
+      "Something done before the promise was made is not valid consideration."
+     ],
+     [
+      "Consideration must be sufficient but need not be adequate.",
+      "It must have some value, but not a fair value."
+     ],
+     [
+      "The promisor may be estopped from resiling from his promise.",
+      "The person who made the promise may not be allowed to break it."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Is it consideration?",
+    "columns": [
+     {
+      "label": "Yes",
+      "items": [
+       "Paying money",
+       "Doing a job",
+       "Promising to do something",
+       "Agreeing not to take someone to court"
+      ]
+     },
+     {
+      "label": "Usually not",
+      "items": [
+       "Something done before the promise was made",
+       "Love or affection",
+       "A duty that you already have"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "A builder asks for more money",
+    "items": [
+     "A builder agrees to renovate a shop for S$50,000.",
+     "Halfway through the work, the builder has financial problems. He asks for S$5,000 more.",
+     "The shop must open on time, so the owner promises to pay the extra S$5,000.",
+     "The builder already had a duty to finish the work. Can he enforce the new promise?",
+     "The chapter says that he may be able to. Finishing on time gives the owner a **practical benefit**, which can be consideration if the builder did not use unfair pressure."
+    ],
+    "note": "Unfair pressure is explained in Lesson 11."
+   },
+   {
+    "type": "reveal",
+    "title": "Half the rent",
+    "items": [
+     "A landlord writes to a shop owner: \"Business is bad this year. You can pay half the rent for the next six months.\"",
+     "The shop owner relies on this promise. She spends the other half of the money on her shop.",
+     "Six months later, the landlord changes his mind and demands the unpaid half.",
+     "The shop owner gave no consideration for the landlord's promise. However, **promissory estoppel** may stop him from claiming the unpaid rent for those six months."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "consideration",
+      "something given in return"
+     ],
+     [
+      "past consideration",
+      "done before the promise"
+     ],
+     [
+      "promisee",
+      "the person who receives a promise"
+     ],
+     [
+      "detriment",
+      "something you give up or lose"
+     ],
+     [
+      "estoppel",
+      "not allowed to break a promise"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Your grandmother promises to give you S$1,000 for your birthday. You promise nothing in return. Can you enforce her promise in court?",
+      "options": [
+       "Yes",
+       "Usually not"
+      ],
+      "answer": 1,
+      "why": "You gave no consideration, so there is usually no contract."
+     },
+     {
+      "kind": "choice",
+      "q": "Kumar painted his friend's flat for free. A week later, the friend promised to pay him S$300. The painting is:",
+      "options": [
+       "valid consideration",
+       "past consideration"
+      ],
+      "answer": 1,
+      "why": "The painting was finished before the promise was made."
+     },
+     {
+      "kind": "gap",
+      "text": "Consideration must be sufficient but need not be ___.",
+      "options": [
+       "adequate",
+       "written",
+       "legal"
+      ],
+      "answer": 0,
+      "why": "\"Adequate\" means equal to a fair price. The law does not require this."
+     },
+     {
+      "kind": "choice",
+      "q": "Which of these is usually valid consideration for a new promise?",
+      "options": [
+       "Agreeing not to take someone to court",
+       "Loving someone",
+       "A job that you did last year"
+      ],
+      "answer": 0,
+      "why": "Giving up the right to take someone to court has value in law."
+     },
+     {
+      "kind": "choice",
+      "q": "**Promissory estoppel** helps a person who:",
+      "options": [
+       "broke the contract",
+       "relied on a promise",
+       "made a counter-offer"
+      ],
+      "answer": 1,
+      "why": "It protects a person who relied on another person's promise."
+     },
+     {
+      "kind": "order",
+      "answer": "Past consideration is no consideration."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What is consideration? Give two examples.",
+     "Why do you think the law does not usually enforce the promise of a gift?",
+     "Explain the example about half the rent. Why can the landlord not claim the unpaid rent?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Intention to create legal relations",
+  "about": "Which agreements are legally binding",
+  "about_ja": "法的な拘束力を持つ合意と、持たない合意",
+  "slides": [
+   {
+    "type": "text",
+    "title": "When is an agreement legally binding?",
+    "say": "An agreement is a contract only if both sides intend it to have legal effect.",
+    "body": "The court begins with a presumption. It presumes that business agreements are legally binding, and that agreements between family or friends are not. Evidence can show that the presumption is wrong.",
+    "note": "Chapter 8, Section 4, Intention to Create Legal Relations."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "intention to create legal relations",
+      "ja": "法的関係を生じさせる意思",
+      "def": "The intention of both sides that an agreement will be legally binding.",
+      "example": "Two friends who agree to have dinner have no **intention to create legal relations**."
+     },
+     {
+      "word": "binding",
+      "ja": "法的拘束力のある",
+      "def": "Having legal force. The law requires you to keep it.",
+      "example": "After both sides sign a rental contract, it is **binding**. Neither side can simply ignore it."
+     },
+     {
+      "word": "presumption",
+      "ja": "推定",
+      "def": "Something the court accepts as true until someone proves that it is not.",
+      "example": "There is a **presumption** that business agreements are legally binding."
+     },
+     {
+      "word": "rebut",
+      "ja": "（推定を）覆す、反証する",
+      "def": "To prove that a presumption is wrong.",
+      "example": "Two companies wrote in their agreement, \"This is not legally binding.\" These words **rebutted** the presumption that it was a contract."
+     },
+     {
+      "word": "commercial",
+      "ja": "商業上の、ビジネスの",
+      "def": "Connected with business.",
+      "example": "An agreement between a factory and a shop is a **commercial** agreement."
+     },
+     {
+      "word": "domestic / social",
+      "ja": "家庭の／社交上の",
+      "def": "Connected with family life / connected with friends.",
+      "example": "A couple's agreement to share the housework is a **domestic** arrangement."
+     },
+     {
+      "word": "honour clause",
+      "ja": "紳士協定条項（法的拘束力を否定する条項）",
+      "def": "Words in an agreement saying it is not legally binding.",
+      "example": "The last line of the agreement was an **honour clause**: \"This agreement is not legally binding.\""
+     },
+     {
+      "word": "letter of intent",
+      "ja": "意向書、意向表明書",
+      "def": "A letter saying that you plan to make a contract later.",
+      "example": "The buyer sent a **letter of intent** before the two sides had agreed the final price."
+     },
+     {
+      "word": "memorandum of understanding (MOU)",
+      "ja": "覚書（MOU）",
+      "def": "A written record of what two sides plan to do. It is often not legally binding.",
+      "example": "Two companies signed an **MOU** that described their plan to build an app together."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "In commercial agreements, there is a presumption that the parties intend to be legally bound.",
+      "In business agreements, the court assumes that both sides want to be legally bound."
+     ],
+     [
+      "The presumption may be rebutted by express words to the contrary.",
+      "Clear words can show that they did not want to be legally bound."
+     ],
+     [
+      "Social and domestic arrangements are presumed not to be legally binding.",
+      "Agreements between family or friends are assumed not to be contracts."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Which presumption?",
+    "columns": [
+     {
+      "label": "Business: binding",
+      "items": [
+       "Two companies make a supply agreement",
+       "A shop sells you a phone",
+       "An employer hires a worker"
+      ]
+     },
+     {
+      "label": "Family and friends: not binding",
+      "items": [
+       "Parents promise to give their child pocket money",
+       "Friends agree to share a taxi",
+       "A couple agree to share the bills at home"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "An agreement between friends",
+    "items": [
+     "Siti and Nurul are friends who share a flat. Siti agrees to pay Nurul S$100 a month to cook dinner.",
+     "They are friends, so the court presumes that the agreement is **not binding**.",
+     "However, they wrote a detailed agreement with dates and amounts, and they both signed it.",
+     "This evidence may **rebut** the presumption, so the agreement could be a contract."
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "An agreement between companies",
+    "items": [
+     "Two companies sign a memorandum of understanding (MOU). It describes their plan to build an app together.",
+     "This is a business agreement, so the court presumes that it is **binding**.",
+     "However, the MOU says, \"This document is not legally binding.\" This is an **honour clause**.",
+     "The clause may **rebut** the presumption. If it does, there is no contract."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "presumption",
+      "accepted as true until proved wrong"
+     ],
+     [
+      "rebut",
+      "to prove that it is wrong"
+     ],
+     [
+      "binding",
+      "having legal force"
+     ],
+     [
+      "honour clause",
+      "\"this is not legally binding\""
+     ],
+     [
+      "domestic",
+      "about family life"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "A company agrees to buy 1,000 chairs from another company. The court will presume:",
+      "options": [
+       "they intended to be legally bound",
+       "they did not intend to be legally bound"
+      ],
+      "answer": 0,
+      "why": "Business agreements are presumed to be legally binding."
+     },
+     {
+      "kind": "choice",
+      "q": "You promise to drive your sister to the airport. The court will presume:",
+      "options": [
+       "it is a contract",
+       "it is not a contract"
+      ],
+      "answer": 1,
+      "why": "Family arrangements are presumed not to be legally binding."
+     },
+     {
+      "kind": "gap",
+      "text": "The words \"not legally binding\" can ___ the presumption that a business agreement is a contract.",
+      "options": [
+       "rebut",
+       "accept",
+       "offer"
+      ],
+      "answer": 0,
+      "why": "To rebut means to prove that a presumption is wrong."
+     },
+     {
+      "kind": "choice",
+      "q": "A contract says, \"This agreement is binding in honour only.\" This sentence is:",
+      "options": [
+       "an honour clause",
+       "an offer",
+       "a counter-offer"
+      ],
+      "answer": 0,
+      "why": "It says that the agreement is not legally binding."
+     },
+     {
+      "kind": "choice",
+      "q": "A memorandum of understanding (MOU) is:",
+      "options": [
+       "always legally binding",
+       "often not legally binding",
+       "never in writing"
+      ],
+      "answer": 1,
+      "why": "It depends on the words used, but an MOU is often not legally binding."
+     },
+     {
+      "kind": "order",
+      "answer": "Business agreements are presumed to be binding."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "Why does the law treat business agreements and family agreements differently?",
+     "Give one example of an agreement between friends that you think should be binding.",
+     "What words would you write in an MOU to make it clearly not binding?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "title": "Terms of the contract",
+  "about": "The different types of terms, and what they mean",
+  "about_ja": "契約条項の種類と、その意味",
+  "slides": [
+   {
+    "type": "text",
+    "title": "What are terms?",
+    "say": "Terms are the promises that make up a contract. Some are written or spoken, and some are added by the law. Some are more important than others.",
+    "body": "This section of the chapter answers four questions. Is a statement a term? What does the term mean? How important is it? Can a term limit one side's responsibility?",
+    "note": "Chapter 8, Section 5, Terms."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words: terms",
+    "items": [
+     {
+      "word": "term",
+      "ja": "契約条項、条件",
+      "def": "A promise that is part of the contract.",
+      "example": "The contract said, \"The goods will be delivered by 1 May.\" This was a **term** of the contract."
+     },
+     {
+      "word": "representation",
+      "ja": "表示（契約前にした説明や発言）",
+      "def": "A statement made before the contract. It may persuade someone to agree, but it is not a promise in the contract.",
+      "example": "Before the sale, the owner said, \"The flat gets a lot of light.\" This was a **representation**."
+     },
+     {
+      "word": "express term",
+      "ja": "明示条項",
+      "def": "A term that the parties said or wrote.",
+      "example": "A rental contract says that the rent is S$3,000 a month. This is an **express term**."
+     },
+     {
+      "word": "implied term",
+      "ja": "黙示条項",
+      "def": "A term that the law adds, even though nobody said or wrote it.",
+      "example": "When a shop sells a watch, there is an **implied term** that the shop has the right to sell it."
+     },
+     {
+      "word": "condition",
+      "ja": "条件（重要な契約条項）",
+      "def": "A very important term. If it is broken, the other side can end the contract.",
+      "example": "A baker agreed to deliver a wedding cake on the day of the wedding. The delivery date was a **condition**."
+     },
+     {
+      "word": "warranty",
+      "ja": "付随的条項（重要度の低い契約条項）",
+      "def": "A less important term. If it is broken, the other side can only claim compensation.",
+      "example": "A car was sold with the wrong colour of floor mats. The colour was only a **warranty**, so the buyer could not cancel the sale."
+     },
+     {
+      "word": "innominate term",
+      "ja": "中間的条項（重要度が条件と付随的条項の中間にある条項）",
+      "def": "A term that is neither a condition nor a warranty. The remedy depends on how serious the breach is.",
+      "example": "A contract says that a ship must be in good condition. A breach could be very small or very serious, so this is an **innominate term**."
+     },
+     {
+      "word": "parol evidence rule",
+      "ja": "口頭証拠排除の原則",
+      "def": "If the whole contract is in writing, other evidence usually cannot be used to change it.",
+      "example": "A signed contract gave the full price. The buyer had an earlier email with a lower price, but the **parol evidence rule** meant that the court did not use it."
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title": "Key words: limiting responsibility",
+    "items": [
+     {
+      "word": "exception clause",
+      "ja": "免責条項",
+      "def": "A term that removes or limits one side's responsibility. It is also called an exclusion clause.",
+      "example": "A sign in a car park says, \"We are not responsible for damage to cars.\" This is an **exception clause**."
+     },
+     {
+      "word": "incorporate",
+      "ja": "（条項を契約に）組み入れる",
+      "def": "To make something part of the contract.",
+      "example": "The rules were printed on the back of the form that she signed, so they were **incorporated** into the contract."
+     },
+     {
+      "word": "liability",
+      "ja": "法的責任",
+      "def": "Legal responsibility, often including a duty to pay compensation.",
+      "example": "An airline's contract limits its **liability** for lost bags to a fixed amount."
+     },
+     {
+      "word": "negligence",
+      "ja": "過失",
+      "def": "Not taking reasonable care, so that someone is hurt or suffers a loss.",
+      "example": "A cleaner left the floor wet without a warning sign, and a customer fell. The fall was caused by **negligence**."
+     },
+     {
+      "word": "contra proferentem",
+      "ja": "作成者不利の原則",
+      "def": "A rule for unclear words. They are read against the side that wrote them.",
+      "example": "A hotel wrote an unclear clause. The court read it **contra proferentem**, so the guest's meaning was accepted."
+     },
+     {
+      "word": "reasonableness",
+      "ja": "合理性",
+      "def": "Being fair, after considering the whole situation. Some exception clauses must pass this test.",
+      "example": "The clause removed all responsibility for any damage, so it failed the **reasonableness** test."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "The court will construe the contract objectively, having regard to the factual matrix.",
+      "The court asks what the words would mean to a reasonable person who knows the background."
+     ],
+     [
+      "Extrinsic evidence is generally inadmissible to add to, vary or contradict a written contract.",
+      "If the whole contract is in writing, other evidence usually cannot be used to change it."
+     ],
+     [
+      "Any ambiguity will be construed contra proferentem.",
+      "Unclear words are read against the side that wrote them."
+     ],
+     [
+      "Liability for death or personal injury resulting from negligence cannot be excluded.",
+      "A contract cannot remove responsibility for causing death or injury through carelessness."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Three types of term",
+    "columns": [
+     {
+      "label": "Condition",
+      "items": [
+       "Very important",
+       "If broken: end the contract and claim compensation"
+      ]
+     },
+     {
+      "label": "Warranty",
+      "items": [
+       "Less important",
+       "If broken: claim compensation only"
+      ]
+     },
+     {
+      "label": "Innominate",
+      "items": [
+       "In between",
+       "If broken: it depends on how serious the result is"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Where implied terms come from",
+    "items": [
+     "**In fact**: the term is so obvious that both sides would have agreed to it immediately.",
+     "**By statute**: an Act adds the term. For example, the Sale of Goods Act, s 12(1), says that a seller must have the right to sell the goods.",
+     "**In law**: the courts add the term to every contract of a certain type, such as employment contracts."
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "How an exception clause becomes part of a contract",
+    "items": [
+     "**Signature**: if you sign a document, you are usually bound by its terms, even if you did not read them.",
+     "**Notice**: the other side told you about the clause clearly, before or when you made the contract.",
+     "**Course of dealing**: the two sides have used the same terms many times before."
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "The car park sign",
+    "items": [
+     "Mrs Lim pays at the entrance of a car park and drives in. The contract is made at this point.",
+     "Inside, she sees a sign: \"We are not responsible for any damage or injury.\"",
+     "She saw the sign **after** the contract was made, so it is probably not part of the contract.",
+     "If the sign had been at the entrance, it still could not remove liability for an injury caused by the car park's negligence.",
+     "For other losses, such as damage to her car, the clause would have to be **reasonable** under the Unfair Contract Terms Act."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "condition",
+      "very important term"
+     ],
+     [
+      "warranty",
+      "less important term"
+     ],
+     [
+      "express term",
+      "said or written"
+     ],
+     [
+      "implied term",
+      "added by the law"
+     ],
+     [
+      "exception clause",
+      "a term that limits responsibility"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "One side breaks a **warranty**. What can the other side usually do?",
+      "options": [
+       "End the contract",
+       "Claim compensation only",
+       "Nothing"
+      ],
+      "answer": 1,
+      "why": "A warranty is a less important term, so the contract continues."
+     },
+     {
+      "kind": "choice",
+      "q": "One side breaks a **condition**. What can the other side do?",
+      "options": [
+       "End the contract and claim compensation",
+       "Claim compensation only"
+      ],
+      "answer": 0,
+      "why": "A condition is a very important term, so the other side can end the contract."
+     },
+     {
+      "kind": "gap",
+      "text": "If the words of a contract are unclear, they are read ___ the side that wrote them.",
+      "options": [
+       "against",
+       "for",
+       "without"
+      ],
+      "answer": 0,
+      "why": "This is the contra proferentem rule."
+     },
+     {
+      "kind": "choice",
+      "q": "A gym's contract says, \"We are not liable for any injury.\" Does this protect the gym if a customer is hurt because of its negligence?",
+      "options": [
+       "Yes, because it is in writing",
+       "No"
+      ],
+      "answer": 1,
+      "why": "A business cannot exclude liability for death or injury caused by its negligence (Unfair Contract Terms Act, s 2)."
+     },
+     {
+      "kind": "choice",
+      "q": "You signed a form but did not read the terms on the back. Usually, you are:",
+      "options": [
+       "bound by it",
+       "not bound by it"
+      ],
+      "answer": 0,
+      "why": "If you sign a document, its terms usually become part of the contract."
+     },
+     {
+      "kind": "order",
+      "answer": "Implied terms are added by the law."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What is the difference between a term and a representation?",
+     "Think of a contract you have signed, such as a phone contract. Which terms were the most important?",
+     "In the car park example, why was the sign probably not part of the contract?",
+     "Do you think exception clauses are fair? Why, or why not?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "title": "Capacity",
+  "about": "Who can make a contract",
+  "about_ja": "契約を結ぶことができる人",
+  "slides": [
+   {
+    "type": "text",
+    "title": "What is capacity?",
+    "say": "Capacity is the legal power to make a contract. Young people, and people who cannot understand what they are agreeing to, have limited capacity.",
+    "body": "These rules protect people who could easily be treated unfairly. There can also be limits on what a company is allowed to do.",
+    "note": "Chapter 8, Section 6, Capacity."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "capacity",
+      "ja": "契約を結ぶ能力、行為能力",
+      "def": "The legal power to make a contract.",
+      "example": "A 10-year-old child has limited **capacity**, so most contracts with the child cannot be enforced."
+     },
+     {
+      "word": "minor",
+      "ja": "未成年者",
+      "def": "A person who is too young to have full legal capacity.",
+      "example": "A 15-year-old who signs a phone contract is a **minor**."
+     },
+     {
+      "word": "necessaries",
+      "ja": "生活必需品",
+      "def": "Things that a person needs for normal life, such as food, clothes and education.",
+      "example": "School uniforms are **necessaries** for a student."
+     },
+     {
+      "word": "guarantee",
+      "ja": "保証",
+      "def": "A promise to pay if another person does not.",
+      "example": "Jun borrowed money, and his uncle signed a **guarantee**. If Jun does not pay, his uncle must."
+     },
+     {
+      "word": "restitution",
+      "ja": "原状回復、返還",
+      "def": "Giving back something you received.",
+      "example": "A 16-year-old bought a laptop but did not pay for it. The court ordered **restitution**, so he had to return the laptop."
+     },
+     {
+      "word": "ratify",
+      "ja": "追認する",
+      "def": "To approve a contract later, so that it becomes binding.",
+      "example": "Mei signed a contract when she was 17. After she turned 18, she **ratified** it."
+     },
+     {
+      "word": "mental incapacity",
+      "ja": "判断能力の欠如",
+      "def": "Being unable to understand what you are agreeing to, for example because of illness.",
+      "example": "A man was too ill to understand what he signed, and the seller knew this. Because of his **mental incapacity**, the contract was voidable."
+     },
+     {
+      "word": "company",
+      "ja": "会社",
+      "def": "A business that is a legal \"person\", separate from its owners.",
+      "example": "A **company** can own property and sign contracts in its own name."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "A minor is bound to pay a reasonable price for necessaries supplied to him.",
+      "A young person must pay a fair price for the things that they need."
+     ],
+     [
+      "A guarantee of a minor's obligation is not unenforceable merely because the minor's contract is.",
+      "If an adult guarantees a minor's debt, the adult may have to pay, even if the minor does not."
+     ],
+     [
+      "The court may require the minor to transfer any property acquired under the contract.",
+      "The court can make the young person give back what they received."
+     ],
+     [
+      "The contract is voidable if the other party knew of his incapacity.",
+      "The contract can be cancelled if the other side knew that the person could not understand it."
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "title": "What has changed since 2006",
+    "body": "The chapter says that a minor is anyone under 21. In 2009 Singapore changed this.",
+    "items": [
+     "Since 1 March 2009, people aged 18 and over can make most contracts in the same way as older adults (Civil Law Act, s 35).",
+     "Section 35 lists a few types of contract that are not covered by this change.",
+     "So today, for most contracts, a \"minor\" means a person under 18."
+    ]
+   },
+   {
+    "type": "text",
+    "title": "Companies",
+    "items": [
+     "A company can do almost anything that a person can do (Companies Act, s 23).",
+     "If a company does something that its own rules do not allow, the act is not invalid for that reason alone (Companies Act, s 25).",
+     "A limited liability partnership (LLP) is also a separate legal person and can make contracts."
+    ],
+    "body": "In law, a company is a \"person\". It can own property and make contracts in its own name."
+   },
+   {
+    "type": "reveal",
+    "title": "Jun's gaming laptop",
+    "items": [
+     "Jun is 17. He buys a gaming laptop for S$3,000 and agrees to pay every month. His uncle signs a **guarantee** for the payments.",
+     "Jun stops paying. A gaming laptop is probably not one of the **necessaries**, so the shop may not be able to enforce the contract against him.",
+     "However, the shop can still enforce the uncle's guarantee (Minors' Contracts Act).",
+     "The court may also order Jun to return the laptop. This is **restitution**."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "capacity",
+      "power to make a contract"
+     ],
+     [
+      "minor",
+      "too young for most contracts"
+     ],
+     [
+      "necessaries",
+      "things a person needs"
+     ],
+     [
+      "guarantee",
+      "promise to pay if someone else does not"
+     ],
+     [
+      "restitution",
+      "giving something back"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Today in Singapore, the age for most contracts is:",
+      "options": [
+       "16",
+       "18",
+       "21"
+      ],
+      "answer": 1,
+      "why": "The age changed from 21 to 18 in 2009."
+     },
+     {
+      "kind": "choice",
+      "q": "A 16-year-old student buys school shoes. Must she pay a fair price for them?",
+      "options": [
+       "Yes, because school shoes are necessaries",
+       "No, because she is a minor"
+      ],
+      "answer": 0,
+      "why": "A minor must pay a fair price for necessaries."
+     },
+     {
+      "kind": "gap",
+      "text": "An adult who signs a ___ for a minor's loan may still have to pay.",
+      "options": [
+       "guarantee",
+       "warranty",
+       "counter-offer"
+      ],
+      "answer": 0,
+      "why": "Under the Minors' Contracts Act, the guarantee can still be enforced."
+     },
+     {
+      "kind": "choice",
+      "q": "A man was too drunk to understand the contract that he signed, and the other side knew this. The contract is:",
+      "options": [
+       "void",
+       "voidable",
+       "always binding"
+      ],
+      "answer": 1,
+      "why": "He can choose to cancel the contract."
+     },
+     {
+      "kind": "choice",
+      "q": "A company makes a contract that its own rules do not allow. Is the contract invalid for that reason alone?",
+      "options": [
+       "Yes",
+       "No"
+      ],
+      "answer": 1,
+      "why": "Section 25 of the Companies Act says that it is not."
+     },
+     {
+      "kind": "order",
+      "answer": "Minors must pay for necessaries."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "Why do you think the law protects young people when they make contracts?",
+     "Do you think 18 is the right age for making contracts? Why, or why not?",
+     "In the example about Jun, who may have to pay for the laptop, and why?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "title": "Privity",
+  "about": "When someone outside a contract can enforce it",
+  "about_ja": "当事者ではない人が、契約上の権利を主張できる場合",
+  "slides": [
+   {
+    "type": "text",
+    "title": "What is privity?",
+    "say": "Privity means that only the parties to a contract can enforce it, and only they have duties under it.",
+    "body": "Since 2002, an Act has allowed some people outside a contract to enforce a term that was made to benefit them.",
+    "note": "Chapter 8, Section 7, Privity."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "privity",
+      "ja": "契約の相対性（契約の効力は当事者だけに及ぶという原則）",
+      "def": "The rule that a contract only gives rights to, and puts duties on, the people who made it.",
+      "example": "A man paid a builder to repair his neighbour's wall, but the builder did nothing. Because of **privity**, the neighbour could not sue the builder."
+     },
+     {
+      "word": "third party",
+      "ja": "第三者",
+      "def": "Someone who is not a party to the contract.",
+      "example": "A father orders flowers for his daughter. The father and the florist are the parties, and the daughter is a **third party**."
+     },
+     {
+      "word": "agent / agency",
+      "ja": "代理人／代理関係",
+      "def": "Someone who makes contracts for another person / the relationship between them.",
+      "example": "The owner was abroad, so a property **agent** signed the rental contract for her."
+     },
+     {
+      "word": "trust / beneficiary",
+      "ja": "信託／受益者",
+      "def": "An arrangement where someone holds property for another person / the person who benefits.",
+      "example": "A bank looked after the money for two children until they were 18. The children were the **beneficiaries** of the **trust**."
+     },
+     {
+      "word": "confer a benefit",
+      "ja": "利益を与える",
+      "def": "To give someone an advantage or something useful.",
+      "example": "A life insurance contract can **confer a benefit** on the customer's family."
+     },
+     {
+      "word": "expressly",
+      "ja": "明示的に、はっきりと",
+      "def": "In clear, direct words.",
+      "example": "The contract **expressly** said, \"The customer's son may enforce this contract.\""
+     },
+     {
+      "word": "vary / rescind",
+      "ja": "変更する／解除する",
+      "def": "To change a contract / to cancel a contract.",
+      "example": "The landlord and the tenant agreed to **vary** the contract and reduce the rent."
+     },
+     {
+      "word": "defence",
+      "ja": "抗弁、反論",
+      "def": "A legal reason why a person should not have to pay or be responsible.",
+      "example": "The florist's **defence** was that the customer had never paid for the flowers."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "A person who is not a party to a contract may enforce a term if the contract expressly provides that he may.",
+      "Someone outside the contract can enforce a term if the contract clearly says so."
+     ],
+     [
+      "He may also enforce a term which purports to confer a benefit on him.",
+      "They can also enforce a term if it is intended to benefit them."
+     ],
+     [
+      "This does not apply if, on a proper construction, it appears that the parties did not intend the term to be enforceable by him.",
+      "However, they cannot do this if the contract shows that the parties did not want them to enforce it."
+     ],
+     [
+      "The promisor may rely on any defence that would have been available against the promisee.",
+      "The person being sued can use the same defences against the third party as against the other side of the contract."
+     ]
+    ],
+    "note": "These sentences are about the Contracts (Rights of Third Parties) Act, s 2 and s 4."
+   },
+   {
+    "type": "reveal",
+    "title": "Other exceptions to privity",
+    "items": [
+     "**Agency**: an agent makes a contract for another person, and that person can enforce it.",
+     "**Trusts**: one person holds a contract right for another person, who benefits from it.",
+     "**Land**: some promises about land also apply to the next owner.",
+     "**Trade documents**: rights can pass to someone else with documents such as cheques and bills of lading, which are used in shipping."
+    ]
+   },
+   {
+    "type": "text",
+    "title": "More rules for third parties",
+    "items": [
+     "After a third party agrees to the term or relies on it, the parties usually cannot change or cancel it without the third party's agreement (s 3).",
+     "A third party can also be protected by an exclusion clause that was written for them (s 2(5)).",
+     "The Act does not cover some contracts, such as cheques. A third party also cannot use it to enforce an employment contract against an employee (s 7)."
+    ],
+    "body": "These rules also come from the Contracts (Rights of Third Parties) Act."
+   },
+   {
+    "type": "reveal",
+    "title": "The flowers that never arrived",
+    "items": [
+     "Mr Tan pays a florist S$200 to deliver flowers to his mother, Mrs Tan, on her birthday. The florist never delivers them.",
+     "Mr Tan and the florist are the parties. Mrs Tan is a **third party**.",
+     "Before 2002, only Mr Tan could take the florist to court.",
+     "Today, Mrs Tan may also be able to. The contract was intended to **confer a benefit** on her."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "privity",
+      "only the parties have rights and duties"
+     ],
+     [
+      "third party",
+      "someone outside the contract"
+     ],
+     [
+      "beneficiary",
+      "the person who benefits"
+     ],
+     [
+      "expressly",
+      "in clear words"
+     ],
+     [
+      "rescind",
+      "cancel"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Before 2002, who could usually enforce a contract?",
+      "options": [
+       "Anyone who benefits",
+       "Only the parties"
+      ],
+      "answer": 1,
+      "why": "Under the privity rule, only the parties had rights under the contract."
+     },
+     {
+      "kind": "choice",
+      "q": "Mr Tan and a florist make a contract. It says, \"Mrs Tan may enforce this contract.\" Can she enforce it?",
+      "options": [
+       "Yes",
+       "No"
+      ],
+      "answer": 0,
+      "why": "The Act allows a third party to enforce a contract that clearly says so."
+     },
+     {
+      "kind": "gap",
+      "text": "A person who is not a party to the contract is called a ___.",
+      "options": [
+       "third party",
+       "promisor",
+       "minor"
+      ],
+      "answer": 0,
+      "why": "A third party is someone outside the contract."
+     },
+     {
+      "kind": "choice",
+      "q": "Mr Tan never paid the florist, so the florist refused to deliver. Mrs Tan takes the florist to court. Can the florist use the same defence against her?",
+      "options": [
+       "Yes",
+       "No"
+      ],
+      "answer": 0,
+      "why": "Under section 4 of the Act, a defence against Mr Tan also works against Mrs Tan."
+     },
+     {
+      "kind": "choice",
+      "q": "What does an agent do?",
+      "options": [
+       "Makes contracts for another person",
+       "Decides cases in court"
+      ],
+      "answer": 0,
+      "why": "An agent makes a contract for another person. That person can then enforce it."
+     },
+     {
+      "kind": "order",
+      "answer": "Only the parties can usually enforce a contract."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "How would you explain the privity rule to someone who has never studied law?",
+     "Why do you think Singapore passed an Act to give rights to third parties?",
+     "Think of a life insurance contract. Who are the parties, and who is the third party?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "title": "Discharge",
+  "about": "Four ways that a contract can end",
+  "about_ja": "契約が終了する4つの場合",
+  "slides": [
+   {
+    "type": "text",
+    "title": "How does a contract end?",
+    "say": "The end of a contract is called discharge. A contract can end in four ways: performance, agreement, frustration or breach.",
+    "body": "After discharge, neither side has to carry out the duties that remain. If there was a breach, the side that broke the contract may still have to pay compensation.",
+    "note": "Chapter 8, Section 8, Discharge."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words: ending a contract",
+    "items": [
+     {
+      "word": "discharge",
+      "ja": "（契約上の義務の）消滅",
+      "def": "The end of the duties under a contract.",
+      "example": "The buyer paid the last instalment and received the car. This was the **discharge** of the contract."
+     },
+     {
+      "word": "performance",
+      "ja": "履行",
+      "def": "Doing what you promised in the contract.",
+      "example": "A factory agreed to deliver 100 boxes. Delivering all 100 boxes is full **performance**."
+     },
+     {
+      "word": "de minimis",
+      "ja": "ごくわずかで、法律上問題にならない",
+      "def": "Too small to matter in law.",
+      "example": "A factory delivered 9,999 pens instead of 10,000. The difference may be **de minimis**."
+     },
+     {
+      "word": "tender",
+      "ja": "履行の提供をする",
+      "def": "To offer to carry out your duty, for example by trying to deliver or pay.",
+      "example": "The seller brought the goods on the agreed day, but the buyer refused to take them. The seller had **tendered** the goods."
+     },
+     {
+      "word": "release",
+      "ja": "（義務を）免除する",
+      "def": "To free someone from a duty.",
+      "example": "The tenant had to move abroad, so the landlord agreed to **release** her from the rental contract."
+     },
+     {
+      "word": "force majeure clause",
+      "ja": "不可抗力条項",
+      "def": "A term about serious events that nobody can control, such as war, floods or a pandemic.",
+      "example": "Because of a **force majeure clause**, the hotel did not have to pay compensation when a flood stopped the event."
+     },
+     {
+      "word": "frustration",
+      "ja": "フラストレーション（予期しない出来事で、契約を履行できなくなること）",
+      "def": "When an unexpected event, which is nobody's fault, makes the contract impossible or completely different.",
+      "example": "A theatre burned down a week before a concert, and nobody was at fault. This led to the **frustration** of the contract."
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title": "Key words: after a breach",
+    "items": [
+     {
+      "word": "repudiatory breach",
+      "ja": "契約を解除できるほど重大な違反",
+      "def": "A breach so serious that the other side can end the contract.",
+      "example": "A tenant paid no rent for six months. This was a **repudiatory breach**, so the landlord could end the contract."
+     },
+     {
+      "word": "anticipatory breach",
+      "ja": "履行期前の契約違反",
+      "def": "Saying, before the agreed date, that you will not perform the contract.",
+      "example": "One week before a wedding, the caterer wrote that he would not come. This was an **anticipatory breach**."
+     },
+     {
+      "word": "innocent party",
+      "ja": "違反していない側の当事者",
+      "def": "The side that did not break the contract.",
+      "example": "If a seller refuses to deliver, the buyer is the **innocent party**."
+     },
+     {
+      "word": "elect",
+      "ja": "（どちらかを）選択する",
+      "def": "To choose (a formal word).",
+      "example": "When the caterer cancelled, the couple **elected** to end the contract."
+     },
+     {
+      "word": "affirm",
+      "ja": "（契約を続けることを）選ぶ、追認する",
+      "def": "To choose to continue with the contract.",
+      "example": "The delivery was late, but the buyer **affirmed** the contract and waited for the goods."
+     },
+     {
+      "word": "terminate",
+      "ja": "（契約を）終了させる、解除する",
+      "def": "To end the contract.",
+      "example": "The cleaners stopped coming to the office, so the company **terminated** the contract."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "A contract is frustrated where a supervening event renders performance impossible or radically different.",
+      "If an unexpected event makes the contract impossible or completely different, the contract ends automatically."
+     ],
+     [
+      "The innocent party may elect to treat the contract as discharged or to affirm it.",
+      "The side that did nothing wrong can choose to end the contract or to continue with it."
+     ],
+     [
+      "Where a party renounces the contract before performance is due, there is an anticipatory breach.",
+      "If one side says in advance that it will not perform the contract, that is already a breach."
+     ],
+     [
+      "Once the innocent party has affirmed the contract, the election is irrevocable.",
+      "After the innocent party chooses to continue with the contract, they cannot change their decision about that breach."
+     ]
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Four ways a contract ends",
+    "items": [
+     "**Performance**: both sides do everything that they promised.",
+     "**Agreement**: both sides agree to end the contract.",
+     "**Frustration**: an unexpected event, which is nobody's fault, makes the contract impossible.",
+     "**Breach**: one side breaks the contract in a serious way, and the other side chooses to end it."
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "The wedding venue",
+    "items": [
+     "A couple books a hall for their wedding on 12 June and pays a deposit.",
+     "In May, a fire destroys the hall. Nobody is at fault.",
+     "The contract is **frustrated**, so it ends automatically.",
+     "Under the Frustrated Contracts Act, s 2, the couple can usually get their deposit back.",
+     "However, the court may allow the venue to keep part of it, to cover money that it has already spent on the wedding."
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "The caterer who cancelled",
+    "items": [
+     "A couple hires a caterer for their wedding. One week before, the caterer emails: \"We will not be able to come.\"",
+     "This is an **anticipatory breach**, because the wedding has not happened yet.",
+     "The couple can **elect** to end the contract immediately. They can then hire another caterer and claim the extra cost.",
+     "Or they can **affirm** the contract and wait. This is a risk, because the caterer may still not come."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "discharge",
+      "the end of the duties"
+     ],
+     [
+      "frustration",
+      "made impossible by an unexpected event"
+     ],
+     [
+      "affirm",
+      "continue with the contract"
+     ],
+     [
+      "anticipatory breach",
+      "saying in advance that you will not perform"
+     ],
+     [
+      "de minimis",
+      "too small to matter"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "A concert hall burns down before the concert. Nobody is at fault. The contract is:",
+      "options": [
+       "frustrated",
+       "affirmed",
+       "in breach"
+      ],
+      "answer": 0,
+      "why": "An unexpected event made the contract impossible, and nobody was at fault."
+     },
+     {
+      "kind": "gap",
+      "options": [
+       "affirm",
+       "terminate",
+       "tender"
+      ],
+      "answer": 0,
+      "why": "To affirm a contract means to continue with it.",
+      "text": "A supplier breaks a contract. The innocent party decides to continue with the contract. The innocent party chooses to ___ it."
+     },
+     {
+      "kind": "gap",
+      "text": "A supplier says, \"I will not deliver,\" before the delivery date. This is an ___ breach.",
+      "options": [
+       "anticipatory",
+       "innocent",
+       "implied"
+      ],
+      "answer": 0,
+      "why": "\"Anticipatory\" means happening before the expected time."
+     },
+     {
+      "kind": "choice",
+      "q": "A **force majeure** clause is about:",
+      "options": [
+       "events nobody can control",
+       "the price",
+       "who signs the contract"
+      ],
+      "answer": 0,
+      "why": "Examples are war, floods and pandemics."
+     },
+     {
+      "kind": "choice",
+      "q": "One side breaks a warranty, which is a less important term. Can the other side end the contract?",
+      "options": [
+       "Usually not, but they can claim compensation",
+       "Yes, always"
+      ],
+      "answer": 0,
+      "why": "Usually, only a serious breach allows the other side to end the contract."
+     },
+     {
+      "kind": "order",
+      "answer": "Frustration ends the contract automatically."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What are the four ways that a contract can end?",
+     "Do you know of a contract that was cancelled because of COVID-19? What happened?",
+     "Imagine that your caterer cancels one week before your party. What would you do, and why?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "title": "Mistake",
+  "about": "How a mistake can affect a contract",
+  "about_ja": "間違いや誤解が契約に与える影響",
+  "slides": [
+   {
+    "type": "text",
+    "title": "When does a mistake matter?",
+    "say": "Sometimes a mistake means that there was no real agreement, so there is no contract. However, the law is strict, and most mistakes do not affect a contract.",
+    "body": "The chapter looks at mistakes made by both sides and mistakes made by one side. It also covers signing the wrong document and correcting a written contract.",
+    "note": "Chapter 8, Section 9, Mistake."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "mutual mistake",
+      "ja": "相互錯誤（双方の認識が食い違っていること）",
+      "def": "Each side misunderstands the other, and they are talking about different things.",
+      "example": "Mr Lee owns two flats. He thought he was selling the small one, and the buyer thought she was buying the large one. This was a **mutual mistake**."
+     },
+     {
+      "word": "common mistake",
+      "ja": "共通錯誤（双方が同じ誤解をしていること）",
+      "def": "Both sides believe the same thing, but it is wrong.",
+      "example": "Two people agreed the sale of a painting. Neither knew that a fire had already destroyed it. This was a **common mistake**."
+     },
+     {
+      "word": "unilateral mistake",
+      "ja": "一方的錯誤（片方だけが誤解していること）",
+      "def": "Only one side is mistaken, and the other side knows, or should know, about the mistake.",
+      "example": "A website showed a price of S$66 instead of S$3,854. The buyer knew that the price was wrong. This was a **unilateral mistake**."
+     },
+     {
+      "word": "identity",
+      "ja": "身元",
+      "def": "Who a person really is.",
+      "example": "A man bought a ring by using a famous person's name. He lied about his **identity**."
+     },
+     {
+      "word": "face to face",
+      "ja": "対面で",
+      "def": "In person, in the same place.",
+      "example": "The buyer and the seller met **face to face** at a car showroom."
+     },
+     {
+      "word": "rectification",
+      "ja": "（契約書の）訂正",
+      "def": "The correction of a written contract by a court, so that it matches what the parties agreed.",
+      "example": "The parties agreed a rent of S$3,000, but the contract said S$30,000. The court corrected it by **rectification**."
+     },
+     {
+      "word": "non est factum",
+      "ja": "証書作成否認の抗弁（署名した文書が、意図したものとまったく違うという主張）",
+      "def": "Latin for \"it is not my deed\". A defence for someone who signed a completely different document from the one they thought they were signing.",
+      "example": "A blind man was told that he was signing a letter, but it was a contract to sell his home. He may be able to use the defence of **non est factum**."
+     },
+     {
+      "word": "unconscionable",
+      "ja": "著しく不公正な、良心に反する",
+      "def": "So unfair that a court will not accept it.",
+      "example": "A seller typed the wrong price by accident, and the buyer noticed but said nothing. The buyer's behaviour may be **unconscionable**."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "A contract may be void for common mistake where the subject matter had ceased to exist.",
+      "If neither side knows that the thing being sold no longer exists, there is no contract."
+     ],
+     [
+      "Where one party knows that the other is mistaken as to a term, the contract is void.",
+      "If one side makes a mistake about a term and the other side knows this, there is no contract."
+     ],
+     [
+      "Where parties contract face to face, each is presumed to intend to deal with the person present.",
+      "When people meet in person, the law assumes that they intend to deal with the person in front of them, even if that person lied about their name."
+     ],
+     [
+      "The court may rectify the document so that it reflects the parties' true agreement.",
+      "The court can correct the document so that it shows what the parties agreed."
+     ]
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "The S$66 printer",
+    "items": [
+     "In 2003, a Singapore website showed a price of S$66 for a laser printer by mistake. The real price was S$3,854.",
+     "Within a few hours, six people had ordered 1,606 printers. The website refused to deliver them.",
+     "The Court of Appeal decided that there was **no contract**, because the buyers knew that the price was a mistake. (Chwee Kin Keong v Digilandmall.com, 2005)",
+     "The court also discussed buyers who do not know about a mistake, but should have known. If they behave **unconscionably**, the court may cancel the contract under equity."
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Mistake in common law and in equity",
+    "columns": [
+     {
+      "label": "Common law",
+      "items": [
+       "The rules are strict",
+       "The contract is void"
+      ]
+     },
+     {
+      "label": "Equity",
+      "items": [
+       "The rules are more flexible",
+       "The court may cancel the contract or refuse to enforce it"
+      ]
+     }
+    ],
+    "note": "Equity is a set of rules that judges developed to prevent unfair results (Lesson 1)."
+   },
+   {
+    "type": "reveal",
+    "title": "Mistakes in documents",
+    "items": [
+     "**Non est factum**: you signed a completely different document from the one you thought you were signing, and you were not careless. This defence rarely succeeds.",
+     "**Rectification**: the written contract does not match what the two sides agreed. The court can correct the document."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "common mistake",
+      "both make the same mistake"
+     ],
+     [
+      "mutual mistake",
+      "they misunderstand each other"
+     ],
+     [
+      "unilateral mistake",
+      "one side is mistaken"
+     ],
+     [
+      "rectification",
+      "correcting the document"
+     ],
+     [
+      "non est factum",
+      "\"it is not my deed\""
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Two people agree the sale of a car. Neither knows that a flood destroyed it that morning. This is a:",
+      "options": [
+       "common mistake",
+       "unilateral mistake"
+      ],
+      "answer": 0,
+      "why": "Both sides made the same mistake."
+     },
+     {
+      "kind": "choice",
+      "q": "A website showed a price of S$66 for a S$3,854 printer. Why did the court decide that there was no contract?",
+      "options": [
+       "The website was illegal",
+       "The buyers knew that the price was a mistake"
+      ],
+      "answer": 1,
+      "why": "If the buyer knows about the mistake, there is no real agreement."
+     },
+     {
+      "kind": "gap",
+      "text": "A written contract does not match what the parties agreed. When a court corrects it, this is called ___.",
+      "options": [
+       "rectification",
+       "frustration",
+       "rescission"
+      ],
+      "answer": 0,
+      "why": "Rectification means the correction of a written contract by a court."
+     },
+     {
+      "kind": "choice",
+      "q": "In a shop, a man lies to the seller about his name. The law presumes that the seller intended to make a contract with:",
+      "options": [
+       "the man in the shop",
+       "the person he pretended to be"
+      ],
+      "answer": 0,
+      "why": "When people meet face to face, the law presumes that they intend to deal with the person who is there."
+     },
+     {
+      "kind": "choice",
+      "q": "A person says, \"I signed the wrong document by mistake.\" How often does this defence (non est factum) succeed?",
+      "options": [
+       "Usually",
+       "Rarely"
+      ],
+      "answer": 1,
+      "why": "The document must be completely different, and the person must not have been careless."
+     },
+     {
+      "kind": "order",
+      "answer": "Most mistakes do not cancel a contract."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What happened in the case of the S$66 printer?",
+     "Do you agree with the court's decision in that case? Why, or why not?",
+     "What is the difference between a common mistake and a unilateral mistake?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "title": "Misrepresentation",
+  "about": "When a statement made before a contract is false",
+  "about_ja": "契約前の説明が事実と違っていた場合",
+  "slides": [
+   {
+    "type": "text",
+    "title": "What is a misrepresentation?",
+    "say": "A misrepresentation is a false statement of fact that persuades someone to make a contract. The person who was misled may be able to cancel the contract and claim compensation.",
+    "body": "The remedy depends on whether the person knew the statement was false, was careless, or honestly believed it was true.",
+    "note": "Chapter 8, Section 10, Misrepresentation."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "misrepresentation",
+      "ja": "不実表示",
+      "def": "A false statement of fact that persuades someone to make a contract.",
+      "example": "The seller said that the car had never been in an accident, but this was false. It was a **misrepresentation**."
+     },
+     {
+      "word": "statement of fact",
+      "ja": "事実についての発言",
+      "def": "A statement about the present or the past that can be shown to be true or false.",
+      "example": "\"This flat is 1,000 square feet\" is a **statement of fact**, because it can be measured."
+     },
+     {
+      "word": "mere puff",
+      "ja": "誇大な宣伝文句",
+      "def": "Exaggerated sales talk that no one takes seriously.",
+      "example": "\"The best chicken rice in Singapore!\" is a **mere puff**."
+     },
+     {
+      "word": "induce",
+      "ja": "（説得などで）〜する気にさせる",
+      "def": "To persuade someone to do something.",
+      "example": "A false report about the company's profits **induced** him to buy shares in it."
+     },
+     {
+      "word": "rescission",
+      "ja": "契約の取消し",
+      "def": "Cancelling a contract and returning both sides to their original positions.",
+      "example": "After **rescission**, the buyer returned the car and the seller returned the money."
+     },
+     {
+      "word": "fraudulent",
+      "ja": "詐欺的な、故意の",
+      "def": "Made by someone who knew the statement was false, or did not care whether it was true.",
+      "example": "The seller changed the number on the car's distance meter. His statement about the distance was **fraudulent**."
+     },
+     {
+      "word": "negligent",
+      "ja": "過失による、不注意な",
+      "def": "Made carelessly, without a good reason to believe that it was true.",
+      "example": "An agent guessed the size of a flat and did not check it. Her statement about the size was **negligent**."
+     },
+     {
+      "word": "innocent",
+      "ja": "善意の（うそだと知らない）",
+      "def": "Made by someone who honestly believed it and had a good reason to.",
+      "example": "An owner gave the size shown in the official plans, but the plans were wrong. This was an **innocent** misrepresentation."
+     },
+     {
+      "word": "indemnity",
+      "ja": "補償、補償金",
+      "def": "Money to cover costs that the contract required someone to pay.",
+      "example": "The contract required the tenant to repair the roof. After the contract was cancelled, she received an **indemnity** for the repair costs."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "A misrepresentation is a false statement of existing or past fact which induces the representee to contract.",
+      "A false statement of fact that persuades someone to make a contract."
+     ],
+     [
+      "Mere silence does not generally amount to a misrepresentation.",
+      "Usually, saying nothing is not a misrepresentation."
+     ],
+     [
+      "A half-truth may constitute a misrepresentation.",
+      "A statement can be a misrepresentation if it gives only part of the truth and misleads someone."
+     ],
+     [
+      "The right to rescind may be lost by affirmation, lapse of time, or the intervention of third party rights.",
+      "You may lose the right to cancel if you continue with the contract, if you wait too long, or if another person now has rights to the property."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Is it a statement of fact?",
+    "columns": [
+     {
+      "label": "Usually not",
+      "items": [
+       "\"The best chicken rice in Singapore!\" (a mere puff)",
+       "\"I think prices will go up.\" (an opinion)",
+       "\"I will renovate next year.\" (an intention)"
+      ]
+     },
+     {
+      "label": "Yes",
+      "items": [
+       "\"This flat is 1,000 sq ft.\"",
+       "\"The car has never been in an accident.\"",
+       "\"The shop makes S$20,000 a month.\""
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "When silence can be a misrepresentation",
+    "items": [
+     "**Half-truths**: a seller says, \"The building has a lift.\" He does not say that the lift has been broken for a year.",
+     "**Changes**: a seller makes a true statement, but it becomes false before the contract is signed. The seller must correct it.",
+     "**Utmost good faith**: in some contracts, such as insurance, you must tell the other side every important fact. The Latin term is \"uberrimae fidei\"."
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Three types of misrepresentation",
+    "columns": [
+     {
+      "label": "Fraudulent",
+      "items": [
+       "The contract can be cancelled",
+       "Compensation for all direct losses"
+      ]
+     },
+     {
+      "label": "Negligent",
+      "items": [
+       "The contract can be cancelled",
+       "Compensation (Misrepresentation Act, s 2(1))"
+      ]
+     },
+     {
+      "label": "Innocent",
+      "items": [
+       "The contract can be cancelled",
+       "Sometimes compensation instead (s 2(2))"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "The used car",
+    "items": [
+     "Wei Jie wants to buy a used car. He asks, \"Has it been in an accident?\" The seller says, \"Never.\"",
+     "This is a **statement of fact**. It **induces** Wei Jie to buy the car.",
+     "Later, a mechanic finds that the car was in a serious accident.",
+     "Wei Jie can ask for **rescission**. He can also claim compensation if the seller was fraudulent or negligent.",
+     "The contract may say that the seller is not responsible for what he said before the sale. This term must be **reasonable** (Misrepresentation Act, s 3)."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "misrepresentation",
+      "a false statement of fact"
+     ],
+     [
+      "mere puff",
+      "exaggerated sales talk"
+     ],
+     [
+      "induce",
+      "persuade"
+     ],
+     [
+      "rescission",
+      "cancelling the contract"
+     ],
+     [
+      "fraudulent",
+      "knowing it was false"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "A fruit seller says, \"Our durians are the tastiest in the world!\" This is:",
+      "options": [
+       "a mere puff",
+       "a statement of fact"
+      ],
+      "answer": 0,
+      "why": "A mere puff is exaggerated sales talk that no one takes seriously."
+     },
+     {
+      "kind": "choice",
+      "q": "An agent says, \"This flat is 1,000 square feet.\" This is:",
+      "options": [
+       "an opinion",
+       "a statement of fact"
+      ],
+      "answer": 1,
+      "why": "The size can be measured, so the statement is either true or false."
+     },
+     {
+      "kind": "gap",
+      "text": "A statement that gives only part of the truth is called a half-___.",
+      "options": [
+       "truth",
+       "term",
+       "puff"
+      ],
+      "answer": 0,
+      "why": "A half-truth can be a misrepresentation, because it can mislead someone."
+     },
+     {
+      "kind": "choice",
+      "q": "A seller makes a false statement. She honestly believed it and had a good reason to. The misrepresentation is:",
+      "options": [
+       "fraudulent",
+       "negligent",
+       "innocent"
+      ],
+      "answer": 2,
+      "why": "An innocent misrepresentation is made honestly and with a good reason."
+     },
+     {
+      "kind": "choice",
+      "q": "You buy a car and discover that the seller's statement was false. You continue to use the car for two years. You may:",
+      "options": [
+       "lose the right to cancel the contract",
+       "receive more compensation"
+      ],
+      "answer": 0,
+      "why": "Continuing with the contract and waiting too long can end the right to cancel."
+     },
+     {
+      "kind": "order",
+      "answer": "Silence is not usually a misrepresentation."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What is the difference between a statement of fact, an opinion and a mere puff? Give your own examples.",
+     "Has a salesperson ever told you something that was not true? What happened?",
+     "What are the three types of misrepresentation, and how are they different?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "title": "Duress and undue influence",
+  "about": "Contracts made because of threats or unfair influence",
+  "about_ja": "脅しや不当な影響を受けて結んだ契約",
+  "slides": [
+   {
+    "type": "text",
+    "title": "When is pressure unfair?",
+    "say": "A contract may be cancelled if one side was forced, or unfairly influenced, to agree to it.",
+    "body": "There are three main ideas: duress (threats or unlawful pressure), undue influence (misusing someone's trust) and unconscionable bargains (taking advantage of someone's weakness). Each one can make a contract voidable.",
+    "note": "Chapter 8, Section 11, Duress, Undue Influence and Unconscionability."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "duress",
+      "ja": "強迫",
+      "def": "Making someone agree by threats or unlawful pressure.",
+      "example": "A man signed a contract because someone threatened to hurt his family. He signed it under **duress**."
+     },
+     {
+      "word": "economic duress",
+      "ja": "経済的強迫",
+      "def": "Illegitimate pressure on someone's business or finances.",
+      "example": "A supplier refused to deliver goods that were already paid for unless the shop paid double. This may be **economic duress**."
+     },
+     {
+      "word": "illegitimate",
+      "ja": "不当な、正当と認められない",
+      "def": "Not acceptable in law.",
+      "example": "Threatening to damage someone's shop is **illegitimate** pressure."
+     },
+     {
+      "word": "bargaining power",
+      "ja": "交渉力",
+      "def": "How strong your position is when you negotiate.",
+      "example": "A large supermarket often has more **bargaining power** than a small farm."
+     },
+     {
+      "word": "undue influence",
+      "ja": "不当威圧",
+      "def": "Misusing someone's trust to persuade them to agree.",
+      "example": "An elderly woman trusted her son completely. He used **undue influence** to make her give him her flat."
+     },
+     {
+      "word": "burden of proof",
+      "ja": "立証責任",
+      "def": "The duty to prove something in court.",
+      "example": "In most contract cases, the person who makes the claim has the **burden of proof**."
+     },
+     {
+      "word": "independent legal advice",
+      "ja": "（相手側とは関係のない）弁護士からの独立した助言",
+      "def": "Advice from your own lawyer, who does not work for the other side.",
+      "example": "Before she signed the loan papers, the wife received **independent legal advice** from her own lawyer."
+     },
+     {
+      "word": "constructive notice",
+      "ja": "擬制認識（知っていたとみなされること）",
+      "def": "When the law treats you as knowing something because you should have known it.",
+      "example": "A bank sees clear signs that a customer is under pressure but asks no questions. The bank may have **constructive notice** of the problem."
+     },
+     {
+      "word": "unconscionable bargain",
+      "ja": "著しく不公正な取引",
+      "def": "A very unfair contract that takes advantage of someone's serious weakness.",
+      "example": "A buyer paid a sick, elderly man a tenth of the value of his land. This may be an **unconscionable bargain**."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "A contract procured by duress is voidable at the instance of the victim.",
+      "A person who was forced by threats can choose to cancel the contract."
+     ],
+     [
+      "A measure of commercial pressure is inherent in every transaction.",
+      "Some business pressure is part of every transaction. Normal pressure is not duress."
+     ],
+     [
+      "The burden shifts to the defendant to prove that no undue influence was exercised.",
+      "The person accused of undue influence must now prove that they did not use it."
+     ],
+     [
+      "It will generally suffice to show that the weaker party had the opportunity to obtain independent advice.",
+      "It is usually enough to show that the weaker person had the chance to get advice from their own lawyer."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Two types of undue influence",
+    "columns": [
+     {
+      "label": "Actual",
+      "items": [
+       "One person controlled the other person's decision",
+       "The victim must prove this"
+      ]
+     },
+     {
+      "label": "Presumed",
+      "items": [
+       "One person had a position of trust, such as a parent, a doctor or a lawyer",
+       "The court presumes undue influence, and the other side must prove that there was none"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "The bank and the family flat",
+    "items": [
+     "Mr Ng wants a business loan. His wife agrees that the bank can sell her flat if he does not repay it.",
+     "The bank knows that she trusts her husband, and that the agreement gives her no advantage.",
+     "The bank should therefore suspect undue influence. In law, it has **constructive notice** of it.",
+     "The bank should meet Mrs Ng alone, explain the risks, and tell her to get **independent legal advice**.",
+     "If the bank does not do this, the court may cancel her agreement with the bank."
+    ]
+   },
+   {
+    "type": "text",
+    "title": "What has changed since 2006",
+    "body": "The chapter says that the law on unconscionable bargains is narrow. It was traditionally used for people who expected to inherit money (expectant heirs) and for very unwise transactions.",
+    "items": [
+     "In 2018 (BOM v BOK), the Court of Appeal said that it can be slightly wider.",
+     "It can help someone with a serious weakness, like illness, old age or very little education, in a very unfair transaction."
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "duress",
+      "threats"
+     ],
+     [
+      "undue influence",
+      "misusing trust"
+     ],
+     [
+      "burden of proof",
+      "the duty to prove something"
+     ],
+     [
+      "illegitimate",
+      "not acceptable in law"
+     ],
+     [
+      "unconscionable",
+      "very unfair"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "A man says, \"Sign this contract or I will burn down your shop.\" You sign it. The contract is:",
+      "options": [
+       "void",
+       "voidable",
+       "binding"
+      ],
+      "answer": 1,
+      "why": "Duress makes a contract voidable, so you can choose to cancel it."
+     },
+     {
+      "kind": "choice",
+      "q": "A supplier asks for a higher price because its own costs have increased. This is usually:",
+      "options": [
+       "economic duress",
+       "normal commercial pressure"
+      ],
+      "answer": 1,
+      "why": "Normal business pressure is not duress."
+     },
+     {
+      "kind": "gap",
+      "text": "A patient gives his doctor a very large gift. Because the patient trusts the doctor, undue influence may be ___.",
+      "options": [
+       "presumed",
+       "impossible",
+       "illegal"
+      ],
+      "answer": 0,
+      "why": "In some relationships of trust, the court presumes undue influence."
+     },
+     {
+      "kind": "choice",
+      "q": "A bank wants to show that a wife agreed freely to guarantee her husband's loan. What evidence would help most?",
+      "options": [
+       "She received independent legal advice",
+       "She has been married for a long time"
+      ],
+      "answer": 0,
+      "why": "Independent advice shows that she understood the risks and made her own decision."
+     },
+     {
+      "kind": "choice",
+      "q": "A person signs a contract under duress. The threat ends, but he continues with the contract for years. His right to cancel it:",
+      "options": [
+       "may be lost",
+       "becomes stronger"
+      ],
+      "answer": 0,
+      "why": "Continuing with a contract can end the right to cancel it, as in Lesson 10."
+     },
+     {
+      "kind": "order",
+      "answer": "Normal business pressure is not duress."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What is the difference between strong negotiation and economic duress?",
+     "Why does the law presume undue influence in some relationships?",
+     "In the example about Mr and Mrs Ng, what should the bank do, and why?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "title": "Illegality and public policy",
+  "about": "Contracts that the courts will not enforce",
+  "about_ja": "裁判所が効力を認めない契約",
+  "slides": [
+   {
+    "type": "text",
+    "title": "Which contracts will the courts not enforce?",
+    "say": "The courts will not enforce a contract to do something illegal, or something that is harmful to society.",
+    "body": "Some contracts are illegal because a statute prohibits them. Others are against public policy, which means the interests of society as a whole. The chapter also covers promises not to compete with a business.",
+    "note": "Chapter 8, Section 12, Illegality and Public Policy."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words",
+    "items": [
+     {
+      "word": "illegal",
+      "ja": "違法な",
+      "def": "Against the law.",
+      "example": "A contract to sell stolen phones is **illegal**."
+     },
+     {
+      "word": "public policy",
+      "ja": "公序良俗、公の秩序",
+      "def": "The interests of society as a whole.",
+      "example": "A contract to hide a crime from the police is against **public policy**."
+     },
+     {
+      "word": "prohibit",
+      "ja": "禁止する",
+      "def": "To forbid something by law.",
+      "example": "Singapore law **prohibits** moneylending without a licence."
+     },
+     {
+      "word": "restraint of trade",
+      "ja": "取引制限、営業の制限",
+      "def": "A term that stops someone working or doing business, such as a non-compete clause.",
+      "example": "A contract said that a hairdresser could not work for another salon for one year after leaving. This is a **restraint of trade**."
+     },
+     {
+      "word": "covenant",
+      "ja": "（契約上の）約束、誓約",
+      "def": "A formal promise in a contract, often a promise not to do something.",
+      "example": "An engineer signed a **covenant** not to work for a competitor for six months."
+     },
+     {
+      "word": "sever / severance",
+      "ja": "（無効な部分を）切り離す／分離",
+      "def": "To remove the unenforceable part of a contract and keep the rest / the act of doing this.",
+      "example": "One clause in the employment contract was illegal. The court **severed** it, and the rest of the contract stayed in force."
+     },
+     {
+      "word": "blue pencil",
+      "ja": "ブルーペンシル・テスト（文言の削除だけを認める基準）",
+      "def": "A test for severance. The court may delete words, but it may not add or change them.",
+      "example": "A clause said, \"in Singapore or anywhere in Asia\". Using the **blue pencil** test, the court deleted \"or anywhere in Asia\"."
+     },
+     {
+      "word": "unjust enrichment",
+      "ja": "不当利得",
+      "def": "When someone receives a benefit that it is unfair for them to keep.",
+      "example": "A customer paid for the same order twice by mistake. Keeping the extra money would be **unjust enrichment**."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "No judicial enforcement is possible in so far as it requires reliance on the illegal contract.",
+      "The court will not help you if your claim depends on an illegal contract."
+     ],
+     [
+      "Restitution may be allowed where a party genuinely withdraws before the illegal purpose is carried out.",
+      "You may get your money back if you genuinely withdraw before the illegal act happens."
+     ],
+     [
+      "A restraint is valid only if it is reasonable in the interests of the parties and of the public.",
+      "A promise not to compete is valid only if it is fair to both sides and to the public."
+     ],
+     [
+      "The court will not rewrite the bargain the parties have made.",
+      "The court can delete words, but it will not add new ones."
+     ]
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Contracts that are against public policy",
+    "items": [
+     "A contract to commit a crime or fraud.",
+     "A contract to deceive the government, for example by hiding income from the tax office.",
+     "A contract that stops people from going to court. However, an agreement to use arbitration, which is a private way to settle a dispute, is allowed.",
+     "An agreement to pay for another person's court case in return for a share of the money they win. This is called champerty.",
+     "A contract that harms public safety."
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "The tuition teacher",
+    "items": [
+     "Priya teaches at a tuition centre. Her contract says, \"After you leave, you may not teach tuition anywhere in Singapore for 5 years.\"",
+     "Priya leaves and wants to open her own centre. Is the clause valid?",
+     "The area is too large and the time is too long. The clause is probably not **reasonable**, so it is void.",
+     "A smaller limit, such as \"within 1 km of the centre for 6 months\", is more likely to be reasonable.",
+     "The court can **sever** the clause. The rest of Priya's contract stays in force."
+    ]
+   },
+   {
+    "type": "text",
+    "title": "What has changed since 2006",
+    "items": [
+     "In 2018, the Court of Appeal set out a new step-by-step test for illegal contracts. It also explained when a person can get back money that they paid. (Ochroid Trading v Chua Siok Lui)",
+     "Since 2017, outside funders have been allowed to pay for some cases, such as international arbitration, in return for a share of the money. Other champerty agreements are still against public policy."
+    ],
+    "body": "The chapter explains the older rules on illegal contracts. Two things have changed."
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "public policy",
+      "the good of society"
+     ],
+     [
+      "restraint of trade",
+      "a term that limits competition"
+     ],
+     [
+      "sever",
+      "to remove the unenforceable part"
+     ],
+     [
+      "blue pencil",
+      "deleting words without adding new ones"
+     ],
+     [
+      "prohibit",
+      "to forbid"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "A contract to pay someone to damage a competitor's shop is:",
+      "options": [
+       "void",
+       "voidable",
+       "binding"
+      ],
+      "answer": 0,
+      "why": "A contract to commit a crime is void."
+     },
+     {
+      "kind": "choice",
+      "q": "A restraint of trade must be reasonable for:",
+      "options": [
+       "the parties only",
+       "the parties and the public"
+      ],
+      "answer": 1,
+      "why": "The court considers both the parties and the public."
+     },
+     {
+      "kind": "gap",
+      "text": "A clause is too wide. The court can delete some words, but it will not ___ the clause.",
+      "options": [
+       "rewrite",
+       "read",
+       "sign"
+      ],
+      "answer": 0,
+      "why": "This is the blue pencil test."
+     },
+     {
+      "kind": "choice",
+      "q": "An employee leaves a tuition centre. Which limit on her future work is more likely to be reasonable?",
+      "options": [
+       "No teaching anywhere in Singapore for 5 years",
+       "No teaching within 1 km of the centre for 6 months"
+      ],
+      "answer": 1,
+      "why": "A smaller area and a shorter time are more likely to be reasonable."
+     },
+     {
+      "kind": "choice",
+      "q": "Two companies agree to use arbitration, a private way to settle disputes, instead of going to court. This agreement is:",
+      "options": [
+       "void",
+       "allowed"
+      ],
+      "answer": 1,
+      "why": "Agreements to use arbitration are allowed."
+     },
+     {
+      "kind": "order",
+      "answer": "The court will not rewrite the contract."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "Why do you think the courts do not help people who make illegal contracts?",
+     "When is it fair to stop an employee from working for a competitor?",
+     "In the example about Priya, why is the clause probably void?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "title": "Remedies",
+  "about": "What a court can order after a breach of contract",
+  "about_ja": "契約違反があったときに、裁判所が命じること",
+  "slides": [
+   {
+    "type": "text",
+    "title": "What can a court order?",
+    "say": "When a contract is broken, the court can order a remedy. The usual remedy is damages, which means money to compensate for a loss.",
+    "body": "The court can also order someone to keep a promise, or to stop doing something. The judge decides whether to give these orders. There are also time limits for bringing a claim.",
+    "note": "Chapter 8, Section 13, Judicial Remedies."
+   },
+   {
+    "type": "vocab",
+    "title": "Key words: money",
+    "items": [
+     {
+      "word": "remedy",
+      "ja": "救済、救済手段",
+      "def": "What a court orders to put right a breach of contract.",
+      "example": "The usual **remedy** for a breach of contract is money."
+     },
+     {
+      "word": "damages",
+      "ja": "損害賠償金",
+      "def": "Money paid to compensate for a loss.",
+      "example": "A builder's mistake cost the owner S$5,000 to repair. The court ordered the builder to pay S$5,000 in **damages**."
+     },
+     {
+      "word": "liquidated damages",
+      "ja": "損害賠償額の予定、約定損害賠償金",
+      "def": "An amount fixed in the contract in advance, as a reasonable estimate of the loss.",
+      "example": "A building contract says that the builder must pay S$200 for each day of delay. If this is a reasonable estimate, it is **liquidated damages**."
+     },
+     {
+      "word": "penalty",
+      "ja": "違約罰、違約金",
+      "def": "An amount that is intended to punish, not to compensate. The court will not enforce it.",
+      "example": "A contract said that a supplier must pay S$50,000 for being one day late with a S$500 order. This was a **penalty**."
+     },
+     {
+      "word": "expectation loss",
+      "ja": "履行利益の損失（契約が守られていれば得られたはずの利益）",
+      "def": "What you would have had if the contract had been performed, such as lost profit.",
+      "example": "A shop would have made S$8,000 profit from goods that never arrived. This is its **expectation loss**."
+     },
+     {
+      "word": "reliance loss",
+      "ja": "信頼利益の損失（契約を信じて支払った費用）",
+      "def": "Money that you spent because you believed the contract would be performed.",
+      "example": "A couple printed invitations, and then the venue cancelled their booking. The printing cost is their **reliance loss**."
+     },
+     {
+      "word": "remote",
+      "ja": "（損害が）予見できない",
+      "def": "Too unusual for the parties to expect. The court will not order compensation for a remote loss.",
+      "example": "A late taxi made a passenger miss a secret million-dollar meeting. That loss is probably too **remote**."
+     },
+     {
+      "word": "mitigate",
+      "ja": "（損害を）軽減する",
+      "def": "To take reasonable steps to reduce your loss.",
+      "example": "A tenant left early. The landlord **mitigated** his loss by finding a new tenant quickly."
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title": "Key words: other orders",
+    "items": [
+     {
+      "word": "specific performance",
+      "ja": "特定履行",
+      "def": "A court order to do what you promised in the contract.",
+      "example": "The owner refused to complete the sale of a house. The court ordered **specific performance**, so he had to sell it."
+     },
+     {
+      "word": "injunction",
+      "ja": "差止命令",
+      "def": "A court order to stop doing something, or sometimes to undo something.",
+      "example": "A former employee was using the company's name for his own business. The court gave an **injunction** to stop him."
+     },
+     {
+      "word": "discretionary",
+      "ja": "裁判官の裁量による",
+      "def": "Decided by the judge. You do not have an automatic right to it.",
+      "example": "Specific performance is **discretionary**, so the judge may refuse to order it."
+     },
+     {
+      "word": "limitation period",
+      "ja": "出訴期限",
+      "def": "The time limit for starting a court case. For breach of contract, it is usually 6 years.",
+      "example": "She started her claim eight years after the breach. The **limitation period** had already passed."
+     },
+     {
+      "word": "laches",
+      "ja": "権利の行使を不当に遅らせること",
+      "def": "Waiting too long, without a good reason, before asking for an order such as an injunction.",
+      "example": "He knew about the problem for years before he asked for an injunction. The court refused because of **laches**."
+     },
+     {
+      "word": "clean hands",
+      "ja": "クリーンハンズ（救済を求める側も公正に行動していること）",
+      "def": "Behaving fairly yourself. A court may refuse special orders to someone who has not done this.",
+      "example": "The buyer had lied to the seller, so he did not come to court with **clean hands**. The judge refused his request."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Legal English, plain English",
+    "pairs": [
+     [
+      "Damages aim to put the aggrieved party, so far as money can, in the position he would have been in had the contract been performed.",
+      "Compensation should put the injured side in the position they would be in if the contract had been performed."
+     ],
+     [
+      "Losses which are too remote are not recoverable.",
+      "You cannot claim for very unusual losses that no one could expect."
+     ],
+     [
+      "The aggrieved party must take all reasonable steps to mitigate his loss.",
+      "You must take reasonable steps to reduce your loss."
+     ],
+     [
+      "Specific performance will not be ordered in respect of a contract of personal service.",
+      "A court will not force a person to work for another person."
+     ]
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Two types of remedy",
+    "columns": [
+     {
+      "label": "Common law: you have a right to it",
+      "items": [
+       "Damages",
+       "Payment of a fixed sum, such as an unpaid fee"
+      ]
+     },
+     {
+      "label": "Equity: the judge decides",
+      "items": [
+       "Specific performance",
+       "An injunction"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Mooncake boxes",
+    "items": [
+     "A bakery orders 500 mooncake boxes for the Mid-Autumn Festival. The supplier does not deliver them.",
+     "The bakery buys boxes from another company and pays S$1,000 more. It can claim this extra cost as **damages**.",
+     "By buying other boxes quickly, the bakery also **mitigated** its loss.",
+     "The bakery lost a large hotel order too, but it had never told the supplier about this order. This loss may be too **remote**.",
+     "If the contract had fixed the compensation in advance as a reasonable estimate, the bakery would claim that amount instead. This is called **liquidated damages**."
+    ]
+   },
+   {
+    "type": "text",
+    "title": "What has changed since 2006",
+    "items": [
+     "In 2020, the Court of Appeal confirmed that an amount fixed in a contract must be a genuine estimate of the loss. If it is not, it is a penalty. (Denka Advantech v Seraya Energy)",
+     "English courts changed their rule in 2015, but Singapore did not follow them.",
+     "The time limit for a contract claim is still 6 years (Limitation Act, s 6)."
+    ],
+    "body": "The main rules on remedies are the same. The courts have confirmed the rule on penalties."
+   },
+   {
+    "type": "match",
+    "title": "Words and meanings",
+    "pairs": [
+     [
+      "damages",
+      "money to compensate for a loss"
+     ],
+     [
+      "penalty",
+      "an amount intended to punish"
+     ],
+     [
+      "mitigate",
+      "to reduce a loss"
+     ],
+     [
+      "injunction",
+      "an order to stop"
+     ],
+     [
+      "laches",
+      "waiting too long to claim"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Quiz",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "What is the usual remedy for a breach of contract?",
+      "options": [
+       "Damages",
+       "Specific performance",
+       "Prison"
+      ],
+      "answer": 0,
+      "why": "Damages are money to compensate for a loss."
+     },
+     {
+      "kind": "choice",
+      "q": "A singer refuses to perform at a concert. Will the court order her to sing?",
+      "options": [
+       "Yes",
+       "No"
+      ],
+      "answer": 1,
+      "why": "The court will not order a person to carry out personal work."
+     },
+     {
+      "kind": "gap",
+      "text": "You must take reasonable steps to ___ your loss.",
+      "options": [
+       "mitigate",
+       "affirm",
+       "rectify"
+      ],
+      "answer": 0,
+      "why": "To mitigate a loss means to take reasonable steps to reduce it."
+     },
+     {
+      "kind": "choice",
+      "q": "A seller refuses to complete the sale of a house. The buyer still wants the house. Which order should the buyer ask for?",
+      "options": [
+       "Specific performance",
+       "Liquidated damages"
+      ],
+      "answer": 0,
+      "why": "Every house is different, so money may not be enough."
+     },
+     {
+      "kind": "choice",
+      "q": "How long do you usually have to start a court case for breach of contract?",
+      "options": [
+       "1 year",
+       "6 years",
+       "No limit"
+      ],
+      "answer": 1,
+      "why": "The limit is in the Limitation Act, s 6."
+     },
+     {
+      "kind": "order",
+      "answer": "Damages are the usual remedy."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Explain it in your own words",
+    "items": [
+     "What is the difference between liquidated damages and a penalty?",
+     "Why do you think a court will not force a person to work?",
+     "In the example about the mooncake boxes, which losses can the bakery claim?",
+     "Which lesson in this course was the most difficult for you? Why?"
+    ]
+   }
+  ]
+ }
+]

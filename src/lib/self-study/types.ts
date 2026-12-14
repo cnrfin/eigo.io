@@ -1,0 +1,38 @@
+/** Self-study courses: made from the lesson courses, for students to do on their own. */
+
+export type Word = { word: string; ja: string; def: string; example: string }
+export type Question =
+  | { kind: 'choice'; q: string; options: string[]; answer: number; why: string }
+  | { kind: 'gap'; text: string; options: string[]; answer: number; why: string }
+  | { kind: 'order'; answer: string }
+
+/** Text fields may hold **bold**. */
+export type Slide = { title: string; note?: string } & (
+  | { type: 'text'; say?: string; body?: string; items?: string[] }
+  | { type: 'vocab'; items: Word[] }
+  | { type: 'build'; pairs: [legal: string, plain: string][] }
+  | { type: 'columns'; columns: { label: string; items: string[] }[] }
+  | { type: 'reveal'; items: string[] }
+  | { type: 'match'; pairs: [string, string][] }
+  | { type: 'quiz'; questions: Question[] }
+  | { type: 'questions'; items: string[] }
+)
+/** `title` is the legal term, as in the chapter; `about` says what it means. */
+export type Lesson = { n: number; title: string; about: string; about_ja: string; slides: Slide[] }
+
+export type CourseInfo = {
+  slug: string
+  title: string
+  title_ja: string
+  description: string
+  description_ja: string
+}
+export type StudyCourse = CourseInfo & { lessons: Lesson[] }
+
+export const wordKey = (lesson: number, word: string) => `${lesson}:${word.trim().toLowerCase()}`
+
+export const ASK_MODES = ['question', 'synonyms', 'translate'] as const
+export type AskMode = (typeof ASK_MODES)[number]
+export const REGISTERS = ['casual', 'normal', 'formal'] as const
+export type Register = (typeof REGISTERS)[number]
+export const ASK_MAX = 500

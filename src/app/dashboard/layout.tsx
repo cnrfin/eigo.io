@@ -121,13 +121,13 @@ function TopBar() {
   )
 }
 
-// After signing in from a payment link (Google, Apple and LINE land here), go back to the link.
+// After signing in from a payment link or a self-study course (Google, Apple and LINE land here), go back to it.
 function PayReturn() {
   const { user, loading } = useAuth()
   useEffect(() => {
     if (loading || !user) return
     const path = takePayReturn()
-    if (path) window.location.replace(path)
+    if (path && path !== window.location.pathname) window.location.replace(path)
   }, [loading, user])
   return null
 }
