@@ -8,8 +8,9 @@ import type { Lesson, StudyCourse } from './types'
 import singaporeContractLaw from './singapore-contract-law.json'
 
 /**
- * The courses. They aren't listed anywhere on the site: a student opens one from
- * the link their teacher sends, /dashboard/courses/study/<slug>.
+ * The courses. A student sees one in their Courses tab, and can open it at
+ * /dashboard/courses/study/<slug>, only once an admin assigns it to them
+ * (course_assignments, set in the admin Permissions tab). Admins can open them all.
  *
  * `saveAs` is vocabulary_phrases.source_course_id. The lesson version of this
  * course already saves words under it, so a word saved in a lesson shows as
@@ -42,7 +43,13 @@ export async function studyAccess(request: NextRequest, slug: string): Promise<A
   if (user.isAnonymous) return deny(401, 'Sign in first')
   const course = COURSES.find((c) => c.slug === slug)
   if (!course) return deny(404, 'Course not found')
-  if (!isAdminTestUser(user) && !(await getUserPermissions(supabase, user.id)).courses_enabled) return deny(403, 'Courses are off for this account')
+  if (!isAdminTestUser(user)) {
+    if (!(await getUserPermissions(supabase, user.id)).courses_enabled) return deny(403, 'Courses are off for this account')
+    // not assigned looks the same as no such course
+    const { data } = await supabase.from('course_assignments').select('user_id')
+      .eq('user_id', user.id).eq('course_slug', course.slug).maybeSingle()
+    if (!data) return deny(404, 'Course not found')
+  }
   return { ok: true, user, supabase, course }
 }
 
@@ -53,4 +60,26 @@ export const wordItemId = (lesson: number, word: string) =>
 export const findWord = (course: StudyCourse, lesson: unknown, word: unknown) => {
   const slides = course.lessons.find((l) => l.n === lesson)?.slides ?? []
   return slides.flatMap((s) => (s.type === 'vocab' ? s.items : [])).find((w) => w.word === word)
+}
+
+/** Every course, for the admin's list of switches. */
+export const courseList = () => COURSES.map(({ slug, title, title_ja }) => ({ slug, title, title_ja }))
+
+/** The courses a student can see in their Courses tab, with how many lessons they have finished. */
+export async function coursesFor(supabase: SupabaseClient, user: JwtUser) {
+  const admin = isAdminTestUser(user)
+  if (user.isAnonymous) return []
+  if (!admin && !(await getUserPermissions(supabase, user.id)).courses_enabled) return []
+  const { data: rows } = await supabase.from('course_assignments').select('course_slug').eq('user_id', user.id)
+  const mine = new Set((rows ?? []).map((r) => r.course_slug as string))
+  const shown = COURSES.filter((c) => admin || mine.has(c.slug))
+  if (!shown.length) return []
+  const { data: done } = await supabase.from('course_progress').select('course_id, self_done_at, lesson_done_at')
+    .eq('user_id', user.id).in('course_id', shown.map((c) => c.saveAs))
+  return shown.map((c) => ({
+    slug: c.slug, title: c.title, title_ja: c.title_ja, description: c.description, description_ja: c.description_ja,
+    lessons: c.lessons.length,
+    done: (done ?? []).filter((d) => d.course_id === c.saveAs && (d.self_done_at || d.lesson_done_at)).length,
+    assigned: mine.has(c.slug),
+  }))
 }

@@ -1637,6 +1637,7 @@ function AdminContent() {
                           )}
                         </div>
                       </SquircleBox>
+                      <CourseAccessPanel key={selectedPermUserId} userId={selectedPermUserId} headers={headers} />
                       <CustomPlanPanel
                         userId={selectedPermUserId}
                         userName={selUser?.display_name || selUser?.email || 'This student'}
@@ -2130,5 +2131,68 @@ export default function Admin() {
     }>
       <AdminContent />
     </Suspense>
+  )
+}
+
+/** Self-study courses this student can see in their Courses tab. Each switch saves straight away. */
+function CourseAccessPanel({ userId, headers }: { userId: string; headers: () => Record<string, string> }) {
+  const [courses, setCourses] = useState<{ slug: string; title: string; assigned: boolean }[] | null>(null)
+  const [busy, setBusy] = useState<string | null>(null)
+  const [msg, setMsg] = useState('')
+  useEffect(() => {
+    fetch(`/api/admin/course-assignments?userId=${encodeURIComponent(userId)}`, { headers: headers() })
+      .then(async r => { const d = await r.json(); if (!r.ok) throw new Error(d.error); setCourses(d.courses) })
+      .catch(() => setMsg('Could not load courses'))
+  }, [userId, headers])
+
+  const toggle = async (slug: string, assigned: boolean) => {
+    setBusy(slug)
+    setMsg('')
+    const res = await fetch('/api/admin/course-assignments', {
+      method: 'PUT', headers: headers(), body: JSON.stringify({ userId, slug, assigned }),
+    }).catch(() => null)
+    if (res?.ok) {
+      setCourses(cs => cs && cs.map(c => (c.slug === slug ? { ...c, assigned } : c)))
+      setMsg('Saved ✓')
+      setTimeout(() => setMsg(''), 2000)
+    } else setMsg('Failed to save')
+    setBusy(null)
+  }
+
+  return (
+    <SquircleBox cornerRadius={14} className="p-6 space-y-4" style={{ background: 'var(--surface)' }}>
+      <div>
+        <p className="font-semibold" style={{ color: 'var(--text)' }}>Self-study courses</p>
+        <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
+          An assigned course appears in this student&rsquo;s Courses tab, and only they can open it. Switching it off keeps their progress and saved words. Changes save straight away.
+        </p>
+      </div>
+      {!courses ? (
+        <p className="text-sm" style={{ color: msg ? 'var(--danger)' : 'var(--text-muted)' }}>{msg || 'Loading...'}</p>
+      ) : (
+        <div className="space-y-3">
+          {courses.map(c => (
+            <div key={c.slug} className="flex items-center justify-between gap-4">
+              <p className="text-sm font-medium" style={{ color: 'var(--text)' }}>{c.title}</p>
+              <button
+                onClick={() => toggle(c.slug, !c.assigned)}
+                disabled={busy === c.slug}
+                role="switch"
+                aria-checked={c.assigned}
+                aria-label={c.title}
+                className="relative shrink-0 w-11 h-6 rounded-full transition-colors disabled:opacity-50"
+                style={{ background: c.assigned ? 'var(--accent)' : 'var(--surface-hover)' }}
+              >
+                <span
+                  className="absolute top-0.5 w-5 h-5 rounded-full bg-white transition-transform"
+                  style={{ left: 2, transform: c.assigned ? 'translateX(20px)' : 'translateX(0)' }}
+                />
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
+      {courses && msg && <p className="text-sm" style={{ color: msg.includes('✓') ? 'var(--success)' : 'var(--danger)' }}>{msg}</p>}
+    </SquircleBox>
   )
 }

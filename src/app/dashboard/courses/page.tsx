@@ -16,10 +16,17 @@ type Course = {
   published: boolean; levels: Level[]
 }
 
-// Pill tabs: All first, then alphabetical. Pronunciation is its own shelf;
-// everything else is an exam-prep course.
+// Self-study courses an admin has assigned to this student (src/lib/self-study)
+type StudyCourse = {
+  slug: string; title: string; title_ja: string; description: string; description_ja: string
+  lessons: number; done: number; assigned: boolean
+}
+
+// Pill tabs: All first, then the student's own courses (only when they have some),
+// then alphabetical. Pronunciation is its own shelf; the rest are exam-prep courses.
 const CATEGORIES = [
   { key: 'all', ja: 'すべて', en: 'All' },
+  { key: 'mine', ja: 'あなたのコース', en: 'Your courses' },
   { key: 'exams', ja: '試験対策', en: 'Exams' },
   { key: 'pronunciation', ja: '発音', en: 'Pronunciation' },
 ] as const
@@ -34,6 +41,7 @@ export default function CoursesPage() {
   const t = (ja: string, en: string) => (locale === 'ja' ? ja : en)
 
   const [courses, setCourses] = useState<Course[]>([])
+  const [study, setStudy] = useState<StudyCourse[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
   const [category, setCategory] = useState<CategoryKey>('all')
@@ -52,10 +60,17 @@ export default function CoursesPage() {
       .then(d => setCourses(d.courses ?? []))
       .catch(() => setError(t('コースを読み込めませんでした', 'Could not load courses')))
       .finally(() => setLoading(false))
+    // a failure here just leaves them out; the rest of the page still works
+    fetch('/api/self-study', { headers: { Authorization: `Bearer ${session.access_token}` } })
+      .then(r => (r.ok ? r.json() : { courses: [] }))
+      .then(d => setStudy(d.courses ?? []))
+      .catch(() => {})
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [session?.access_token])
 
-  const shown = category === 'all' ? courses : courses.filter(c => categoryOf(c) === category)
+  const shown = category === 'all' ? courses : category === 'mine' ? [] : courses.filter(c => categoryOf(c) === category)
+  const studyShown = category === 'all' || category === 'mine' ? study : []
+  const pills = CATEGORIES.filter(c => c.key !== 'mine' || study.length > 0)
 
   return (
     <div className="max-w-6xl mx-auto px-4 pt-12 pb-8">
@@ -63,7 +78,7 @@ export default function CoursesPage() {
 
       {/* category pills */}
       <div className="flex flex-wrap gap-2 mb-6">
-        {CATEGORIES.map(cat => {
+        {pills.map(cat => {
           const active = category === cat.key
           return (
             <button key={cat.key} onClick={() => setCategory(cat.key)}
@@ -84,10 +99,35 @@ export default function CoursesPage() {
         </div>
       ) : error ? (
         <p style={{ color: 'var(--danger)' }}>{error}</p>
-      ) : shown.length === 0 ? (
+      ) : shown.length + studyShown.length === 0 ? (
         <p style={{ color: 'var(--text-muted)' }}>{t('まだコースがありません。', 'No courses yet.')}</p>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {studyShown.map(c => (
+            <SquircleBox key={c.slug} cornerRadius={16}
+              className="p-5 flex flex-col gap-2.5 text-left cursor-pointer transition-all duration-[120ms] ease-out hover:scale-[1.02] active:scale-[0.98]"
+              style={{ background: 'var(--panel)', border: '1px solid var(--hairline)', boxShadow: 'var(--card-shadow)' }}
+              role="link" tabIndex={0}
+              onClick={() => router.push(`/dashboard/courses/study/${c.slug}`)}
+              onKeyDown={e => { if (e.key === 'Enter') router.push(`/dashboard/courses/study/${c.slug}`) }}>
+              <div className="flex items-center gap-2">
+                <p className="font-semibold flex-1 min-w-0 truncate" style={{ color: 'var(--text)' }}>
+                  {locale === 'ja' ? c.title_ja : c.title}
+                </p>
+                {!c.assigned && (
+                  <span className="text-xs shrink-0 px-2 py-0.5 rounded-full font-medium" style={{ background: 'var(--surface-hover)', color: 'var(--text-muted)' }}>
+                    {t('管理者のみ', 'Admin only')}
+                  </span>
+                )}
+              </div>
+              <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
+                {t(`${c.lessons}レッスン · 完了 ${c.done}`, `${c.lessons} lessons · ${c.done} completed`)}
+              </p>
+              <div className="h-1.5 rounded-full overflow-hidden" style={{ background: 'var(--card-inset)' }}>
+                <div className="h-full rounded-full transition-all grow-in" style={{ background: 'var(--accent)', width: `${Math.round((c.done / c.lessons) * 100)}%` }} />
+              </div>
+            </SquircleBox>
+          ))}
           {shown.map(c => {
             const lessons = c.levels.flatMap(l => l.lessons)
             const done = lessons.filter(l => l.progress?.status === 'completed').length
