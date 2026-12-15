@@ -82,23 +82,39 @@
    {
     "type": "build",
     "title": "Legal sentences in plain English",
-    "pairs": [
-     [
-      "The contract may be set aside.",
-      "The court can cancel the contract."
-     ],
-     [
-      "The party in breach is liable in damages.",
-      "The side that broke the contract must pay compensation for the loss."
-     ],
-     [
-      "A void contract and a voidable contract are different. The former has no legal effect, whereas the latter is valid until it is cancelled.",
-      "\"The former\" means the first thing mentioned: the void contract. \"The latter\" means the second: the voidable contract."
-     ],
-     [
-      "An exception clause may be subject to a test of reasonableness. Such a clause will not be enforced unless it is fair.",
-      "\"Such a clause\" means a clause of the kind just mentioned. The court will enforce it only if it is fair."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "The contract may be set aside."
+     },
+     {
+      "label": "Plain",
+      "text": "The court can cancel the contract."
+     },
+     {
+      "label": "Legal",
+      "text": "The party in breach is liable in damages."
+     },
+     {
+      "label": "Plain",
+      "text": "The side that broke the contract must pay compensation for the loss."
+     },
+     {
+      "label": "Legal",
+      "text": "A void contract and a voidable contract are different. The former has no legal effect, whereas the latter is valid until it is cancelled."
+     },
+     {
+      "label": "Plain",
+      "text": "\"The former\" means the first thing mentioned: the void contract. \"The latter\" means the second: the voidable contract."
+     },
+     {
+      "label": "Legal",
+      "text": "An exception clause may be subject to a test of reasonableness. Such a clause will not be enforced unless it is fair."
+     },
+     {
+      "label": "Plain",
+      "text": "\"Such a clause\" means a clause of the kind just mentioned. The court will enforce it only if it is fair."
+     }
     ]
    },
    {
@@ -331,23 +347,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "An offer must be distinguished from a mere invitation to treat.",
-      "An offer is different from an invitation to make offers."
-     ],
-     [
-      "A counter-offer operates as a rejection of the original offer.",
-      "If you reply with different terms, the original offer ends."
-     ],
-     [
-      "Silence does not ordinarily amount to acceptance.",
-      "Saying nothing is not usually acceptance."
-     ],
-     [
-      "Where acceptance by post is reasonable, it takes effect upon posting.",
-      "If it is reasonable to reply by letter, the acceptance is effective when the letter is posted, not when it arrives."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "An offer must be distinguished from a mere invitation to treat."
+     },
+     {
+      "label": "Plain",
+      "text": "An offer is different from an invitation to make offers."
+     },
+     {
+      "label": "Legal",
+      "text": "A counter-offer operates as a rejection of the original offer."
+     },
+     {
+      "label": "Plain",
+      "text": "If you reply with different terms, the original offer ends."
+     },
+     {
+      "label": "Legal",
+      "text": "Silence does not ordinarily amount to acceptance."
+     },
+     {
+      "label": "Plain",
+      "text": "Saying nothing is not usually acceptance."
+     },
+     {
+      "label": "Legal",
+      "text": "Where acceptance by post is reasonable, it takes effect upon posting."
+     },
+     {
+      "label": "Plain",
+      "text": "If it is reasonable to reply by letter, the acceptance is effective when the letter is posted, not when it arrives."
+     }
     ]
    },
    {
@@ -581,23 +613,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "Consideration must move from the promisee.",
-      "The person who wants to enforce the promise must be the one who gave something for it."
-     ],
-     [
-      "Past consideration is no consideration.",
-      "Something done before the promise was made is not valid consideration."
-     ],
-     [
-      "Consideration must be sufficient but need not be adequate.",
-      "It must have some value, but not a fair value."
-     ],
-     [
-      "The promisor may be estopped from resiling from his promise.",
-      "The person who made the promise may not be allowed to break it."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "Consideration must move from the promisee."
+     },
+     {
+      "label": "Plain",
+      "text": "The person who wants to enforce the promise must be the one who gave something for it."
+     },
+     {
+      "label": "Legal",
+      "text": "Past consideration is no consideration."
+     },
+     {
+      "label": "Plain",
+      "text": "Something done before the promise was made is not valid consideration."
+     },
+     {
+      "label": "Legal",
+      "text": "Consideration must be sufficient but need not be adequate."
+     },
+     {
+      "label": "Plain",
+      "text": "It must have some value, but not a fair value."
+     },
+     {
+      "label": "Legal",
+      "text": "The promisor may be estopped from resiling from his promise."
+     },
+     {
+      "label": "Plain",
+      "text": "The person who made the promise may not be allowed to break it."
+     }
     ]
    },
    {
@@ -821,19 +869,31 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "In commercial agreements, there is a presumption that the parties intend to be legally bound.",
-      "In business agreements, the court assumes that both sides want to be legally bound."
-     ],
-     [
-      "The presumption may be rebutted by express words to the contrary.",
-      "Clear words can show that they did not want to be legally bound."
-     ],
-     [
-      "Social and domestic arrangements are presumed not to be legally binding.",
-      "Agreements between family or friends are assumed not to be contracts."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "In commercial agreements, there is a presumption that the parties intend to be legally bound."
+     },
+     {
+      "label": "Plain",
+      "text": "In business agreements, the court assumes that both sides want to be legally bound."
+     },
+     {
+      "label": "Legal",
+      "text": "The presumption may be rebutted by express words to the contrary."
+     },
+     {
+      "label": "Plain",
+      "text": "Clear words can show that they did not want to be legally bound."
+     },
+     {
+      "label": "Legal",
+      "text": "Social and domestic arrangements are presumed not to be legally binding."
+     },
+     {
+      "label": "Plain",
+      "text": "Agreements between family or friends are assumed not to be contracts."
+     }
     ]
    },
    {
@@ -1090,23 +1150,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "The court will construe the contract objectively, having regard to the factual matrix.",
-      "The court asks what the words would mean to a reasonable person who knows the background."
-     ],
-     [
-      "Extrinsic evidence is generally inadmissible to add to, vary or contradict a written contract.",
-      "If the whole contract is in writing, other evidence usually cannot be used to change it."
-     ],
-     [
-      "Any ambiguity will be construed contra proferentem.",
-      "Unclear words are read against the side that wrote them."
-     ],
-     [
-      "Liability for death or personal injury resulting from negligence cannot be excluded.",
-      "A contract cannot remove responsibility for causing death or injury through carelessness."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "The court will construe the contract objectively, having regard to the factual matrix."
+     },
+     {
+      "label": "Plain",
+      "text": "The court asks what the words would mean to a reasonable person who knows the background."
+     },
+     {
+      "label": "Legal",
+      "text": "Extrinsic evidence is generally inadmissible to add to, vary or contradict a written contract."
+     },
+     {
+      "label": "Plain",
+      "text": "If the whole contract is in writing, other evidence usually cannot be used to change it."
+     },
+     {
+      "label": "Legal",
+      "text": "Any ambiguity will be construed contra proferentem."
+     },
+     {
+      "label": "Plain",
+      "text": "Unclear words are read against the side that wrote them."
+     },
+     {
+      "label": "Legal",
+      "text": "Liability for death or personal injury resulting from negligence cannot be excluded."
+     },
+     {
+      "label": "Plain",
+      "text": "A contract cannot remove responsibility for causing death or injury through carelessness."
+     }
     ]
    },
    {
@@ -1335,23 +1411,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "A minor is bound to pay a reasonable price for necessaries supplied to him.",
-      "A young person must pay a fair price for the things that they need."
-     ],
-     [
-      "A guarantee of a minor's obligation is not unenforceable merely because the minor's contract is.",
-      "If an adult guarantees a minor's debt, the adult may have to pay, even if the minor does not."
-     ],
-     [
-      "The court may require the minor to transfer any property acquired under the contract.",
-      "The court can make the young person give back what they received."
-     ],
-     [
-      "The contract is voidable if the other party knew of his incapacity.",
-      "The contract can be cancelled if the other side knew that the person could not understand it."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "A minor is bound to pay a reasonable price for necessaries supplied to him."
+     },
+     {
+      "label": "Plain",
+      "text": "A young person must pay a fair price for the things that they need."
+     },
+     {
+      "label": "Legal",
+      "text": "A guarantee of a minor's obligation is not unenforceable merely because the minor's contract is."
+     },
+     {
+      "label": "Plain",
+      "text": "If an adult guarantees a minor's debt, the adult may have to pay, even if the minor does not."
+     },
+     {
+      "label": "Legal",
+      "text": "The court may require the minor to transfer any property acquired under the contract."
+     },
+     {
+      "label": "Plain",
+      "text": "The court can make the young person give back what they received."
+     },
+     {
+      "label": "Legal",
+      "text": "The contract is voidable if the other party knew of his incapacity."
+     },
+     {
+      "label": "Plain",
+      "text": "The contract can be cancelled if the other side knew that the person could not understand it."
+     }
     ]
    },
    {
@@ -1554,25 +1646,41 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "A person who is not a party to a contract may enforce a term if the contract expressly provides that he may.",
-      "Someone outside the contract can enforce a term if the contract clearly says so."
-     ],
-     [
-      "He may also enforce a term which purports to confer a benefit on him.",
-      "They can also enforce a term if it is intended to benefit them."
-     ],
-     [
-      "This does not apply if, on a proper construction, it appears that the parties did not intend the term to be enforceable by him.",
-      "However, they cannot do this if the contract shows that the parties did not want them to enforce it."
-     ],
-     [
-      "The promisor may rely on any defence that would have been available against the promisee.",
-      "The person being sued can use the same defences against the third party as against the other side of the contract."
-     ]
-    ],
-    "note": "These sentences are about the Contracts (Rights of Third Parties) Act, s 2 and s 4."
+    "note": "These sentences are about the Contracts (Rights of Third Parties) Act, s 2 and s 4.",
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "A person who is not a party to a contract may enforce a term if the contract expressly provides that he may."
+     },
+     {
+      "label": "Plain",
+      "text": "Someone outside the contract can enforce a term if the contract clearly says so."
+     },
+     {
+      "label": "Legal",
+      "text": "He may also enforce a term which purports to confer a benefit on him."
+     },
+     {
+      "label": "Plain",
+      "text": "They can also enforce a term if it is intended to benefit them."
+     },
+     {
+      "label": "Legal",
+      "text": "This does not apply if, on a proper construction, it appears that the parties did not intend the term to be enforceable by him."
+     },
+     {
+      "label": "Plain",
+      "text": "However, they cannot do this if the contract shows that the parties did not want them to enforce it."
+     },
+     {
+      "label": "Legal",
+      "text": "The promisor may rely on any defence that would have been available against the promisee."
+     },
+     {
+      "label": "Plain",
+      "text": "The person being sued can use the same defences against the third party as against the other side of the contract."
+     }
+    ]
    },
    {
     "type": "reveal",
@@ -1808,23 +1916,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "A contract is frustrated where a supervening event renders performance impossible or radically different.",
-      "If an unexpected event makes the contract impossible or completely different, the contract ends automatically."
-     ],
-     [
-      "The innocent party may elect to treat the contract as discharged or to affirm it.",
-      "The side that did nothing wrong can choose to end the contract or to continue with it."
-     ],
-     [
-      "Where a party renounces the contract before performance is due, there is an anticipatory breach.",
-      "If one side says in advance that it will not perform the contract, that is already a breach."
-     ],
-     [
-      "Once the innocent party has affirmed the contract, the election is irrevocable.",
-      "After the innocent party chooses to continue with the contract, they cannot change their decision about that breach."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "A contract is frustrated where a supervening event renders performance impossible or radically different."
+     },
+     {
+      "label": "Plain",
+      "text": "If an unexpected event makes the contract impossible or completely different, the contract ends automatically."
+     },
+     {
+      "label": "Legal",
+      "text": "The innocent party may elect to treat the contract as discharged or to affirm it."
+     },
+     {
+      "label": "Plain",
+      "text": "The side that did nothing wrong can choose to end the contract or to continue with it."
+     },
+     {
+      "label": "Legal",
+      "text": "Where a party renounces the contract before performance is due, there is an anticipatory breach."
+     },
+     {
+      "label": "Plain",
+      "text": "If one side says in advance that it will not perform the contract, that is already a breach."
+     },
+     {
+      "label": "Legal",
+      "text": "Once the innocent party has affirmed the contract, the election is irrevocable."
+     },
+     {
+      "label": "Plain",
+      "text": "After the innocent party chooses to continue with the contract, they cannot change their decision about that breach."
+     }
     ]
    },
    {
@@ -2029,23 +2153,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "A contract may be void for common mistake where the subject matter had ceased to exist.",
-      "If neither side knows that the thing being sold no longer exists, there is no contract."
-     ],
-     [
-      "Where one party knows that the other is mistaken as to a term, the contract is void.",
-      "If one side makes a mistake about a term and the other side knows this, there is no contract."
-     ],
-     [
-      "Where parties contract face to face, each is presumed to intend to deal with the person present.",
-      "When people meet in person, the law assumes that they intend to deal with the person in front of them, even if that person lied about their name."
-     ],
-     [
-      "The court may rectify the document so that it reflects the parties' true agreement.",
-      "The court can correct the document so that it shows what the parties agreed."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "A contract may be void for common mistake where the subject matter had ceased to exist."
+     },
+     {
+      "label": "Plain",
+      "text": "If neither side knows that the thing being sold no longer exists, there is no contract."
+     },
+     {
+      "label": "Legal",
+      "text": "Where one party knows that the other is mistaken as to a term, the contract is void."
+     },
+     {
+      "label": "Plain",
+      "text": "If one side makes a mistake about a term and the other side knows this, there is no contract."
+     },
+     {
+      "label": "Legal",
+      "text": "Where parties contract face to face, each is presumed to intend to deal with the person present."
+     },
+     {
+      "label": "Plain",
+      "text": "When people meet in person, the law assumes that they intend to deal with the person in front of them, even if that person lied about their name."
+     },
+     {
+      "label": "Legal",
+      "text": "The court may rectify the document so that it reflects the parties' true agreement."
+     },
+     {
+      "label": "Plain",
+      "text": "The court can correct the document so that it shows what the parties agreed."
+     }
     ]
    },
    {
@@ -2261,23 +2401,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "A misrepresentation is a false statement of existing or past fact which induces the representee to contract.",
-      "A false statement of fact that persuades someone to make a contract."
-     ],
-     [
-      "Mere silence does not generally amount to a misrepresentation.",
-      "Usually, saying nothing is not a misrepresentation."
-     ],
-     [
-      "A half-truth may constitute a misrepresentation.",
-      "A statement can be a misrepresentation if it gives only part of the truth and misleads someone."
-     ],
-     [
-      "The right to rescind may be lost by affirmation, lapse of time, or the intervention of third party rights.",
-      "You may lose the right to cancel if you continue with the contract, if you wait too long, or if another person now has rights to the property."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "A misrepresentation is a false statement of existing or past fact which induces the representee to contract."
+     },
+     {
+      "label": "Plain",
+      "text": "A false statement of fact that persuades someone to make a contract."
+     },
+     {
+      "label": "Legal",
+      "text": "Mere silence does not generally amount to a misrepresentation."
+     },
+     {
+      "label": "Plain",
+      "text": "Usually, saying nothing is not a misrepresentation."
+     },
+     {
+      "label": "Legal",
+      "text": "A half-truth may constitute a misrepresentation."
+     },
+     {
+      "label": "Plain",
+      "text": "A statement can be a misrepresentation if it gives only part of the truth and misleads someone."
+     },
+     {
+      "label": "Legal",
+      "text": "The right to rescind may be lost by affirmation, lapse of time, or the intervention of third party rights."
+     },
+     {
+      "label": "Plain",
+      "text": "You may lose the right to cancel if you continue with the contract, if you wait too long, or if another person now has rights to the property."
+     }
     ]
    },
    {
@@ -2524,23 +2680,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "A contract procured by duress is voidable at the instance of the victim.",
-      "A person who was forced by threats can choose to cancel the contract."
-     ],
-     [
-      "A measure of commercial pressure is inherent in every transaction.",
-      "Some business pressure is part of every transaction. Normal pressure is not duress."
-     ],
-     [
-      "The burden shifts to the defendant to prove that no undue influence was exercised.",
-      "The person accused of undue influence must now prove that they did not use it."
-     ],
-     [
-      "It will generally suffice to show that the weaker party had the opportunity to obtain independent advice.",
-      "It is usually enough to show that the weaker person had the chance to get advice from their own lawyer."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "A contract procured by duress is voidable at the instance of the victim."
+     },
+     {
+      "label": "Plain",
+      "text": "A person who was forced by threats can choose to cancel the contract."
+     },
+     {
+      "label": "Legal",
+      "text": "A measure of commercial pressure is inherent in every transaction."
+     },
+     {
+      "label": "Plain",
+      "text": "Some business pressure is part of every transaction. Normal pressure is not duress."
+     },
+     {
+      "label": "Legal",
+      "text": "The burden shifts to the defendant to prove that no undue influence was exercised."
+     },
+     {
+      "label": "Plain",
+      "text": "The person accused of undue influence must now prove that they did not use it."
+     },
+     {
+      "label": "Legal",
+      "text": "It will generally suffice to show that the weaker party had the opportunity to obtain independent advice."
+     },
+     {
+      "label": "Plain",
+      "text": "It is usually enough to show that the weaker person had the chance to get advice from their own lawyer."
+     }
     ]
    },
    {
@@ -2752,23 +2924,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "No judicial enforcement is possible in so far as it requires reliance on the illegal contract.",
-      "The court will not help you if your claim depends on an illegal contract."
-     ],
-     [
-      "Restitution may be allowed where a party genuinely withdraws before the illegal purpose is carried out.",
-      "You may get your money back if you genuinely withdraw before the illegal act happens."
-     ],
-     [
-      "A restraint is valid only if it is reasonable in the interests of the parties and of the public.",
-      "A promise not to compete is valid only if it is fair to both sides and to the public."
-     ],
-     [
-      "The court will not rewrite the bargain the parties have made.",
-      "The court can delete words, but it will not add new ones."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "No judicial enforcement is possible in so far as it requires reliance on the illegal contract."
+     },
+     {
+      "label": "Plain",
+      "text": "The court will not help you if your claim depends on an illegal contract."
+     },
+     {
+      "label": "Legal",
+      "text": "Restitution may be allowed where a party genuinely withdraws before the illegal purpose is carried out."
+     },
+     {
+      "label": "Plain",
+      "text": "You may get your money back if you genuinely withdraw before the illegal act happens."
+     },
+     {
+      "label": "Legal",
+      "text": "A restraint is valid only if it is reasonable in the interests of the parties and of the public."
+     },
+     {
+      "label": "Plain",
+      "text": "A promise not to compete is valid only if it is fair to both sides and to the public."
+     },
+     {
+      "label": "Legal",
+      "text": "The court will not rewrite the bargain the parties have made."
+     },
+     {
+      "label": "Plain",
+      "text": "The court can delete words, but it will not add new ones."
+     }
     ]
    },
    {
@@ -3013,23 +3201,39 @@
    {
     "type": "build",
     "title": "Legal English, plain English",
-    "pairs": [
-     [
-      "Damages aim to put the aggrieved party, so far as money can, in the position he would have been in had the contract been performed.",
-      "Compensation should put the injured side in the position they would be in if the contract had been performed."
-     ],
-     [
-      "Losses which are too remote are not recoverable.",
-      "You cannot claim for very unusual losses that no one could expect."
-     ],
-     [
-      "The aggrieved party must take all reasonable steps to mitigate his loss.",
-      "You must take reasonable steps to reduce your loss."
-     ],
-     [
-      "Specific performance will not be ordered in respect of a contract of personal service.",
-      "A court will not force a person to work for another person."
-     ]
+    "steps": [
+     {
+      "label": "Legal",
+      "text": "Damages aim to put the aggrieved party, so far as money can, in the position he would have been in had the contract been performed."
+     },
+     {
+      "label": "Plain",
+      "text": "Compensation should put the injured side in the position they would be in if the contract had been performed."
+     },
+     {
+      "label": "Legal",
+      "text": "Losses which are too remote are not recoverable."
+     },
+     {
+      "label": "Plain",
+      "text": "You cannot claim for very unusual losses that no one could expect."
+     },
+     {
+      "label": "Legal",
+      "text": "The aggrieved party must take all reasonable steps to mitigate his loss."
+     },
+     {
+      "label": "Plain",
+      "text": "You must take reasonable steps to reduce your loss."
+     },
+     {
+      "label": "Legal",
+      "text": "Specific performance will not be ordered in respect of a contract of personal service."
+     },
+     {
+      "label": "Plain",
+      "text": "A court will not force a person to work for another person."
+     }
     ]
    },
    {

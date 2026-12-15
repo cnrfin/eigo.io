@@ -1,0 +1,3376 @@
+[
+ {
+  "n": 1,
+  "title": "Longer answers",
+  "about": "Answer, give a reason, then an example",
+  "about_ja": "答え、理由、例の順に話す",
+  "slides": [
+   {
+    "type": "questions",
+    "title": "Where you live",
+    "items": [
+     "Where do you live?",
+     "What do you like about your area?",
+     "Do you prefer the city or the countryside?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "A short answer and a longer answer",
+    "q": "What's your favourite season?",
+    "pairs": [
+     {
+      "label": "Short",
+      "text": "I like autumn. It is very nice."
+     },
+     {
+      "label": "Longer",
+      "text": "I love autumn, because the weather is cool and comfortable. For example, last November I went to see the autumn leaves in the mountains."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Three steps to a longer answer",
+    "steps": [
+     {
+      "label": "Answer",
+      "text": "I love autumn,"
+     },
+     {
+      "label": "Why",
+      "text": "**because** the weather is cool and comfortable."
+     },
+     {
+      "label": "Example",
+      "text": "**For example,** last November I went to see the autumn leaves in the mountains."
+     }
+    ],
+    "note": "What's your favourite season?"
+   },
+   {
+    "type": "columns",
+    "title": "Other ways to say it",
+    "columns": [
+     {
+      "label": "Why",
+      "items": [
+       "because…",
+       "mainly because…",
+       "The main reason is…"
+      ]
+     },
+     {
+      "label": "Example",
+      "items": [
+       "For example,…",
+       "For instance,…",
+       "Last year, I…"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Words for your area",
+    "note": "How would you describe where you live?",
+    "key": "vocab"
+   },
+   {
+    "type": "questions",
+    "title": "Your turn",
+    "note": "Answer, why, example.",
+    "items": [
+     "What food is your area famous for?",
+     "What would you show a visitor in your area?",
+     "Do you enjoy meeting new people?",
+     "Do you like travelling?"
+    ],
+    "spare": [
+     "What's the weather like where you live?",
+     "How has your area changed?",
+     "Would you like to live somewhere else?"
+    ]
+   },
+   {
+    "type": "text",
+    "title": "If you can't find a word",
+    "say": "Last weekend I went to… **I forget the word, but** it's a place where you can ride a roller coaster. (amusement park)",
+    "items": [
+     "I forget the word, but…",
+     "I forget the word, but it's a kind of machine which sells beverages.",
+     "I forget the word, but it's a place where there is a lot of water and grass and rice is grown there.",
+     "I forget the word, but it's a machine which can make boiled rice."
+    ],
+    "note": "Describe each one without saying the word: a rice field, a rice cooker, a vending machine."
+   },
+   {
+    "type": "questions",
+    "title": "Review Practise",
+    "note": "Answer, why, example.",
+    "items": [
+     "Where do you live?",
+     "What do you like about your area?",
+     "Do you prefer the city or the countryside?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Connecting ideas",
+  "about": "Joining short sentences when you talk about your home",
+  "about_ja": "自宅について、短い文をつなげて話す",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Which answer is better?",
+      "options": [
+       "I like my area.",
+       "I like my area because it's quiet and green."
+      ],
+      "answer": 1,
+      "why": "It gives a reason."
+     },
+     {
+      "kind": "gap",
+      "text": "I love spring ___ the cherry blossoms are beautiful.",
+      "options": [
+       "because",
+       "but",
+       "so"
+      ],
+      "answer": 0,
+      "why": "We give a reason."
+     },
+     {
+      "kind": "gap",
+      "text": "There's a lot to do here. ___, you can go hiking.",
+      "options": [
+       "For example",
+       "However",
+       "In the end"
+      ],
+      "answer": 0,
+      "why": "We give an example."
+     },
+     {
+      "kind": "choice",
+      "q": "You can't remember the word \"rice cooker\". What can you say?",
+      "options": [
+       "It's something you use to cook rice.",
+       "It's a place where you cook rice.",
+       "It's a kind of rice."
+      ],
+      "answer": 0,
+      "why": "Use \"something you use to\" for a thing."
+     },
+     {
+      "kind": "gap",
+      "text": "I'm not sure of the word, but it's a place ___ you can relax in hot water.",
+      "options": [
+       "where",
+       "what",
+       "who"
+      ],
+      "answer": 0,
+      "why": "Use \"where\" for a place."
+     },
+     {
+      "kind": "order",
+      "answer": "The main reason is the clean air."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Your home",
+    "items": [
+     "Do you live in a house or a flat?",
+     "What's your favourite room?",
+     "Do you like having visitors?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "Short sentences and joined sentences",
+    "q": "Do you live in a house or a flat?",
+    "pairs": [
+     {
+      "label": "Short",
+      "text": "I live in a house. It's quite old. It's very comfortable. I like it."
+     },
+     {
+      "label": "Joined",
+      "text": "I live in a house. It's quite old, **but** it's very comfortable, **so** I really like it."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Joining ideas",
+    "steps": [
+     {
+      "label": "Answer",
+      "text": "My favourite room is the kitchen,"
+     },
+     {
+      "label": "Reason",
+      "text": "**because** it's big and bright."
+     },
+     {
+      "label": "Result",
+      "text": "**So** I spend most of my time there."
+     },
+     {
+      "label": "Contrast",
+      "text": "It's a bit cold in winter, **but** I don't mind."
+     }
+    ],
+    "note": "What's your favourite room?"
+   },
+   {
+    "type": "match",
+    "title": "What they do",
+    "pairs": [
+     [
+      "and",
+      "adds an idea"
+     ],
+     [
+      "but",
+      "shows a contrast"
+     ],
+     [
+      "so",
+      "shows a result"
+     ],
+     [
+      "because",
+      "gives a reason"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "title": "Although, when, while",
+    "say": "**Although** my house is quite old, it's really warm in winter.",
+    "items": [
+     "Although it's small, …",
+     "When guests arrive, …",
+     "While I'm cooking, …"
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Joining words",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "My house is old, ___ it's very comfortable.",
+      "options": [
+       "but",
+       "so",
+       "because"
+      ],
+      "answer": 0,
+      "why": "The second idea is a contrast."
+     },
+     {
+      "kind": "gap",
+      "text": "I love the garden ___ it's full of flowers in spring.",
+      "options": [
+       "because",
+       "but",
+       "although"
+      ],
+      "answer": 0,
+      "why": "We give a reason."
+     },
+     {
+      "kind": "gap",
+      "text": "It's far from the station, ___ I usually drive.",
+      "options": [
+       "so",
+       "although",
+       "because"
+      ],
+      "answer": 0,
+      "why": "Driving is the result."
+     },
+     {
+      "kind": "gap",
+      "text": "___ my flat is small, it has a lovely view.",
+      "options": [
+       "Although",
+       "Because",
+       "When"
+      ],
+      "answer": 0,
+      "why": "\"Small\" and \"a lovely view\" are a contrast."
+     },
+     {
+      "kind": "gap",
+      "text": "I listen to the radio ___ I'm cooking.",
+      "options": [
+       "while",
+       "so",
+       "but"
+      ],
+      "answer": 0,
+      "why": "Both things happen at the same time."
+     },
+     {
+      "kind": "order",
+      "answer": "When guests come, I cook for them."
+     }
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Your home for a guest",
+    "key": "home",
+    "labels": [
+     "Good things",
+     "Things to explain"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Your turn",
+    "note": "Join your ideas.",
+    "items": [
+     "What's your neighbourhood like?",
+     "Is there anything you'd like to change about your home?",
+     "What can you see from your window?",
+     "What kind of home would you like in the future?"
+    ],
+    "spare": [
+     "Who do you live with?",
+     "Do you plan to live there for a long time?",
+     "Is it easy to find a home in your area?"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Your home, again",
+    "note": "Join your ideas.",
+    "items": [
+     "Do you live in a house or a flat?",
+     "What's your favourite room?",
+     "Do you like having visitors?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Giving opinions",
+  "about": "Saying what you think about food, with a reason",
+  "about_ja": "食べ物について、理由をつけて意見を言う",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Which answer is better?",
+      "options": [
+       "I have a garden. It's small. I like it.",
+       "I have a small garden, and I really like it."
+      ],
+      "answer": 1,
+      "why": "The ideas are joined."
+     },
+     {
+      "kind": "gap",
+      "text": "Our garden is lovely, ___ it's a lot of work.",
+      "options": [
+       "but",
+       "so",
+       "because"
+      ],
+      "answer": 0,
+      "why": "The second idea is a contrast."
+     },
+     {
+      "kind": "gap",
+      "text": "The station is close, ___ it's easy for guests.",
+      "options": [
+       "so",
+       "but",
+       "although"
+      ],
+      "answer": 0,
+      "why": "Easy for guests is the result."
+     },
+     {
+      "kind": "gap",
+      "text": "___ it's an old house, it has a new kitchen.",
+      "options": [
+       "Although",
+       "Because",
+       "When"
+      ],
+      "answer": 0,
+      "why": "\"Old\" and \"new\" are a contrast."
+     },
+     {
+      "kind": "choice",
+      "q": "Which word gives a reason?",
+      "options": [
+       "so",
+       "because",
+       "but"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "order",
+      "answer": "I often listen to music while I cook."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Food",
+    "items": [
+     "What's your favourite food?",
+     "Do you prefer eating at home or eating out?",
+     "Is there any food you didn't like as a child?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "A short opinion and a full opinion",
+    "q": "Do you prefer eating at home or eating out?",
+    "pairs": [
+     {
+      "label": "Short",
+      "text": "At home, I think."
+     },
+     {
+      "label": "Full",
+      "text": "**Personally,** I prefer eating at home. **One of the main reasons is** that I can cook what I like. **That's why** I don't eat out much."
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Opinion phrases",
+    "items": [
+     "I think…",
+     "Personally,…",
+     "I'd say…",
+     "One of the main reasons is…",
+     "That's why…"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Your turn",
+    "note": "Give your opinion and a reason.",
+    "items": [
+     "Do you like cooking?",
+     "What's a popular dish in your area?",
+     "What foreign food do you like?",
+     "Is it important to eat healthy food?"
+    ],
+    "spare": [
+     "What do you usually eat for lunch?",
+     "Do you like trying new food?",
+     "Do you eat a lot of fruit?"
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Describing food",
+    "pairs": [
+     [
+      "tempura",
+      "light and crispy"
+     ],
+     [
+      "mochi",
+      "soft and chewy"
+     ],
+     [
+      "Japanese curry",
+      "rich and a bit spicy"
+     ],
+     [
+      "sashimi",
+      "fresh and raw"
+     ],
+     [
+      "matcha",
+      "green and a bit bitter"
+     ]
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Food from your area",
+    "key": "food",
+    "labels": [
+     "Dish",
+     "How to describe it"
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Recommending food",
+    "steps": [
+     {
+      "label": "Recommend",
+      "text": "**I'd really recommend** the soba in our area,"
+     },
+     {
+      "label": "Reason",
+      "text": "because it's made by hand, so it's really fresh."
+     },
+     {
+      "label": "Describe",
+      "text": "It's light and a bit chewy."
+     },
+     {
+      "label": "Advice",
+      "text": "**You should try** it cold in summer."
+     }
+    ],
+    "note": "What food would you recommend to a visitor?"
+   },
+   {
+    "type": "questions",
+    "title": "A guest asks",
+    "note": "Answer as the host.",
+    "items": [
+     "What local food should I try?",
+     "Can you recommend somewhere for dinner?",
+     "Is Japanese food very salty?",
+     "What's your favourite thing to cook for guests?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Then and next",
+  "about": "Trips you have taken, and trips you plan to take",
+  "about_ja": "これまでの旅行と、これからの予定を話す",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Which one gives your opinion?",
+      "options": [
+       "Personally, I prefer eating at home.",
+       "Last year, I ate at home a lot.",
+       "For example, I eat at home."
+      ],
+      "answer": 0,
+      "why": "\"Personally\" shows it's your opinion."
+     },
+     {
+      "kind": "gap",
+      "text": "One of the main ___ is that it's cheaper.",
+      "options": [
+       "reasons",
+       "reason",
+       "reasoning"
+      ],
+      "answer": 0,
+      "why": "After \"one of the\", use a plural."
+     },
+     {
+      "kind": "gap",
+      "text": "It's cheap and healthy. ___ I eat at home most days.",
+      "options": [
+       "That's why",
+       "Although",
+       "But"
+      ],
+      "answer": 0,
+      "why": "Eating at home is the result."
+     },
+     {
+      "kind": "choice",
+      "q": "How would you describe tempura?",
+      "options": [
+       "light and crispy",
+       "soft and chewy",
+       "fresh and raw"
+      ],
+      "answer": 0
+     },
+     {
+      "kind": "gap",
+      "text": "You should ___ the soba here.",
+      "options": [
+       "try",
+       "to try",
+       "trying"
+      ],
+      "answer": 0,
+      "why": "We say \"You should try\"."
+     },
+     {
+      "kind": "order",
+      "answer": "I'd really recommend the local soba."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Travel",
+    "items": [
+     "Do you like travelling?",
+     "Where did you go on your last holiday?",
+     "Where would you like to go next?"
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Past, experience, plans",
+    "columns": [
+     {
+      "label": "Past",
+      "items": [
+       "I **went** to Okinawa last year.",
+       "We **stayed** in a small hotel by the sea.",
+       "I **tried** snorkelling for the first time."
+      ]
+     },
+     {
+      "label": "Experience",
+      "items": [
+       "**I've been** to Korea twice.",
+       "**I've never been** skiing.",
+       "**Have you ever** been to Hokkaido?"
+      ]
+     },
+     {
+      "label": "Plans",
+      "items": [
+       "**I'm going to** visit Kyoto next spring.",
+       "**I'd love to** go to Italy one day."
+      ]
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Questions and answers",
+    "pairs": [
+     [
+      "Have you ever been to Hokkaido?",
+      "Yes, I've been twice."
+     ],
+     [
+      "When did you go?",
+      "Two years ago."
+     ],
+     [
+      "Where did you stay?",
+      "In a small guesthouse."
+     ],
+     [
+      "How was the food?",
+      "Delicious, especially the seafood."
+     ],
+     [
+      "Where would you like to go?",
+      "I'd love to see Okinawa."
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Talking about trips",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "I ___ to Kyoto last spring.",
+      "options": [
+       "went",
+       "have been",
+       "am going"
+      ],
+      "answer": 0,
+      "why": "\"Last spring\" is finished."
+     },
+     {
+      "kind": "gap",
+      "text": "I've never ___ to Okinawa.",
+      "options": [
+       "been",
+       "went",
+       "go"
+      ],
+      "answer": 0,
+      "why": "We say \"I've never been\"."
+     },
+     {
+      "kind": "gap",
+      "text": "___ my sister in Osaka next spring.",
+      "options": [
+       "I'm going to visit",
+       "I visited",
+       "I've visited"
+      ],
+      "answer": 0,
+      "why": "\"Next spring\" is a plan."
+     },
+     {
+      "kind": "gap",
+      "text": "___ you ever been to Hokkaido?",
+      "options": [
+       "Have",
+       "Did",
+       "Are"
+      ],
+      "answer": 0,
+      "why": "We say \"Have you ever been…?\""
+     },
+     {
+      "kind": "gap",
+      "text": "We ___ in a lovely old guesthouse two years ago.",
+      "options": [
+       "stayed",
+       "have stayed",
+       "are staying"
+      ],
+      "answer": 0,
+      "why": "\"Two years ago\" is finished."
+     },
+     {
+      "kind": "order",
+      "answer": "I'd love to see the northern lights one day."
+     }
+    ]
+   },
+   {
+    "type": "rapid",
+    "title": "Have you ever…?",
+    "seconds": 20,
+    "items": [
+     "Have you ever been abroad?",
+     "Have you ever travelled alone?",
+     "Have you ever stayed in a guesthouse?",
+     "Have you ever got lost on holiday?",
+     "Have you ever been camping?",
+     "Have you ever been on a long train journey?",
+     "Have you ever missed a train or a flight?",
+     "Have you ever been to a famous festival?"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Your turn",
+    "note": "Past, experience, plans.",
+    "items": [
+     "Do you prefer travelling alone or with others?",
+     "What's the best trip you've ever had?",
+     "How do you usually get around on holiday?",
+     "Is there a place you'd love to visit one day?"
+    ],
+    "spare": [
+     "Do you like planning trips?",
+     "Do you prefer holidays in Japan or abroad?",
+     "What do you usually take with you on holiday?"
+    ]
+   },
+   {
+    "type": "letter",
+    "title": "A letter to a friend",
+    "task": [
+     "You've just come back from a holiday.",
+     "Write a letter to your friend Emma."
+    ],
+    "bullets": [
+     "say where you went",
+     "describe what you did",
+     "invite her to come and visit you"
+    ],
+    "start": "Dear Emma,",
+    "key": "trip",
+    "words": 100
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "title": "Telling a story",
+  "about": "Describing a place for one to two minutes",
+  "about_ja": "ある場所について1〜2分間話す",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "I ___ to Hokkaido two years ago.",
+      "options": [
+       "went",
+       "have been",
+       "am going"
+      ],
+      "answer": 0,
+      "why": "\"Two years ago\" is finished."
+     },
+     {
+      "kind": "gap",
+      "text": "I've never ___ abroad alone.",
+      "options": [
+       "travelled",
+       "travel",
+       "travelling"
+      ],
+      "answer": 0,
+      "why": "We say \"I've never travelled\"."
+     },
+     {
+      "kind": "choice",
+      "q": "Which question asks about your whole life?",
+      "options": [
+       "Have you ever been to Kyoto?",
+       "Did you go to Kyoto last week?",
+       "Are you going to Kyoto?"
+      ],
+      "answer": 0,
+      "why": "\"Have you ever\" means at any time."
+     },
+     {
+      "kind": "gap",
+      "text": "I'd love ___ Iceland one day.",
+      "options": [
+       "to see",
+       "seeing",
+       "saw"
+      ],
+      "answer": 0,
+      "why": "We say \"I'd love to…\"."
+     },
+     {
+      "kind": "choice",
+      "q": "Which one answers \"Where did you stay?\"",
+      "options": [
+       "In a small guesthouse.",
+       "Yes, twice.",
+       "Next spring."
+      ],
+      "answer": 0
+     },
+     {
+      "kind": "order",
+      "answer": "I've been to Okinawa three times."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Places near you",
+    "items": [
+     "Is there a park or a beach near your home?",
+     "Do you like spending time outdoors?",
+     "Where do you go when you want to relax?"
+    ]
+   },
+   {
+    "type": "text",
+    "title": "IELTS Speaking Part 2",
+    "items": [
+     "You get a card with a topic.",
+     "You have 1 minute to make notes.",
+     "Then you talk for 1 to 2 minutes."
+    ]
+   },
+   {
+    "type": "build",
+    "title": "A plan in five parts",
+    "steps": [
+     {
+      "label": "Where",
+      "text": "I'd like to talk about a small waterfall about twenty minutes from my house."
+     },
+     {
+      "label": "When",
+      "text": "I first went there as a child, and I went again last summer."
+     },
+     {
+      "label": "Describe",
+      "text": "**It's the kind of place where** you can only hear the water and the birds."
+     },
+     {
+      "label": "A moment",
+      "text": "**First** we had a picnic, and **then** we put our feet in the cold water."
+     },
+     {
+      "label": "Why",
+      "text": "**What I like most is** how peaceful it is, so I'd love to take guests there one day."
+     }
+    ],
+    "note": "Describe a beautiful place near your home."
+   },
+   {
+    "type": "columns",
+    "title": "Phrases for Part 2",
+    "columns": [
+     {
+      "label": "Order",
+      "items": [
+       "First,…",
+       "Then…",
+       "After that,…",
+       "In the end,…"
+      ]
+     },
+     {
+      "label": "Describe",
+      "items": [
+       "It's the kind of place where…",
+       "What I like most is…",
+       "You can hear…",
+       "You can see…"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Your beautiful place",
+    "note": "Keywords only, not sentences.",
+    "key": "place"
+   },
+   {
+    "type": "cuecard",
+    "title": "Part 2",
+    "card": {
+     "prompt": "Describe a beautiful place you have visited near your home.",
+     "bullets": [
+      "where it is",
+      "when you went there",
+      "what you did there"
+     ],
+     "last": "and explain why you think it is beautiful."
+    },
+    "prep": 60,
+    "speak": 120
+   },
+   {
+    "type": "cuecard",
+    "title": "Another card",
+    "card": {
+     "prompt": "Describe a place in your area you would recommend to tourists.",
+     "bullets": [
+      "what the place is",
+      "where it is",
+      "what visitors can do there"
+     ],
+     "last": "and explain why you would recommend it."
+    },
+    "prep": 60,
+    "speak": 120
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "title": "Discussing ideas",
+  "about": "Talking about tourism and the countryside in general",
+  "about_ja": "観光と地方について、一般論として話す",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "In Part 2, how long do you have to make notes?",
+      "options": [
+       "1 minute",
+       "2 minutes",
+       "5 minutes"
+      ],
+      "answer": 0
+     },
+     {
+      "kind": "choice",
+      "q": "What's the last part of your plan?",
+      "options": [
+       "Why it matters to you",
+       "When you went",
+       "Where it is"
+      ],
+      "answer": 0,
+      "why": "End by saying why it's special."
+     },
+     {
+      "kind": "gap",
+      "text": "It's the kind of place ___ you can relax.",
+      "options": [
+       "where",
+       "what",
+       "which"
+      ],
+      "answer": 0,
+      "why": "Use \"where\" for a place."
+     },
+     {
+      "kind": "gap",
+      "text": "___, we had lunch. Then we walked to the waterfall.",
+      "options": [
+       "First",
+       "In the end",
+       "Finally"
+      ],
+      "answer": 0,
+      "why": "Lunch comes before the walk."
+     },
+     {
+      "kind": "gap",
+      "text": "You can ___ the birds in the morning.",
+      "options": [
+       "hear",
+       "listen",
+       "sound"
+      ],
+      "answer": 0,
+      "why": "We say \"You can hear…\"."
+     },
+     {
+      "kind": "order",
+      "answer": "What I like most is the view."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Your town",
+    "items": [
+     "Do you like your home town?",
+     "Do many tourists visit your area?",
+     "Have you ever stayed in a guesthouse?"
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Part 1 and Part 3",
+    "note": "Part 3 is about people in general, not just you.",
+    "columns": [
+     {
+      "label": "Part 1",
+      "items": [
+       "Do you like your home town?",
+       "Have you ever stayed in a guesthouse?"
+      ]
+     },
+     {
+      "label": "Part 3",
+      "items": [
+       "Why do young people move to cities?",
+       "Why do some tourists prefer guesthouses to hotels?"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "About you and in general",
+    "q": "Why do young people move to cities?",
+    "pairs": [
+     {
+      "label": "About me",
+      "text": "I didn't move, because I love my town."
+     },
+     {
+      "label": "In general",
+      "text": "I'd say it's mainly for work. There are more jobs in cities, and there's more to do."
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Discussion phrases",
+    "items": [
+     "It depends on…",
+     "On the one hand,… On the other hand,…",
+     "Compared to the past,…",
+     "I think it might…",
+     "Some people think…, but I'd say…"
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Using the phrases",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "It ___ on the season.",
+      "options": [
+       "depends",
+       "depend",
+       "is depending"
+      ],
+      "answer": 0,
+      "why": "We say \"It depends on…\"."
+     },
+     {
+      "kind": "gap",
+      "text": "___ the past, more people travel abroad now.",
+      "options": [
+       "Compared to",
+       "Because of",
+       "Thanks to"
+      ],
+      "answer": 0,
+      "why": "We're comparing now and the past."
+     },
+     {
+      "kind": "gap",
+      "text": "In the future, more people ___ move to the countryside.",
+      "options": [
+       "might",
+       "used to",
+       "did"
+      ],
+      "answer": 0,
+      "why": "We're guessing about the future."
+     },
+     {
+      "kind": "gap",
+      "text": "Some people think tourism is bad, ___ I'd say it helps.",
+      "options": [
+       "but",
+       "so",
+       "because"
+      ],
+      "answer": 0,
+      "why": "The two views are different."
+     },
+     {
+      "kind": "choice",
+      "q": "Which is a Part 3 answer?",
+      "options": [
+       "I like my town a lot.",
+       "Young people often leave because there aren't many jobs."
+      ],
+      "answer": 1,
+      "why": "It talks about people in general."
+     },
+     {
+      "kind": "order",
+      "answer": "On the other hand, it can get crowded."
+     }
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Tourism in small towns",
+    "key": "tourism",
+    "labels": [
+     "Good for the area",
+     "Problems"
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Both sides",
+    "steps": [
+     {
+      "label": "It depends",
+      "text": "**It depends on** how many tourists come."
+     },
+     {
+      "label": "One side",
+      "text": "**On the one hand,** they bring money and new jobs."
+     },
+     {
+      "label": "Other side",
+      "text": "**On the other hand,** too many can make it noisy and crowded."
+     },
+     {
+      "label": "Your view",
+      "text": "So overall, I'd say it's good, as long as the town is ready for them."
+     }
+    ],
+    "note": "Is tourism good for small towns?"
+   },
+   {
+    "type": "questions",
+    "title": "Part 3",
+    "note": "About people in general, not just you.",
+    "items": [
+     "Why do tourists visit the countryside?",
+     "How has travel changed compared to the past?",
+     "Will more people travel to rural areas in the future?",
+     "What can small towns do to attract visitors?"
+    ],
+    "spare": [
+     "Do tourists cause problems for local people?",
+     "Should tourists learn about local customs before they visit?",
+     "Why do some tourists prefer guesthouses to hotels?"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "title": "Saying it differently",
+  "about": "Other ways to describe people and friendship",
+  "about_ja": "人や友情を、別の言葉で言い換える",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Which is a Part 3 question?",
+      "options": [
+       "Do you like the countryside?",
+       "Why do tourists visit the countryside?"
+      ],
+      "answer": 1,
+      "why": "It's about people in general, not just you."
+     },
+     {
+      "kind": "gap",
+      "text": "It depends ___ the season.",
+      "options": [
+       "on",
+       "of",
+       "to"
+      ],
+      "answer": 0,
+      "why": "We say depends on."
+     },
+     {
+      "kind": "gap",
+      "text": "Some people think tourism is bad for small towns, ___ I'd say it helps them.",
+      "options": [
+       "but",
+       "so",
+       "because"
+      ],
+      "answer": 0,
+      "why": "The second idea is different from the first."
+     },
+     {
+      "kind": "choice",
+      "q": "Will more people travel to rural areas in the future?",
+      "options": [
+       "Yes, they will.",
+       "I think they might, because more people can work from home now."
+      ],
+      "answer": 1,
+      "why": "It's a careful guess with a reason."
+     },
+     {
+      "kind": "choice",
+      "q": "Which phrase shows two sides?",
+      "options": [
+       "On the one hand,…",
+       "For example,…",
+       "The main reason is…"
+      ],
+      "answer": 0,
+      "why": "It goes with On the other hand."
+     },
+     {
+      "kind": "order",
+      "answer": "On the other hand, it can get very crowded."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Friends",
+    "items": [
+     "Do you find it easy to make new friends?",
+     "How do you keep in touch with your friends?",
+     "Do you like meeting people from other countries?"
+    ],
+    "spare": [
+     "Do you prefer a few close friends or lots of friends?",
+     "Have you ever made friends with a tourist?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "Saying it another way",
+    "q": "What's your best friend like?",
+    "pairs": [
+     {
+      "label": "Same word",
+      "text": "She's really friendly. She's friendly to everyone, and her family's friendly too."
+     },
+     {
+      "label": "New words",
+      "text": "She's really friendly. She's **welcoming** to everyone, and her family's very **easy-going** too."
+     }
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Other words",
+    "columns": [
+     {
+      "label": "Instead of friendly",
+      "items": [
+       "welcoming",
+       "outgoing",
+       "easy-going"
+      ]
+     },
+     {
+      "label": "Instead of nice",
+      "items": [
+       "pleasant",
+       "kind",
+       "considerate"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "title": "What they mean",
+    "pairs": [
+     [
+      "welcoming",
+      "happy to have guests"
+     ],
+     [
+      "outgoing",
+      "loves meeting new people"
+     ],
+     [
+      "easy-going",
+      "relaxed about most things"
+     ],
+     [
+      "considerate",
+      "thinks about others' feelings"
+     ],
+     [
+      "pleasant",
+      "nice to spend time with"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "title": "If you can't find the word",
+    "say": "My neighbour is… **I'm not sure of the word, but she's someone who** knows everything that happens in the village.",
+    "items": [
+     "I'm not sure of the word, but…",
+     "She's someone who…",
+     "He's the kind of person who…"
+    ],
+    "note": "Describe each one without saying the word: shy, chatty, generous."
+   },
+   {
+    "type": "reveal",
+    "title": "Words that go together",
+    "items": [
+     "I **made friends** with her at university.",
+     "We **get on really well**.",
+     "We **have a lot in common**.",
+     "We **keep in touch** online.",
+     "We **lost touch** after she moved away."
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Choose the word",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "It's easy to ___ friends when you travel alone.",
+      "options": [
+       "make",
+       "do",
+       "get"
+      ],
+      "answer": 0,
+      "why": "We say make friends."
+     },
+     {
+      "kind": "gap",
+      "text": "I ___ on really well with my sister.",
+      "options": [
+       "get",
+       "go",
+       "keep"
+      ],
+      "answer": 0,
+      "why": "Get on well with means you like each other."
+     },
+     {
+      "kind": "gap",
+      "text": "We moved away, but we still keep in ___.",
+      "options": [
+       "touch",
+       "talk",
+       "friends"
+      ],
+      "answer": 0,
+      "why": "We say keep in touch."
+     },
+     {
+      "kind": "gap",
+      "text": "We have a lot ___ common, so we never get bored.",
+      "options": [
+       "in",
+       "of",
+       "on"
+      ],
+      "answer": 0,
+      "why": "We say have a lot in common."
+     },
+     {
+      "kind": "order",
+      "answer": "We lost touch after I moved to Tokyo."
+     }
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "A good host",
+    "key": "host",
+    "labels": [
+     "What they're like",
+     "What they do"
+    ]
+   },
+   {
+    "type": "cuecard",
+    "title": "Part 2",
+    "card": {
+     "prompt": "Describe a friendly person you have met.",
+     "bullets": [
+      "who this person is",
+      "how you met",
+      "what they are like"
+     ],
+     "last": "and explain why you think they are friendly."
+    },
+    "prep": 60,
+    "speak": 120
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "title": "Speaking test 1",
+  "about": "A full practice speaking test",
+  "about_ja": "スピーキングテストの通し練習",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Which word means 'loves meeting new people'?",
+      "options": [
+       "outgoing",
+       "considerate",
+       "easy-going"
+      ],
+      "answer": 0,
+      "why": "Outgoing people enjoy talking to new people."
+     },
+     {
+      "kind": "gap",
+      "text": "We still ___ in touch on social media.",
+      "options": [
+       "keep",
+       "make",
+       "have"
+      ],
+      "answer": 0,
+      "why": "We say keep in touch."
+     },
+     {
+      "kind": "gap",
+      "text": "We get on well because we have a lot in ___.",
+      "options": [
+       "common",
+       "same",
+       "together"
+      ],
+      "answer": 0,
+      "why": "We say have a lot in common."
+     },
+     {
+      "kind": "order",
+      "answer": "She's the kind of person who helps everyone."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "title": "The test",
+    "body": "About 11 to 14 minutes in all.",
+    "items": [
+     "Part 1: questions about you, 4 to 5 minutes",
+     "Part 2: 1 minute to prepare, then talk for up to 2 minutes",
+     "Part 3: a discussion, 4 to 5 minutes"
+    ],
+    "note": "In Parts 1 and 3, you can ask: Could you repeat the question, please?"
+   },
+   {
+    "type": "questions",
+    "title": "Part 1",
+    "items": [
+     "Do you work or are you a student?",
+     "How do you usually get to work?",
+     "Is public transport good in your area?",
+     "Do you prefer travelling by car or by train?"
+    ],
+    "spare": [
+     "Did you ride a bike when you were a child?",
+     "What do you usually do in the evening?",
+     "Do you enjoy walking?"
+    ]
+   },
+   {
+    "type": "cuecard",
+    "title": "Part 2",
+    "card": {
+     "prompt": "Describe a journey you remember well.",
+     "bullets": [
+      "where you went",
+      "how you travelled",
+      "who you were with"
+     ],
+     "last": "and explain why you remember this journey well."
+    },
+    "prep": 60,
+    "speak": 120
+   },
+   {
+    "type": "questions",
+    "title": "Part 3",
+    "items": [
+     "How should visitors get around rural areas?",
+     "Is public transport important for small towns?",
+     "Will people use cars less in the future?"
+    ],
+    "spare": [
+     "How has transport in your area changed compared to the past?",
+     "Why don't many young people in big cities drive?"
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "What to work on",
+    "key": "focus"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "title": "Comparing",
+  "about": "Comparing festivals now and in the past",
+  "about_ja": "昔と今のお祭りを比べる",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "How long is the whole speaking test?",
+      "options": [
+       "About 5 minutes",
+       "About 11 to 14 minutes",
+       "About an hour"
+      ],
+      "answer": 1,
+      "why": "It's short, so every answer counts."
+     },
+     {
+      "kind": "gap",
+      "text": "In Part 2, you get one minute to ___.",
+      "options": [
+       "prepare",
+       "rest",
+       "ask questions"
+      ],
+      "answer": 0,
+      "why": "Use it to think of a few ideas."
+     },
+     {
+      "kind": "choice",
+      "q": "How long should you talk in Part 2?",
+      "options": [
+       "About 30 seconds",
+       "Up to 2 minutes",
+       "About 5 minutes"
+      ],
+      "answer": 1,
+      "why": "Keep going until the examiner stops you."
+     },
+     {
+      "kind": "choice",
+      "q": "Which part is a discussion about people in general?",
+      "options": [
+       "Part 1",
+       "Part 2",
+       "Part 3"
+      ],
+      "answer": 2
+     },
+     {
+      "kind": "choice",
+      "q": "Do you like driving?",
+      "options": [
+       "No, it makes me nervous",
+       "Not really, because the roads here are narrow and I get nervous."
+      ],
+      "answer": 1,
+      "why": "It gives a reason."
+     },
+     {
+      "kind": "order",
+      "answer": "Could you repeat the question, please?"
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Festivals",
+    "items": [
+     "What's the most popular festival in your area?",
+     "What do people do at that festival?",
+     "Did you go to festivals when you were a child?"
+    ],
+    "spare": [
+     "Do you prefer summer festivals or winter festivals?",
+     "Have you ever been to a festival in another country?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "Making a comparison",
+    "q": "How are festivals different now compared to the past?",
+    "pairs": [
+     {
+      "label": "Simple",
+      "text": "They're different now. They're smaller."
+     },
+     {
+      "label": "Comparing",
+      "text": "**Compared to** the past, festivals are **much smaller** now. When I was a child, the whole village joined in, **whereas** now it's mostly older people."
+     }
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Ways to compare",
+    "columns": [
+     {
+      "label": "How different",
+      "items": [
+       "much bigger than…",
+       "a bit quieter than…",
+       "not as busy as…"
+      ]
+     },
+     {
+      "label": "Linking",
+      "items": [
+       "Compared to…,",
+       "…, whereas…",
+       "The biggest difference is…"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Choose the word",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "Summer festivals are much ___ than winter ones.",
+      "options": [
+       "bigger",
+       "big",
+       "biggest"
+      ],
+      "answer": 0,
+      "why": "We use bigger with than."
+     },
+     {
+      "kind": "gap",
+      "text": "The festival isn't as busy ___ it used to be.",
+      "options": [
+       "as",
+       "than",
+       "like"
+      ],
+      "answer": 0,
+      "why": "We say not as … as."
+     },
+     {
+      "kind": "gap",
+      "text": "My village is very quiet, ___ the city is always busy.",
+      "options": [
+       "whereas",
+       "because",
+       "so"
+      ],
+      "answer": 0,
+      "why": "It shows a difference between two places."
+     },
+     {
+      "kind": "gap",
+      "text": "___ the past, fewer young people join in now.",
+      "options": [
+       "Compared to",
+       "Because of",
+       "Instead of"
+      ],
+      "answer": 0,
+      "why": "We compare now and the past."
+     },
+     {
+      "kind": "order",
+      "answer": "The biggest difference is the number of people."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Part 3",
+    "note": "Compared to, whereas, not as … as.",
+    "items": [
+     "How are festivals different now compared to the past?",
+     "Are festivals in the countryside different from festivals in cities?",
+     "Should tourists join local festivals?",
+     "Why don't some young people join local festivals?"
+    ],
+    "spare": [
+     "Are traditional festivals more interesting than modern events?",
+     "Should towns spend money on festivals?"
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Starting and ending a letter",
+    "columns": [
+     {
+      "label": "Formal",
+      "items": [
+       "Dear Sir or Madam,",
+       "Yours faithfully,"
+      ]
+     },
+     {
+      "label": "Semi-formal",
+      "items": [
+       "Dear Mr Sato,",
+       "Yours sincerely,"
+      ]
+     },
+     {
+      "label": "Informal",
+      "items": [
+       "Hi Tom,",
+       "Best wishes,"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "title": "More formal",
+    "pairs": [
+     [
+      "Thanks a lot.",
+      "Thank you very much."
+     ],
+     [
+      "Can you help?",
+      "Would you be able to help?"
+     ],
+     [
+      "I want to ask…",
+      "I'm writing to ask…"
+     ],
+     [
+      "See you soon.",
+      "I look forward to seeing you."
+     ],
+     [
+      "Sorry about…",
+      "I apologise for…"
+     ]
+    ]
+   },
+   {
+    "type": "letter",
+    "title": "Your letter",
+    "task": [
+     "The festival in your village is next month, and some guests at your guesthouse want to join in.",
+     "Write a letter to your neighbour, Mr Sato, asking for his help."
+    ],
+    "bullets": [
+     "tell him about your guests",
+     "explain what help you need at the festival",
+     "suggest a time to meet"
+    ],
+    "start": "Dear Mr Sato,",
+    "key": "festival-letter",
+    "words": 150
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "title": "Imagining",
+  "about": "Talking about what you would do",
+  "about_ja": "「もし〜なら」と想像して話す",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "Trains are much ___ than buses here.",
+      "options": [
+       "faster",
+       "fast",
+       "more fast"
+      ],
+      "answer": 0,
+      "why": "We say faster, not more fast."
+     },
+     {
+      "kind": "gap",
+      "text": "I live in the countryside, ___ my sister lives in Osaka.",
+      "options": [
+       "whereas",
+       "because",
+       "so"
+      ],
+      "answer": 0,
+      "why": "It shows a difference."
+     },
+     {
+      "kind": "choice",
+      "q": "Which ending goes with Dear Sir or Madam?",
+      "options": [
+       "Yours faithfully,",
+       "Yours sincerely,",
+       "Best wishes,"
+      ],
+      "answer": 0,
+      "why": "We use it when we don't know the name."
+     },
+     {
+      "kind": "choice",
+      "q": "Which is more formal?",
+      "options": [
+       "Can you help me?",
+       "Would you be able to help me?"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "choice",
+      "q": "Which is the right start for a letter to a friend?",
+      "options": [
+       "Dear Sir or Madam,",
+       "Hi Emma,"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "order",
+      "answer": "Festivals aren't as big as they used to be."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Work",
+    "items": [
+     "What do you do?",
+     "What do you like about your job?",
+     "Would you like to run your own business?"
+    ],
+    "spare": [
+     "What job did you want to do as a child?",
+     "Do you prefer working alone or with other people?"
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Imagining an answer",
+    "steps": [
+     {
+      "label": "Answer",
+      "text": "Yes, I'd love to."
+     },
+     {
+      "label": "If…",
+      "text": "**If I opened** a business, it'd be a small guesthouse."
+     },
+     {
+      "label": "Detail",
+      "text": "**I'd probably** serve breakfast with vegetables from my garden."
+     },
+     {
+      "label": "Why",
+      "text": "I think guests **would** love real country food."
+     }
+    ],
+    "note": "Would you like to run your own business?"
+   },
+   {
+    "type": "columns",
+    "title": "Imagining",
+    "columns": [
+     {
+      "label": "If…",
+      "items": [
+       "If I could…,",
+       "If I had…,",
+       "If I opened…,"
+      ]
+     },
+     {
+      "label": "Then",
+      "items": [
+       "I'd…",
+       "I'd probably…",
+       "I could…",
+       "I might…"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Choose the word",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "If I ___ enough money, I'd open a café.",
+      "options": [
+       "had",
+       "have",
+       "will have"
+      ],
+      "answer": 0,
+      "why": "To imagine, we say If I had…, I'd…"
+     },
+     {
+      "kind": "gap",
+      "text": "If I could live anywhere, I ___ live by the sea.",
+      "options": [
+       "would",
+       "will",
+       "am"
+      ],
+      "answer": 0,
+      "why": "After If I could, we use would."
+     },
+     {
+      "kind": "gap",
+      "text": "If I lived in the city, I ___ miss the mountains.",
+      "options": [
+       "might",
+       "will",
+       "am going to"
+      ],
+      "answer": 0,
+      "why": "Might means maybe."
+     },
+     {
+      "kind": "gap",
+      "text": "I'd ___ open a small café, but I'm not sure.",
+      "options": [
+       "probably",
+       "always",
+       "already"
+      ],
+      "answer": 0,
+      "why": "Probably shows you're not completely sure."
+     },
+     {
+      "kind": "order",
+      "answer": "If I could, I'd work from home."
+     }
+    ]
+   },
+   {
+    "type": "rapid",
+    "title": "Quick answers",
+    "note": "If I…, I'd…",
+    "items": [
+     "If you could have any job, what would it be?",
+     "If you could live anywhere, where would you live?",
+     "If you had a free day tomorrow, what would you do?",
+     "If you could learn any skill, what would it be?",
+     "If you won some money, what would you buy?",
+     "If you could change one thing about your job, what would it be?"
+    ],
+    "seconds": 20
+   },
+   {
+    "type": "brainstorm",
+    "title": "Your dream guesthouse",
+    "key": "guesthouse",
+    "labels": [
+     "What guests get",
+     "What you'd need"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Part 3",
+    "items": [
+     "Is it better to work for yourself or for a company?",
+     "Why do some people want to start their own business?",
+     "What would happen if more young people started businesses in the countryside?"
+    ],
+    "spare": [
+     "Should the government help people start businesses?",
+     "What kind of businesses do small towns need?"
+    ]
+   },
+   {
+    "type": "build",
+    "title": "An essay introduction",
+    "steps": [
+     {
+      "label": "Own words",
+      "text": "**Many people believe that** having a job in a company is better than running your own business."
+     },
+     {
+      "label": "Your view",
+      "text": "**In my opinion,** this is true for some people, but not for everyone."
+     }
+    ],
+    "note": "Some people think working for a company is better than working for yourself. To what extent do you agree?"
+   },
+   {
+    "type": "letter",
+    "title": "Your introduction",
+    "task": [
+     "Some people think small businesses are more important to local areas than large companies.",
+     "To what extent do you agree?"
+    ],
+    "bullets": [
+     "the question in your own words",
+     "your view in one sentence"
+    ],
+    "start": "",
+    "key": "intro",
+    "words": 40
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "title": "Giving reasons",
+  "about": "Explaining a point with a reason and an example",
+  "about_ja": "理由と例を使って意見を説明する",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "If I ___ more time, I'd learn to cook.",
+      "options": [
+       "had",
+       "have",
+       "will have"
+      ],
+      "answer": 0,
+      "why": "To imagine, we say If I had…"
+     },
+     {
+      "kind": "gap",
+      "text": "If I ___ do any job, I'd be a chef.",
+      "options": [
+       "could",
+       "can",
+       "will"
+      ],
+      "answer": 0,
+      "why": "We say If I could…, I'd…"
+     },
+     {
+      "kind": "gap",
+      "text": "If I lived in Tokyo, I ___ miss the quiet.",
+      "options": [
+       "would",
+       "will",
+       "did"
+      ],
+      "answer": 0
+     },
+     {
+      "kind": "order",
+      "answer": "I'd probably open a small guesthouse."
+     },
+     {
+      "kind": "choice",
+      "q": "What goes in an essay introduction?",
+      "options": [
+       "The topic and your view",
+       "All your examples",
+       "A story about you"
+      ],
+      "answer": 0
+     },
+     {
+      "kind": "choice",
+      "q": "Which is a better first sentence for the essay?",
+      "options": [
+       "Small businesses are more important to local areas than large companies.",
+       "Many people believe local shops do more for their area than big companies."
+      ],
+      "answer": 1,
+      "why": "It uses your own words."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Technology",
+    "items": [
+     "Do you use your phone a lot?",
+     "How do you usually book a hotel?",
+     "Do you read reviews before you buy something?"
+    ],
+    "spare": [
+     "What app do you use most?",
+     "Do you prefer paper maps or maps on your phone?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "Developing a reason",
+    "q": "Are online reviews reliable?",
+    "pairs": [
+     {
+      "label": "Short",
+      "text": "Yes, mostly. Lots of people write them."
+     },
+     {
+      "label": "Developed",
+      "text": "Mostly, yes. **The main reason is** that so many people write them. **This means that** one bad review doesn't matter much. **For instance,** if a guesthouse has 200 good reviews, you can trust it."
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "title": "What each phrase does",
+    "pairs": [
+     [
+      "The main reason is…",
+      "your first point"
+     ],
+     [
+      "This means that…",
+      "explaining the point"
+     ],
+     [
+      "For instance,…",
+      "an example"
+     ],
+     [
+      "As a result,…",
+      "what happened because of it"
+     ],
+     [
+      "Another point is…",
+      "your next point"
+     ]
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "What comes next?",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Booking online is quick. What comes next?",
+      "options": [
+       "This means that you can book a room in two minutes.",
+       "For instance, I don't like waiting.",
+       "As a result, hotels are cheaper."
+      ],
+      "answer": 0,
+      "why": "It explains the point."
+     },
+     {
+      "kind": "choice",
+      "q": "This means that you don't need a travel agent. What comes next?",
+      "options": [
+       "For instance, I booked my whole trip to Hokkaido on my phone.",
+       "The main reason is that Hokkaido is cold.",
+       "Another point is that I like trains."
+      ],
+      "answer": 0,
+      "why": "An example shows it's true."
+     },
+     {
+      "kind": "gap",
+      "text": "Some reviews are fake. ___, you can't always trust them.",
+      "options": [
+       "As a result",
+       "For instance",
+       "Another point is"
+      ],
+      "answer": 0,
+      "why": "It's what happens because some are fake."
+     },
+     {
+      "kind": "gap",
+      "text": "Phones are really useful on holiday. ___, you can find a bus stop with a map app.",
+      "options": [
+       "For instance",
+       "As a result",
+       "The main reason is"
+      ],
+      "answer": 0,
+      "why": "The map app is an example."
+     },
+     {
+      "kind": "order",
+      "answer": "This means that guests can book at any time."
+     }
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Online reviews",
+    "key": "reviews",
+    "labels": [
+     "For online reviews",
+     "Against"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Part 3",
+    "note": "Point, explain, example.",
+    "items": [
+     "How has technology changed travel?",
+     "Are online reviews reliable?",
+     "Do people use their phones too much on holiday?"
+    ],
+    "spare": [
+     "Will people still use travel agents in the future?",
+     "Is it better to book a trip online or in person?"
+    ]
+   },
+   {
+    "type": "build",
+    "title": "A body paragraph",
+    "steps": [
+     {
+      "label": "Point",
+      "text": "**The main reason** I agree **is that** smartphones help travellers find their way."
+     },
+     {
+      "label": "Explain",
+      "text": "**This means that** people can visit small towns without a guide."
+     },
+     {
+      "label": "Example",
+      "text": "**For instance,** a tourist can use a map app to find a bus stop in a village."
+     },
+     {
+      "label": "Result",
+      "text": "**As a result,** more visitors can explore rural areas on their own."
+     }
+    ],
+    "note": "Smartphones have made travelling much easier. To what extent do you agree?"
+   },
+   {
+    "type": "letter",
+    "title": "Your paragraph",
+    "task": [
+     "Online reviews are more useful than advice from friends when you choose a hotel.",
+     "To what extent do you agree?"
+    ],
+    "bullets": [
+     "one point",
+     "an explanation",
+     "an example"
+    ],
+    "start": "",
+    "key": "body",
+    "words": 80
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "title": "Both sides",
+  "about": "Giving two views, then your own",
+  "about_ja": "2つの立場を示してから、自分の意見を言う",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "What comes first in a body paragraph?",
+      "options": [
+       "An example",
+       "Your main point",
+       "The result"
+      ],
+      "answer": 1,
+      "why": "Point, then explain, then an example."
+     },
+     {
+      "kind": "choice",
+      "q": "Which phrase gives an example?",
+      "options": [
+       "As a result,…",
+       "For instance,…",
+       "This means that…"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "gap",
+      "text": "Many guests read reviews before they book. ___, good reviews bring more bookings.",
+      "options": [
+       "For instance",
+       "As a result",
+       "However"
+      ],
+      "answer": 1,
+      "why": "More bookings happen because of the reviews."
+     },
+     {
+      "kind": "gap",
+      "text": "Booking apps save time. ___, I booked my last hotel in two minutes.",
+      "options": [
+       "However",
+       "In conclusion",
+       "For instance"
+      ],
+      "answer": 2,
+      "why": "The second sentence is an example."
+     },
+     {
+      "kind": "choice",
+      "q": "Online reviews help travellers. What comes next?",
+      "options": [
+       "This means that they can avoid bad hotels.",
+       "I don't have a smartphone.",
+       "In conclusion, I like trains."
+      ],
+      "answer": 0,
+      "why": "It explains the point."
+     },
+     {
+      "kind": "order",
+      "answer": "Another point is that apps save time."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Nature where you live",
+    "items": [
+     "Is there much nature near where you live?",
+     "Do you spend much time outdoors?",
+     "Are there many tourists in your area?",
+     "Do you recycle at home?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "One side and both sides",
+    "q": "Is tourism bad for the environment?",
+    "pairs": [
+     {
+      "label": "One side",
+      "text": "Yes, it is. Tourists leave a lot of rubbish."
+     },
+     {
+      "label": "Both sides",
+      "text": "To some extent, yes. Tourists leave rubbish, but they also bring money to look after parks and forests."
+     }
+    ]
+   },
+   {
+    "type": "build",
+    "title": "A balanced answer",
+    "steps": [
+     {
+      "label": "View 1",
+      "text": "**Some people argue that** places like Kyoto are too crowded now,"
+     },
+     {
+      "label": "View 2",
+      "text": "**while others believe** tourists bring money that local shops need."
+     },
+     {
+      "label": "My view",
+      "text": "**Although** it gets really busy, **I believe** it's good for the city overall."
+     },
+     {
+      "label": "Example",
+      "text": "For instance, a lot of small cafés there are doing really well."
+     }
+    ],
+    "note": "Are there too many tourists in some places?"
+   },
+   {
+    "type": "quiz",
+    "title": "Balanced sentences",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "Some people argue that tourists damage nature, ___ others believe they help protect it.",
+      "options": [
+       "because",
+       "while",
+       "so"
+      ],
+      "answer": 1,
+      "why": "While joins two different views."
+     },
+     {
+      "kind": "gap",
+      "text": "___ tourists leave rubbish on the beach, I believe they're good for the town.",
+      "options": [
+       "Although",
+       "Because",
+       "If"
+      ],
+      "answer": 0,
+      "why": "Although shows the other side first."
+     },
+     {
+      "kind": "choice",
+      "q": "Which means you agree with some of it?",
+      "options": [
+       "I completely agree.",
+       "I don't agree at all.",
+       "I partly agree."
+      ],
+      "answer": 2
+     },
+     {
+      "kind": "choice",
+      "q": "Which answer shows both sides?",
+      "options": [
+       "Tourists are bad for nature.",
+       "Tourists can damage nature, but they also bring money.",
+       "Tourists should stay at home."
+      ],
+      "answer": 1,
+      "why": "It gives two different views."
+     },
+     {
+      "kind": "order",
+      "answer": "Although it's crowded, I still love Kyoto."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Your turn",
+    "note": "View 1, view 2, your view.",
+    "items": [
+     "Should tourists pay to visit beautiful places?",
+     "Whose job is it to keep the countryside clean?",
+     "Can tourism help protect nature?",
+     "Should cars be allowed in national parks?"
+    ],
+    "spare": [
+     "What can hotels do to help the environment?",
+     "Are young people more interested in the environment than older people?",
+     "Is it better to visit popular places or quiet ones?"
+    ]
+   },
+   {
+    "type": "match",
+    "title": "Task 2 essays",
+    "pairs": [
+     [
+      "Introduction",
+      "The topic and your view"
+     ],
+     [
+      "Body paragraphs",
+      "Reasons and examples"
+     ],
+     [
+      "Conclusion",
+      "Your view again, in short"
+     ],
+     [
+      "Length",
+      "At least 250 words"
+     ],
+     [
+      "Time",
+      "About 40 minutes"
+     ]
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Essay plan",
+    "note": "Some people think tourists should pay to visit national parks. To what extent do you agree?",
+    "key": "plan",
+    "labels": [
+     "View 1",
+     "View 2"
+    ]
+   },
+   {
+    "type": "text",
+    "title": "Ending an essay",
+    "say": "**In conclusion, although** tourism can cause problems, **I believe** it does more good than harm.",
+    "items": [
+     "In conclusion,…",
+     "Although…, I believe…",
+     "I partly agree that…"
+    ],
+    "note": "Both views, then your view. No new ideas."
+   },
+   {
+    "type": "letter",
+    "title": "Your conclusion",
+    "task": [
+     "Some people think tourists should pay to visit national parks.",
+     "To what extent do you agree or disagree?"
+    ],
+    "bullets": [
+     "both views in a few words",
+     "your own view",
+     "no new ideas"
+    ],
+    "start": "",
+    "key": "conclusion",
+    "words": 40
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "title": "Keeping it flowing",
+  "about": "Phrases that give you time to think, and formal letters",
+  "about_ja": "考える時間をつくる表現と、改まった手紙",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "Some people argue that cars should be banned from national parks, ___ others believe they're necessary.",
+      "options": [
+       "because",
+       "while",
+       "so"
+      ],
+      "answer": 1,
+      "why": "While joins two different views."
+     },
+     {
+      "kind": "gap",
+      "text": "___ a park fee costs money, I believe it's fair.",
+      "options": [
+       "Because",
+       "When",
+       "Although"
+      ],
+      "answer": 2,
+      "why": "Although shows the other side first."
+     },
+     {
+      "kind": "choice",
+      "q": "Which sounds more balanced?",
+      "options": [
+       "Tourism is terrible.",
+       "To some extent, tourism causes problems."
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "choice",
+      "q": "What goes in a conclusion?",
+      "options": [
+       "A new idea",
+       "Your view again, in short",
+       "A long example"
+      ],
+      "answer": 1,
+      "why": "A conclusion repeats your view. No new ideas."
+     },
+     {
+      "kind": "choice",
+      "q": "How long is a Task 2 essay?",
+      "options": [
+       "At least 150 words",
+       "At least 250 words",
+       "About 100 words"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "order",
+      "answer": "I partly agree with this idea."
+     }
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Daily life",
+    "items": [
+     "What's a normal day like for you?",
+     "What's the busiest part of your day?",
+     "Do you usually cook at home?",
+     "What do you do to relax in the evening?"
+    ]
+   },
+   {
+    "type": "compare",
+    "title": "Filling the silence",
+    "q": "Do you prefer mornings or evenings?",
+    "pairs": [
+     {
+      "label": "Before",
+      "text": "Umm… mornings."
+     },
+     {
+      "label": "After",
+      "text": "Well, that's a good question. Mornings, I'd say. I feel fresher, and I get more done."
+     }
+    ]
+   },
+   {
+    "type": "reveal",
+    "title": "Thinking time",
+    "items": [
+     "Well…",
+     "Let me think…",
+     "That's a good question.",
+     "Actually,…"
+    ]
+   },
+   {
+    "type": "build",
+    "title": "Keeping going",
+    "steps": [
+     {
+      "label": "Think",
+      "text": "**Well, let me think.** Yes, I really do."
+     },
+     {
+      "label": "Fix",
+      "text": "My cousin stayed last week, **I mean** last month."
+     },
+     {
+      "label": "Add",
+      "text": "I cooked for her **and also** showed her around."
+     },
+     {
+      "label": "Add more",
+      "text": "**On top of that,** it's just nice to have company."
+     }
+    ],
+    "note": "Do you like having guests at home?"
+   },
+   {
+    "type": "quiz",
+    "title": "Think, fix, add",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "What's your favourite time of day?",
+      "options": [
+       "Umm… evening.",
+       "Well, let me think… probably the evening."
+      ],
+      "answer": 1,
+      "why": "A thinking phrase fills the silence."
+     },
+     {
+      "kind": "choice",
+      "q": "You said Tuesday, but you meant Thursday. What do you say?",
+      "options": [
+       "…on Tuesday, I mean Thursday.",
+       "…on Tuesday, and also Thursday.",
+       "…on Tuesday, on top of that Thursday."
+      ],
+      "answer": 0,
+      "why": "I mean fixes a small mistake."
+     },
+     {
+      "kind": "gap",
+      "text": "Guests love the garden. ___, it's close to the station.",
+      "options": [
+       "I mean",
+       "On top of that",
+       "However"
+      ],
+      "answer": 1,
+      "why": "It adds another good point."
+     },
+     {
+      "kind": "choice",
+      "q": "Which phrase fixes a mistake?",
+      "options": [
+       "Let me think…",
+       "Sorry, what I meant was…",
+       "On top of that,…"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "order",
+      "answer": "Well, that's a really good question."
+     }
+    ]
+   },
+   {
+    "type": "rapid",
+    "title": "Quick-fire",
+    "note": "Start with a thinking phrase.",
+    "items": [
+     "What do you usually have for breakfast?",
+     "How do you get to work?",
+     "Do you like getting up early?",
+     "What do you do at weekends?",
+     "Do you cook every day?",
+     "How often do you see your friends?",
+     "What's your favourite day of the week?",
+     "Do you ever have a nap in the afternoon?"
+    ],
+    "seconds": 20
+   },
+   {
+    "type": "questions",
+    "title": "Welcoming guests",
+    "note": "Think, then add more.",
+    "items": [
+     "Do you often have guests at your home?",
+     "What do you do to make a guest feel welcome?",
+     "Do you think people in Japan are good hosts?",
+     "What makes a good hotel or guesthouse?"
+    ],
+    "spare": [
+     "Is it easy to share your home with other people?",
+     "Should hotels give guests a welcome gift?"
+    ]
+   },
+   {
+    "type": "columns",
+    "title": "Formal letter phrases",
+    "columns": [
+     {
+      "label": "Start",
+      "items": [
+       "Dear Sir or Madam,",
+       "I am writing to complain about…"
+      ]
+     },
+     {
+      "label": "Ask",
+      "items": [
+       "I would be grateful if you could…",
+       "Could you please…"
+      ]
+     },
+     {
+      "label": "End",
+      "items": [
+       "I look forward to hearing from you.",
+       "Yours faithfully,"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "letter",
+    "title": "A letter of complaint",
+    "task": [
+     "You ordered beds and a table for your guesthouse from an online shop.",
+     "They arrived two weeks late, and one bed was damaged. Write to the company."
+    ],
+    "bullets": [
+     "say what you ordered and when",
+     "explain what went wrong",
+     "tell them what you would like them to do"
+    ],
+    "start": "Dear Sir or Madam,",
+    "key": "complaint",
+    "words": 150
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "title": "Sounding clear",
+  "about": "Word stress and rhythm when you speak",
+  "about_ja": "単語の強勢とリズムを意識して話す",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "You need a few seconds to think. What can you say?",
+      "options": [
+       "I mean…",
+       "On top of that,…",
+       "Let me think…"
+      ],
+      "answer": 2
+     },
+     {
+      "kind": "choice",
+      "q": "You said Monday, but you meant Sunday. What do you say?",
+      "options": [
+       "…on Monday, I mean Sunday.",
+       "…on Monday, and also Sunday."
+      ],
+      "answer": 0,
+      "why": "I mean fixes a small mistake."
+     },
+     {
+      "kind": "gap",
+      "text": "The house is near the sea. ___, it has a big garden.",
+      "options": [
+       "However",
+       "On top of that",
+       "I mean"
+      ],
+      "answer": 1,
+      "why": "It adds another good point."
+     },
+     {
+      "kind": "choice",
+      "q": "Which ending goes with Dear Sir or Madam?",
+      "options": [
+       "Yours faithfully,",
+       "Best wishes,",
+       "See you soon,"
+      ],
+      "answer": 0,
+      "why": "We use it when we don't know the name."
+     },
+     {
+      "kind": "order",
+      "answer": "Well, that's a good question."
+     }
+    ]
+   },
+   {
+    "type": "listen",
+    "title": "Word stress",
+    "items": [
+     "ho**tel**",
+     "Japa**nese**",
+     "**com**fortable",
+     "**veg**etables",
+     "recom**mend**",
+     "infor**ma**tion"
+    ]
+   },
+   {
+    "type": "quiz",
+    "title": "Where's the stress?",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "comfortable",
+      "options": [
+       "comFORTable",
+       "comfortABLE",
+       "COMfortable"
+      ],
+      "answer": 2,
+      "why": "The stress is at the start."
+     },
+     {
+      "kind": "choice",
+      "q": "hotel",
+      "options": [
+       "hoTEL",
+       "HOtel"
+      ],
+      "answer": 0,
+      "why": "The stress is on the second part."
+     },
+     {
+      "kind": "choice",
+      "q": "recommend",
+      "options": [
+       "reCOMmend",
+       "recomMEND"
+      ],
+      "answer": 1,
+      "why": "The stress is at the end."
+     },
+     {
+      "kind": "choice",
+      "q": "vegetables",
+      "options": [
+       "vegeTAbles",
+       "VEGetables"
+      ],
+      "answer": 1,
+      "why": "The stress is at the start."
+     },
+     {
+      "kind": "choice",
+      "q": "Japanese",
+      "options": [
+       "JapaNESE",
+       "JApanese"
+      ],
+      "answer": 0,
+      "why": "The stress is at the end."
+     },
+     {
+      "kind": "choice",
+      "q": "information",
+      "options": [
+       "INformation",
+       "inforMAtion"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   {
+    "type": "listen",
+    "title": "Host phrases",
+    "note": "Stress the green words.",
+    "items": [
+     "Welcome! / Please **make** yourself at **home**.",
+     "Your **room** is up the **stairs**, / on the **left**.",
+     "**Breakfast** is at **eight**, / in the **kitchen**.",
+     "The **bathroom** is at the **end** of the **hall**.",
+     "I'd really **recommend** the **hot spring** / near the **station**."
+    ]
+   },
+   {
+    "type": "listen",
+    "title": "Questions for guests",
+    "note": "Yes or no questions go up at the end.",
+    "items": [
+     "Did you sleep **well**?",
+     "Is this your first time in **Japan**?",
+     "Would you like some green **tea**?",
+     "Do you need any more **towels**?"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Visitors",
+    "note": "Short chunks. Stress the key words.",
+    "items": [
+     "Do you often have visitors at home?",
+     "What do you do when a visitor arrives?",
+     "Do many foreign visitors come to your area?",
+     "What do visitors usually ask about?"
+    ],
+    "spare": [
+     "Do you like showing people around your area?",
+     "Is it easy to talk to visitors from other countries?"
+    ]
+   },
+   {
+    "type": "text",
+    "title": "Not repeating",
+    "say": "There's a hot spring near the station. **It** opens at six, **which** is great for early guests.",
+    "body": "In letters and essays, use it, they, this and which instead of repeating the same words."
+   },
+   {
+    "type": "quiz",
+    "title": "It, they, this or which?",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Which is better?",
+      "options": [
+       "The room is small. The room has a view.",
+       "The room is small, but it has a view."
+      ],
+      "answer": 1,
+      "why": "It means the room, so we don't repeat it."
+     },
+     {
+      "kind": "gap",
+      "text": "We have two bikes. Guests can use ___ for free.",
+      "options": [
+       "it",
+       "them",
+       "this"
+      ],
+      "answer": 1,
+      "why": "Them means the two bikes."
+     },
+     {
+      "kind": "gap",
+      "text": "The town has no train station, ___ makes it hard for visitors.",
+      "options": [
+       "this",
+       "it",
+       "which"
+      ],
+      "answer": 2,
+      "why": "Which adds more about the whole idea."
+     },
+     {
+      "kind": "gap",
+      "text": "Some visitors leave rubbish on the beach. ___ is a big problem in summer.",
+      "options": [
+       "This",
+       "These",
+       "They"
+      ],
+      "answer": 0,
+      "why": "This means the whole idea, so it's singular."
+     },
+     {
+      "kind": "order",
+      "answer": "Guests love the garden because it's quiet."
+     }
+    ]
+   },
+   {
+    "type": "listen",
+    "title": "A Part 2 answer",
+    "note": "Describe a time you helped a visitor.",
+    "items": [
+     "Last **summer**, / a **tourist** from **Spain** / got **lost** near my **house**.",
+     "She was looking for the **bus stop**, / but it was getting **dark**.",
+     "So I **walked** there with her / and **waited** until the **bus** came.",
+     "She was **really** grateful, / and we still keep in **touch**."
+    ]
+   },
+   {
+    "type": "cuecard",
+    "title": "Part 2",
+    "card": {
+     "prompt": "Describe a time you helped a visitor.",
+     "bullets": [
+      "who the visitor was",
+      "when and where it happened",
+      "how you helped them"
+     ],
+     "last": "and explain how you felt about it."
+    },
+    "prep": 60,
+    "speak": 120
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "title": "Speaking test 2",
+  "about": "A second practice test, to see your progress",
+  "about_ja": "2回目の通し練習で上達を確かめる",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "choice",
+      "q": "Where's the stress in comfortable?",
+      "options": [
+       "COMfortable",
+       "comFORTable"
+      ],
+      "answer": 0
+     },
+     {
+      "kind": "choice",
+      "q": "Which question goes up at the end?",
+      "options": [
+       "Where are you from?",
+       "Did you sleep well?",
+       "What time is breakfast?"
+      ],
+      "answer": 1,
+      "why": "Yes or no questions usually go up."
+     },
+     {
+      "kind": "gap",
+      "text": "I bought some new towels. ___ are in the bathroom.",
+      "options": [
+       "They",
+       "It",
+       "This"
+      ],
+      "answer": 0,
+      "why": "They means the towels."
+     },
+     {
+      "kind": "order",
+      "answer": "There's a café nearby, which opens early."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "title": "The test",
+    "body": "About 11 to 14 minutes in all.",
+    "items": [
+     "Part 1: questions about you, 4 to 5 minutes",
+     "Part 2: 1 minute to prepare, then talk for up to 2 minutes",
+     "Part 3: a discussion, 4 to 5 minutes"
+    ]
+   },
+   {
+    "type": "questions",
+    "title": "Part 1",
+    "items": [
+     "Do you live in a house or a flat?",
+     "What's your favourite room in your home?",
+     "Would you like to change anything about your home?",
+     "What do you like doing in your free time?"
+    ],
+    "spare": [
+     "Have you started any new hobbies recently?",
+     "Do you prefer spending free time alone or with other people?",
+     "Did you have a hobby as a child?",
+     "Is there a hobby you'd like to try in the future?"
+    ]
+   },
+   {
+    "type": "cuecard",
+    "title": "Part 2",
+    "card": {
+     "prompt": "Describe a traditional event or custom in your area.",
+     "bullets": [
+      "what it is",
+      "when and where it happens",
+      "what people do"
+     ],
+     "last": "and explain why it is important to people in your area."
+    },
+    "prep": 60,
+    "speak": 120
+   },
+   {
+    "type": "questions",
+    "title": "Part 3",
+    "items": [
+     "Why are traditional events important to a community?",
+     "Is it important for young people to keep traditions alive?",
+     "How can tourism help local traditions?",
+     "Do you think tourists understand local customs?"
+    ],
+    "spare": [
+     "Should towns change their festivals to attract more tourists?",
+     "How might traditions be different in 50 years?"
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Progress",
+    "key": "progress",
+    "labels": [
+     "What improved",
+     "Next focus"
+    ]
+   },
+   {
+    "type": "brainstorm",
+    "title": "Essay plan",
+    "note": "Tourism brings more problems than benefits to small towns. To what extent do you agree?",
+    "key": "essayplan",
+    "labels": [
+     "Agree because",
+     "Disagree because"
+    ]
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "title": "Ready to book",
+  "about": "Bringing everything together before the test",
+  "about_ja": "試験の前に、これまでの内容をまとめる",
+  "slides": [
+   {
+    "type": "quiz",
+    "title": "Last lesson",
+    "questions": [
+     {
+      "kind": "gap",
+      "text": "I'd recommend the soba ___ it's light and fresh.",
+      "options": [
+       "but",
+       "because",
+       "although"
+      ],
+      "answer": 1,
+      "why": "We give a reason."
+     },
+     {
+      "kind": "gap",
+      "text": "Last year, I ___ to Hokkaido with my sister.",
+      "options": [
+       "went",
+       "have been",
+       "am going"
+      ],
+      "answer": 0,
+      "why": "Last year is finished, so we say went."
+     },
+     {
+      "kind": "choice",
+      "q": "Which is a good start to a Part 3 answer?",
+      "options": [
+       "Yes.",
+       "It depends on the place.",
+       "I don't know."
+      ],
+      "answer": 1,
+      "why": "It opens up a longer answer."
+     },
+     {
+      "kind": "gap",
+      "text": "If I opened a guesthouse, I ___ serve local food.",
+      "options": [
+       "will",
+       "can",
+       "would"
+      ],
+      "answer": 2,
+      "why": "To imagine, we say If I…, I'd…"
+     },
+     {
+      "kind": "choice",
+      "q": "Where's the stress in Japanese?",
+      "options": [
+       "JApanese",
+       "JapaNESE"
+      ],
+      "answer": 1
+     },
+     {
+      "kind": "order",
+      "answer": "Although it's quiet, there's a lot to do."
+     }
+    ]
+   },
+   {
+    "type": "rapid",
+    "title": "Quick-fire",
+    "items": [
+     "Where do you live?",
+     "What's your favourite season?",
+     "What food would you recommend to a visitor?",
+     "Where did you go on your last holiday?",
+     "Do you find it easy to make new friends?",
+     "How do you usually get around?",
+     "What's the most popular festival in your area?",
+     "Would you like to run your own business?"
+    ],
+    "seconds": 20
+   },
+   {
+    "type": "brainstorm",
+    "title": "Your phrase bank",
+    "note": "The phrases from the course that work best for you.",
+    "key": "phrases",
+    "labels": [
+     "Speaking",
+     "Writing"
+    ]
+   },
+   {
+    "type": "cuecard",
+    "title": "Part 2",
+    "card": {
+     "prompt": "Describe a business you would like to start.",
+     "bullets": [
+      "what kind of business it is",
+      "where it would be",
+      "who your customers would be"
+     ],
+     "last": "and explain why you would like to start it."
+    },
+    "prep": 60,
+    "speak": 120
+   },
+   {
+    "type": "questions",
+    "title": "Part 3",
+    "items": [
+     "What makes a good host?",
+     "Why do some tourists prefer to stay with local people?",
+     "Is it a good idea for people to rent rooms to tourists?",
+     "How might tourism in the countryside change in the future?"
+    ],
+    "spare": [
+     "Should the government help small businesses in rural areas?",
+     "What problems can tourists cause for local people?",
+     "Is it important for hosts to speak English?"
+    ]
+   },
+   {
+    "type": "letter",
+    "title": "A letter to a guest",
+    "task": [
+     "A guest from Australia has booked a room at your guesthouse for next month.",
+     "Write a letter to welcome her."
+    ],
+    "bullets": [
+     "explain how to get to your house from the station",
+     "describe the room and the area",
+     "recommend something to do nearby"
+    ],
+    "start": "Dear Ms Brown,",
+    "key": "guest",
+    "words": 150
+   },
+   {
+    "type": "checklist",
+    "title": "Before you book the test",
+    "key": "ready",
+    "items": [
+     "Mocks at 6.5 two times in a row",
+     "Part 2: speak for the full two minutes",
+     "Part 3: comfortable with 'It depends' answers",
+     "Letters: all three bullet points covered",
+     "Essay: plan in 5 minutes",
+     "Essay: at least 250 words in 40 minutes",
+     "Know the test day format"
+    ]
+   }
+  ]
+ }
+]

@@ -15,7 +15,7 @@ import { EASE, Tick, useMenu, useSounds } from './ui'
 
 /** Slides that open one line or question at a time. */
 const stepsIn = (s: Slide) =>
-  s.type === 'reveal' ? s.items.length : s.type === 'build' ? s.pairs.length * 2 : s.type === 'quiz' ? s.questions.length : 1
+  s.type === 'reveal' ? s.items.length : s.type === 'build' ? s.steps.length : s.type === 'rapid' ? s.items.length : s.type === 'quiz' ? s.questions.length : 1
 
 export default function LessonPlayer({ lesson }: { lesson: Lesson }) {
   const { course, progressOf, saveSlide, saveFinished } = useStudy()

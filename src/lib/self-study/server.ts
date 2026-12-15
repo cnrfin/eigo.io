@@ -6,6 +6,7 @@ import { getUserPermissions } from '@/lib/user-permissions'
 import type { JwtUser } from '@/lib/supabase-jwt'
 import type { Lesson, StudyCourse } from './types'
 import singaporeContractLaw from './singapore-contract-law.json'
+import ielts101 from './ielts-101.json'
 
 /**
  * The courses. A student sees one in their Courses tab, and can open it at
@@ -27,6 +28,16 @@ const COURSES: Entry[] = [
     saveAs: 'sg-contract',
     about: 'the English used in Singapore contract law, for a learner who is not a lawyer',
     lessons: singaporeContractLaw as unknown as Lesson[],
+  },
+  {
+    slug: 'ielts-101',
+    title: 'IELTS 101',
+    title_ja: 'IELTS 101',
+    description: 'Speak for longer and more clearly about everyday topics. Then practise each part of the speaking test, and write short letters and essays.',
+    description_ja: '身近な話題について、より長く、わかりやすく話す練習から始めます。その後、スピーキングテストの各パートの練習や、短い手紙とエッセイの書き方を学びます。',
+    saveAs: 'ielts-gt',
+    about: 'everyday spoken English and the IELTS General Training speaking and writing tests, for a learner around B1 who wants to host tourists in rural Japan. Keep any rewrite natural and spoken, around IELTS band 6',
+    lessons: ielts101 as unknown as Lesson[],
   },
 ]
 
